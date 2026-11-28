@@ -1087,7 +1087,7 @@
       "amount_try": 6770.25,
       "urgency": "orange",
       "title": "Okara",
-      "note": "Okara abonelik ödemesi (Visa *0149) reddedildi; ödeme yöntemi güncellenmezse abonelik duracak. Aynı kart HubSpot ödemelerini de reddediyor. YENİ MAİL 24.11 20:45 (24 Kas 20:45 · Okara · ₺6,791.43 payment to Okara was unsuccessful again): 24 Kas 17:45 tekrar denendi, ₺6.791,43 yine reddedildi (Visa *0149); ödeme yöntemi güncellenmezse abonelik durur."
+      "note": "Okara abonelik ödemesi (Visa *0149) reddedildi; ödeme yöntemi güncellenmezse abonelik duracak. Aynı kart HubSpot ödemelerini de reddediyor. YENİ MAİL 24.11 20:45 (24 Kas 20:45 · Okara · ₺6,791.43 payment to Okara was unsuccessful again): 24 Kas 17:45 tekrar denendi, ₺6.791,43 yine reddedildi (Visa *0149); ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 28.11 23:45 (28 Kas 23:45 · Okara · ₺6,809.74 payment to Okara was unsuccessful again): 28 Kas 20:45 e-postası: Visa *0149 ile tekrar denendi, yine reddedildi; ödeme yöntemi güncellenmezse abonelik durur."
     },
     {
       "action_type": "Ödeme",
@@ -4425,7 +4425,7 @@
       ]
     }
   ],
-  "updated": "2026-11-28 09:00",
+  "updated": "2026-11-28 23:45",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4492,7 +4492,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1af4ec27d2be18",
     "1a1afaad2e0404fd",
     "1a1afb08c5207acc",
     "1a1afe461590cbf6",
@@ -4791,7 +4790,8 @@
     "1a21eba999ff4fd5",
     "1a21fd08de415bbd",
     "1a2207e21e4cd8cf",
-    "1a220bd324d54f1c"
+    "1a220bd324d54f1c",
+    "1a223e7d5e98ed61"
   ],
   "feed_order": [
     "qt5dom",
