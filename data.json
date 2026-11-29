@@ -1119,7 +1119,7 @@
       "mail_thread": "1a20713c6c30fde2",
       "urgency": "gray",
       "title": "YourBusinessNumber",
-      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir."
+      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli"
     },
     {
       "title": "HubSpot fatura 864025700 ödeme başarısız",
@@ -4425,7 +4425,7 @@
       ]
     }
   ],
-  "updated": "2026-11-28 23:45",
+  "updated": "2026-11-29 09:24",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4492,7 +4492,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1afaad2e0404fd",
     "1a1afb08c5207acc",
     "1a1afe461590cbf6",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEEzN0M2RUVBMDdENjQ4OThBMkYA",
@@ -4791,7 +4790,8 @@
     "1a21fd08de415bbd",
     "1a2207e21e4cd8cf",
     "1a220bd324d54f1c",
-    "1a223e7d5e98ed61"
+    "1a223e7d5e98ed61",
+    "1a225f94f93690c5"
   ],
   "feed_order": [
     "qt5dom",
