@@ -3083,7 +3083,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-11-28 08:23",
+      "updated": "2026-11-29 21:21",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3210,6 +3210,21 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a21bfd484afe1c2"
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "Referans ortaklığı",
+          "party": "Sonia McIndoe (Mind Empowerment)",
+          "amount": "",
+          "due": "3 Ara (Per) 15:00 NZ sonrası veya 4 Ara (Cum) görüşme",
+          "uid": "mshcxw",
+          "source": "mail-gelen",
+          "origin": "E-posta (29 Kas 21:21): Sonia McIndoe · Re: E INTROS for Bari coaching",
+          "wamid": "1a2288a474bc9f1b",
+          "mail_thread": "1a21bfd484afe1c2",
+          "due_date": "2026-12-03",
+          "text": "Mind Empowerment bariatrik koçluk ortaklığı: taslak yanıtını oku ve görüş, 30 dk online görüşme için uygun saat seç. Ücretler NZD: birebir 6 seans $1.150, 12 hafta grup $800 (KDV dahil). Referans ücreti/gelir paylaşımı açık.",
+          "owner": ""
         }
       ],
       "summary": "Sonia referral tanışması yanıt bekliyor; Ekim'den kalan açık işler gecikmiş görünüyor",
@@ -4425,7 +4440,7 @@
       ]
     }
   ],
-  "updated": "2026-11-29 09:24",
+  "updated": "2026-11-29 21:21",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4492,7 +4507,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1afb08c5207acc",
     "1a1afe461590cbf6",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEEzN0M2RUVBMDdENjQ4OThBMkYA",
     "1a1b01a3ea930256",
@@ -4791,7 +4805,8 @@
     "1a2207e21e4cd8cf",
     "1a220bd324d54f1c",
     "1a223e7d5e98ed61",
-    "1a225f94f93690c5"
+    "1a225f94f93690c5",
+    "1a2288a474bc9f1b"
   ],
   "feed_order": [
     "qt5dom",
