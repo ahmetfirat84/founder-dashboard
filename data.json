@@ -1246,7 +1246,7 @@
       "mail_thread": "1a220bd324d54f1c",
       "due_date": "2026-11-29",
       "title": "Sportmonks",
-      "note": "Deneme 29 Kas'ta bitiyor; iptal/değişiklik yoksa karttan aylık €257 + KDV çekilir (Growth €99, International Tournaments €129, Euro Club €29). Karar: my.sportmonks.com > Subscriptions. YENİ MAİL 29.11 21:32 (29 Kas 21:32 · Sportmonks · SportMonks sports data feeds invoice): 29.11 Sportmonks faturası no 269032 (taslak): Football Growth €99 + Euro Club Tournaments €29 = €128, KDV %0; satırdaki €257 tahmininden farklı.",
+      "note": "Deneme 29 Kas'ta bitiyor; iptal/değişiklik yoksa karttan aylık €257 + KDV çekilir (Growth €99, International Tournaments €129, Euro Club €29). Karar: my.sportmonks.com > Subscriptions. YENİ MAİL 29.11 21:32 (29 Kas 21:32 · Sportmonks · SportMonks sports data feeds invoice): 29.11 Sportmonks faturası no 269032 (taslak): Football Growth €99 + Euro Club Tournaments €29 = €128, KDV %0; satırdaki €257 tahmininden farklı. YENİ MAİL 29.11 21:33 (29 Kas 21:32 · Sportmonks · Thanks for trusting Sportmonks! Here’s what’s next): Sportmonks 29 Kas'ta 'deneme sonrası devam' pazarlama maili gönderdi; ücretli plana geçiş beklenebilir, çekim tutarı €257 + KDV.",
       "invoice": {
         "no": "269032",
         "date": "2026-11-29",
@@ -4445,7 +4445,7 @@
       ]
     }
   ],
-  "updated": "2026-11-29 21:32",
+  "updated": "2026-11-29 21:33",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4512,7 +4512,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEEzN0M2RUVBMDdENjQ4OThBMkYA",
     "1a1b01a3ea930256",
     "1a1b0356b95e81f6",
     "1a1b06ace4b2c293",
@@ -4811,7 +4810,8 @@
     "1a223e7d5e98ed61",
     "1a225f94f93690c5",
     "1a2288a474bc9f1b",
-    "1a2289415c3ec477"
+    "1a2289415c3ec477",
+    "1a2289497c1412a2"
   ],
   "feed_order": [
     "qt5dom",
