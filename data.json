@@ -1246,7 +1246,12 @@
       "mail_thread": "1a220bd324d54f1c",
       "due_date": "2026-11-29",
       "title": "Sportmonks",
-      "note": "Deneme 29 Kas'ta bitiyor; iptal/değişiklik yoksa karttan aylık €257 + KDV çekilir (Growth €99, International Tournaments €129, Euro Club €29). Karar: my.sportmonks.com > Subscriptions."
+      "note": "Deneme 29 Kas'ta bitiyor; iptal/değişiklik yoksa karttan aylık €257 + KDV çekilir (Growth €99, International Tournaments €129, Euro Club €29). Karar: my.sportmonks.com > Subscriptions. YENİ MAİL 29.11 21:32 (29 Kas 21:32 · Sportmonks · SportMonks sports data feeds invoice): 29.11 Sportmonks faturası no 269032 (taslak): Football Growth €99 + Euro Club Tournaments €29 = €128, KDV %0; satırdaki €257 tahmininden farklı.",
+      "invoice": {
+        "no": "269032",
+        "date": "2026-11-29",
+        "drive_url": "https://drive.google.com/file/d/1cdpNIB09CifoGeVZjiMpP6JCMbJBX3ui/view?usp=drivesdk"
+      }
     }
   ],
   "departments": [
@@ -1973,6 +1978,10 @@
       "summary": "HubSpot €320 bugün son gün; Ekim muhtasar ödeme teyidi yok (vade 26 Kas)",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Sportmonks 2026-11-29 no 269032 → https://drive.google.com/file/d/1cdpNIB09CifoGeVZjiMpP6JCMbJBX3ui/view?usp=drivesdk",
+          "at": "2026-11-29 21:32"
+        },
+        {
           "text": "Paraşüt'e 26.11 tarihinde aktarılan 2 banka işlemi (-20,00 TL 'CEP ŞUBE-HVL' ve -4,19 TL kesinti) eşleşmemiş durumda, Paraşüt banka sayfasından eşleştirilmeli. (kaynak: E-posta (27 Kas 14:35): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-27 14:36"
         },
@@ -2087,10 +2096,6 @@
         {
           "text": "Paraşüt 11 Kasım banka özeti: ISABELLA, JODIE ₺133.018,32 çıkış (IC Hospital, kapandı) ve Yeniben Elektronik'e ₺20.250 gönderim var; Paraşüt'te 5 işlem eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (12 Kas 08:30): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-12 08:30"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (11 Kas 2026, Garanti 73-9059586): iyzi üzerinden €96,00 müşteri tahsilatı (YENİBEN EL) ve €96,16 döviz satış çıkışı (INT DÖVİZ SATIŞ). 1 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (12 Kas 08:25): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-12 08:27"
         }
       ],
       "drawer": [
@@ -4440,7 +4445,7 @@
       ]
     }
   ],
-  "updated": "2026-11-29 21:21",
+  "updated": "2026-11-29 21:32",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4507,7 +4512,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1afe461590cbf6",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEEzN0M2RUVBMDdENjQ4OThBMkYA",
     "1a1b01a3ea930256",
     "1a1b0356b95e81f6",
@@ -4806,7 +4810,8 @@
     "1a220bd324d54f1c",
     "1a223e7d5e98ed61",
     "1a225f94f93690c5",
-    "1a2288a474bc9f1b"
+    "1a2288a474bc9f1b",
+    "1a2289415c3ec477"
   ],
   "feed_order": [
     "qt5dom",
