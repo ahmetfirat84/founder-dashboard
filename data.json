@@ -4188,6 +4188,10 @@
       ],
       "notes": [
         {
+          "text": "Cloudflare: 1 Aralık 2026'dan itibaren Observability (log/trace) ücretlendirmesi GB bazlı oluyor. Workers Paid hesapta dahil kotanın üstü ücretli olacak; kullanımı kontrol et. (kaynak: E-posta (30 Kas 19:00): Cloudflare · [Notice] Cloudflare Observability pricing c)",
+          "at": "2026-11-30 19:01"
+        },
+        {
           "text": "EnskAI destek yanıtı: Claude/ChatGPT connector yalnızca Elite pakette açık, şirket Starter'da. Ek kullanım ücreti yok, veriler AB'de tutuluyor. API tabanlı kendi aracımız hakkında teknik detay istendi, paket yükseltme kararı bekliyor. (kaynak: E-posta (30 Kas 14:36): EnskAI Support · Re: Please switch on the Claude connect)",
           "at": "2026-11-30 14:36"
         },
@@ -4302,10 +4306,6 @@
         {
           "text": "GitHub founder-dashboard 'pages build and deployment' çalışması başarısız: build geçti, deploy hata verdi (3 Kas 15:36 UTC). (kaynak: E-posta (3 Kas 18:36): Ahmet Fırat · [ahmetfirat84/founder-dashboard] Run failed)",
           "at": "2026-11-03 18:37"
-        },
-        {
-          "text": "Instagram mihenk.consulting hesabına yeni giriş bildirimi (Apple iPhone, İstanbul, 2 Kas 23:29 PDT). Size ait değilse güvenlik adımları gerekebilir. (kaynak: E-posta (3 Kas 10:29): Instagram · New login to Instagram from Instagram on Appl)",
-          "at": "2026-11-03 10:30"
         }
       ]
     },
@@ -4500,7 +4500,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 17:49",
+  "updated": "2026-11-30 19:01",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4511,7 +4511,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b19f188f1a571",
     "1a1b237ba52168d4",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRkJFMzQ5RTg1MzZGNThGQTQA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E5MTFCNzQ0Q0E3NTdGMjY3QzMA",
@@ -4810,7 +4809,8 @@
     "1a22c06b9d8d7fd7",
     "1a22c3dad337fc20",
     "1a22cc2c74ae9bb4",
-    "1a22cee2b175f353"
+    "1a22cee2b175f353",
+    "1a22d2ffb337ec4e"
   ],
   "feed_order": [
     "qt5dom",
