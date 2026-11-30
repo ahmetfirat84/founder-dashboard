@@ -1995,6 +1995,10 @@
       "summary": "HubSpot €320 bugün son gün; Ekim muhtasar ödeme teyidi yok (vade 26 Kas)",
       "notes": [
         {
+          "text": "Paraşüt haftalık özeti (30 Kas): bu hafta ödenecek 2 gider ₺120.000; gecikmiş ödemeler ₺1.424.905 (477 gider); gecikmiş tahsilatlar ₺836.693 (62 fatura); hesaptaki toplam para -₺1.846.983. (kaynak: E-posta (30 Kas 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
+          "at": "2026-11-30 04:04"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Turkcell Satış A.Ş. 2026-11-30 no SCI2026000048385 ₺37 → https://drive.google.com/file/d/1grS4fbTGOpXRspHD9Gvx2Urtv53pvIcr/view?usp=drivesdk",
           "at": "2026-11-30 01:01"
         },
@@ -2109,10 +2113,6 @@
         {
           "text": "İş Bankası e-posta (12 Kas): gecikmedeki kredi kartı borcu için 60 aya kadar yapılandırma teklifi; İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma menüsü, aylık ~%3,25 faiz (vergi-fon hariç). Yasal takip riski için karar verilmeli. (kaynak: E-posta (12 Kas 11:37): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
           "at": "2026-11-12 11:38"
-        },
-        {
-          "text": "Paraşüt 11 Kasım banka hareketleri: IC Hospital (ISABELLA, JODIE) ₺133.018,32 çıkış, Yeniben Elektronik ₺20.250 çıkış, ₺94.182,83 döviz satış girişi. 5 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (12 Kas 08:30): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-12 08:30"
         }
       ],
       "drawer": [
@@ -4462,7 +4462,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 01:01",
+  "updated": "2026-11-30 04:04",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4529,7 +4529,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b06ace4b2c293",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE3MzkzQkI0MEFEOEQxODBGQzIA",
     "1a1b08c2447e183b",
     "1a1b0efd1136e728",
@@ -4828,7 +4827,8 @@
     "1a2289415c3ec477",
     "1a2289497c1412a2",
     "1a2293861d442a20",
-    "1a2295366363a3aa"
+    "1a2295366363a3aa",
+    "1a229fb0b2413b90"
   ],
   "feed_order": [
     "qt5dom",
