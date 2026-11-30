@@ -4164,6 +4164,10 @@
       ],
       "notes": [
         {
+          "text": "EnskAI destek yanıtı: Claude/ChatGPT connector yalnızca Elite pakette açık, şirket Starter'da. Ek kullanım ücreti yok, veriler AB'de tutuluyor. API tabanlı kendi aracımız hakkında teknik detay istendi, paket yükseltme kararı bekliyor. (kaynak: E-posta (30 Kas 14:36): EnskAI Support · Re: Please switch on the Claude connect)",
+          "at": "2026-11-30 14:36"
+        },
+        {
           "text": "Apps Script 'asistan-mail-to-dashboard' 28-29 Kasım'da 4 kez sunucu hatasıyla çalışamadı; bu sürede gelen e-postalar işlenmemiş olabilir. (kaynak: E-posta (30 Kas 00:31): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-11-30 00:32"
         },
@@ -4278,10 +4282,6 @@
         {
           "text": "Instagram mihenk.consulting hesabına yeni giriş bildirimi (Apple iPhone, İstanbul, 2 Kas 23:29 PDT). Size ait değilse güvenlik adımları gerekebilir. (kaynak: E-posta (3 Kas 10:29): Instagram · New login to Instagram from Instagram on Appl)",
           "at": "2026-11-03 10:30"
-        },
-        {
-          "text": "Mail teslim edilemedi: s.demirkirmaz@jacques-d.com adresi alıcı sunucu tarafından reddedildi (550 5.4.1). Alternatif adresle ya da başka kanalla tekrar ulaşmak gerekebilir. (kaynak: E-posta (2 Kas 12:13): Mail Delivery Subsystem · Delivery Status Notification (F)",
-          "at": "2026-11-02 12:14"
         }
       ]
     },
@@ -4476,7 +4476,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 13:36",
+  "updated": "2026-11-30 14:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4487,7 +4487,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b12bc7c0664cb",
     "1a1b131019eb78cf",
     "1a1b14f077284492",
     "1a1b19f188f1a571",
@@ -4786,7 +4785,8 @@
     "1a22ad92dc68876e",
     "1a22b84e7187d11f",
     "1a22c0496d1fd94d",
-    "1a22c06b9d8d7fd7"
+    "1a22c06b9d8d7fd7",
+    "1a22c3dad337fc20"
   ],
   "feed_order": [
     "qt5dom",
