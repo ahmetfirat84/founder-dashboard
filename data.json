@@ -1270,6 +1270,24 @@
       "due_date": "2026-12-15",
       "title": "Turkcell Satış A.Ş.",
       "note": "Gecikme faizi faturası SCI2026000048385 (30.11.2026, 47 gün faiz, KDV dahil ₺36,68); faize konu fatura SCI2026000033576."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Vergi",
+      "party": "Vergi Dairesi (KDV Ekim 2026)",
+      "amount": "₺791",
+      "due": "Bugün 30 Kas (vade 28.11 geçti)",
+      "uid": "sihp3g",
+      "source": "mail-gelen",
+      "origin": "E-posta (30 Kas 17:01): Yasemin Hizarci · EKİM/2026 KDV ÖDEMESİ",
+      "wamid": "1a22cc2c74ae9bb4",
+      "mail_thread": "1a22cc2c74ae9bb4",
+      "imp": "high",
+      "plan_date": "2026-11-30",
+      "amount_try": 791,
+      "due_date": "2026-11-28",
+      "title": "Vergi Dairesi (KDV Ekim 2026)",
+      "note": "Ekim 2026 KDV tahakkuk fişi (Zincirlikuyu VD, CPA Türk/Yasemin Hızarcı): KDV tahakkuk ₺168.188,67, mahsup ₺315.283,52, ödenecek yalnız 5035 kalemi ₺791. CPA Türk: ödeme günü bugün."
     }
   ],
   "departments": [
@@ -4476,7 +4494,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 14:36",
+  "updated": "2026-11-30 17:02",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4487,7 +4505,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b131019eb78cf",
     "1a1b14f077284492",
     "1a1b19f188f1a571",
     "1a1b237ba52168d4",
@@ -4786,7 +4803,8 @@
     "1a22b84e7187d11f",
     "1a22c0496d1fd94d",
     "1a22c06b9d8d7fd7",
-    "1a22c3dad337fc20"
+    "1a22c3dad337fc20",
+    "1a22cc2c74ae9bb4"
   ],
   "feed_order": [
     "qt5dom",
