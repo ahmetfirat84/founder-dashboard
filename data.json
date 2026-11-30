@@ -2009,6 +2009,10 @@
       "summary": "HubSpot hesabı askıda (€320, hemen öde); Ekim muhtasar ödeme teyidi yok (vade 26 Kas)",
       "notes": [
         {
+          "text": "Paraşüt: O2 Sağlık Eğitim Danışmanlık için her ayın son gününe ₺67.500 tekrarlayan fatura kaydı oluşturuldu (Cemre-UBER); fatura yönü (kesilen/gelen) doğrulanacak. (kaynak: E-posta (30 Kas 08:06): Paraşüt · Tekrarlayan Fatura Kaydınız Oluşturuldu)",
+          "at": "2026-11-30 08:07"
+        },
+        {
           "text": "Paraşüt: O2 Sağlık Eğitim Danışmanlık'a bağlı tekrarlayan fatura kaydı oluşturuldu (Cemre-UBER, ₺67.500, her ayın son günü). Yön (gelen/giden) belirsiz. (kaynak: E-posta (30 Kas 08:06): Paraşüt · Tekrarlayan Fatura Kaydınız Oluşturuldu)",
           "at": "2026-11-30 08:07"
         },
@@ -2123,10 +2127,6 @@
         {
           "text": "Paraşüt bildirimi (13 Kas): 12 Kas'ta İş Bankası'ndan iki çıkış (₺2.000 ve ₺3.000, toplam ₺5.000, İşCep kredi kartı borç ödemesi) Paraşüt'e aktarıldı ama eşleşmemiş. Paraşüt'te banka hesabından eşleştirilmeli; r12 İş Bankası kart borcuyla ilişkili olabilir. (kaynak: E-posta (13 Kas 08:31): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-13 08:31"
-        },
-        {
-          "text": "Uber B.V. e-faturası geldi (temel 54,78 TL, Paraşüt bildirimi 12 Kas). Küçük tutar, Paraşüt'te kabul/red durumu kontrol edilmeli. (kaynak: E-posta (12 Kas 17:41): Paraşüt · Yeni bir e-Faturanız var)",
-          "at": "2026-11-12 17:42"
         }
       ],
       "drawer": [
@@ -4543,7 +4543,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b08c2447e183b",
     "1a1b0efd1136e728",
     "1a1b11008408a788",
     "1a1b12bbf8fa0d88",
@@ -4842,7 +4841,8 @@
     "1a2293861d442a20",
     "1a2295366363a3aa",
     "1a229fb0b2413b90",
-    "1a22ad925c101c4e"
+    "1a22ad925c101c4e",
+    "1a22ad92dc68876e"
   ],
   "feed_order": [
     "qt5dom",
