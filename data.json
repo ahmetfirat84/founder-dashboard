@@ -4037,7 +4037,7 @@
           "amount": "",
           "urgency": "gray",
           "uid": "91zqrf",
-          "note": "YENİ MAİL 22.10 09:38 (22 Eki 09:37 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 22 Eki Kanyon Finans e-postası: açık borç ₺24.171,27, en kısa sürede ödeme talebi (Borçlar'daki Kanyon ev aidatı ile aynı tutar). YENİ MAİL 26.10 15:49 (26 Eki 15:49 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 26 Eki Kanyon Finans otomatik bildirimi: borç ₺24.171,27, ödeme talebi (Borçlar'daki Kanyon ev aidatı ile aynı tutar). YENİ MAİL 09.11 15:32 (9 Kas 15:31 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): Kanyon Finans 09.11: toplam borç ₺52.417,72, en kısa sürede ödeme istendi (otomatik bakiye bildirimi). YENİ MAİL 16.11 13:42 (16 Kas 13:41 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 16 Kas Kanyon Finans otomatik bildirimi: toplam borç ₺52.417,72, en kısa sürede ödeme talebi (vade belirtilmemiş). YENİ MAİL 23.11 14:56 (23 Kas 14:56 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 23 Kas Kanyon Finans otomatik bildirimi: toplam borç ₺52.417,72, en kısa sürede ödeme talebi."
+          "note": "YENİ MAİL 22.10 09:38 (22 Eki 09:37 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 22 Eki Kanyon Finans e-postası: açık borç ₺24.171,27, en kısa sürede ödeme talebi (Borçlar'daki Kanyon ev aidatı ile aynı tutar). YENİ MAİL 26.10 15:49 (26 Eki 15:49 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 26 Eki Kanyon Finans otomatik bildirimi: borç ₺24.171,27, ödeme talebi (Borçlar'daki Kanyon ev aidatı ile aynı tutar). YENİ MAİL 09.11 15:32 (9 Kas 15:31 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): Kanyon Finans 09.11: toplam borç ₺52.417,72, en kısa sürede ödeme istendi (otomatik bakiye bildirimi). YENİ MAİL 16.11 13:42 (16 Kas 13:41 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 16 Kas Kanyon Finans otomatik bildirimi: toplam borç ₺52.417,72, en kısa sürede ödeme talebi (vade belirtilmemiş). YENİ MAİL 23.11 14:56 (23 Kas 14:56 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 23 Kas Kanyon Finans otomatik bildirimi: toplam borç ₺52.417,72, en kısa sürede ödeme talebi. YENİ MAİL 30.11 11:14 (30 Kas 11:14 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 30 Kas Kanyon Finans otomatik mesajı: toplam borç ₺52.417,72, en kısa sürede ödeme isteniyor (r23/r24 aidat ve tüketim kalemleriyle örtüşüyor olabilir, doğrulanacak)."
         },
         {
           "text": "Superonline internet aboneliği 21 Eyl'de askıya alınıp 28 Eyl'de yeniden açılmış: ödeme düzenini kontrol et",
@@ -4476,7 +4476,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 08:07",
+  "updated": "2026-11-30 11:14",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -4543,7 +4543,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b0efd1136e728",
     "1a1b11008408a788",
     "1a1b12bbf8fa0d88",
     "1a1b12bc7c0664cb",
@@ -4842,7 +4841,8 @@
     "1a2295366363a3aa",
     "1a229fb0b2413b90",
     "1a22ad925c101c4e",
-    "1a22ad92dc68876e"
+    "1a22ad92dc68876e",
+    "1a22b84e7187d11f"
   ],
   "feed_order": [
     "qt5dom",
