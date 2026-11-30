@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,9 +8,9 @@
   ],
   "meetings": [
     {
-      "time": "19:00",
-      "title": "⚽ Fenerbahçe - Erzurumspor FK",
-      "note": "Fenerbahçe takvimi"
+      "time": "12:30",
+      "title": "& New Me_Weekly",
+      "note": "Hülya, Selin, Cemre · Google Meet"
     }
   ],
   "cash_alerts": [
@@ -1122,15 +1122,16 @@
       "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli"
     },
     {
-      "title": "HubSpot fatura 864025700 ödeme başarısız",
+      "title": "HubSpot hesabı askıda (fatura 864025700)",
       "action_type": "Ödeme",
       "category": "Abonelik",
       "party": "HubSpot",
       "amount": "€320",
-      "due": "28.11.2026",
-      "due_date": "2026-11-28",
-      "note": "Kart …0149 26 Kas'ta yine reddedildi (yeni uyarı maili); 28.11'de askıya alma riski. Yeniden dene veya ödeme yöntemini güncelle. YENİ MAİL 28.11 04:42 (28 Kas 04:41 · Todoist · Ahmet’s task(s) for 28 Nov 2026 → 1 due, 10+ overdue): Todoist hatırlatması (28 Kas): HubSpot €320 ödenmezse hesap bugün askıya alınacak.",
-      "uid": "enwcpv"
+      "due": "Hemen (askıda)",
+      "due_date": "2026-11-17",
+      "note": "30 Kas 04:55 maili: 17 Kas vadeli ödeme alınamadığı için hesap ASKIDA (Hub 143451706). Ödenirse erişim geri gelir; hesap kapatılırsa (terminate) geri döndürülemez. Account & Billing'den öde / kartı değiştir. Kart …0149 26 Kas'ta yine reddedildi (yeni uyarı maili); 28.11'de askıya alma riski. Yeniden dene veya ödeme yöntemini güncelle. YENİ MAİL 28.11 04:42 (28 Kas 04:41 · Todoist · Ahmet’s task(s) for 28 Nov 2026 → 1 due, 10+ overdue): Todoist hatırlatması (28 Kas): HubSpot €320 ödenmezse hesap bugün askıya alınacak.",
+      "uid": "enwcpv",
+      "urgency": "red"
     },
     {
       "action_type": "Ödeme",
@@ -1277,7 +1278,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-11-28 08:23",
+      "updated": "2026-11-30 07:47",
       "items": [
         {
           "uid": "s9mc5u",
@@ -1990,9 +1991,22 @@
           "source": "todoist",
           "plan_date": "2026-11-28",
           "feed": false
+        },
+        {
+          "text": "HubSpot hesabı ödeme yapılmadığı için ASKIDA (vadesi 17 Kas): bakiyeyi öde, yoksa hesap kalıcı olarak kapatılabilir",
+          "action_type": "Ödeme",
+          "category": "Abonelik",
+          "party": "HubSpot",
+          "amount": "€320",
+          "due": "Hemen (askıda)",
+          "due_date": "2026-11-17",
+          "owner": "Ahmet",
+          "source": "email",
+          "id": "1a22a29de9139263",
+          "feed": false
         }
       ],
-      "summary": "HubSpot €320 bugün son gün; Ekim muhtasar ödeme teyidi yok (vade 26 Kas)",
+      "summary": "HubSpot hesabı askıda (€320, hemen öde); Ekim muhtasar ödeme teyidi yok (vade 26 Kas)",
       "notes": [
         {
           "text": "Paraşüt haftalık özeti (30 Kas): bu hafta ödenecek 2 gider ₺120.000; gecikmiş ödemeler ₺1.424.905 (477 gider); gecikmiş tahsilatlar ₺836.693 (62 fatura); hesaptaki toplam para -₺1.846.983. (kaynak: E-posta (30 Kas 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
@@ -3105,7 +3119,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-11-29 21:21",
+      "updated": "2026-11-30 07:47",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3222,16 +3236,16 @@
           "plan_date": "2026-10-26"
         },
         {
-          "text": "Moana McRae, NZ'de kilo koçluğu yapan Sonia'yı (Mind Empowerment) referral ortaklığı için tanıştırdı: Sonia'ya yanıt yaz, yönlendirme modelini konuş.",
+          "text": "Sonia McIndoe (Mind Empowerment) yanıtladı: 6 birebir seans NZ$1.150; 12 haftalık grup NZ$800 peşin veya 12×NZ$75 (NZ GST dahil), referral ücretine açık. 30 dk görüşme saati seç: TR saatiyle 3 Ara 05:00-10:00 veya 3 Ara 23:00 - 4 Ara 09:00.",
           "action_type": "Yanıt",
           "category": "Satış",
-          "party": "Sonia (mindempowerment.co.nz)",
+          "party": "Sonia McIndoe (Mind Empowerment)",
           "amount": "",
-          "due": "",
-          "urgency": "gray",
+          "due": "2 Ara (görüşme saatini teyit et)",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a21bfd484afe1c2"
+          "id": "1a21bfd484afe1c2",
+          "due_date": "2026-12-02"
         },
         {
           "action_type": "Yanıt",
@@ -3249,7 +3263,7 @@
           "owner": ""
         }
       ],
-      "summary": "Sonia referral tanışması yanıt bekliyor; Ekim'den kalan açık işler gecikmiş görünüyor",
+      "summary": "Sonia fiyat ve görüşme saati gönderdi (2 Ara'ya kadar teyit); Ekim'den kalan açık işler gecikmiş görünüyor",
       "notes": [
         {
           "text": "Moana McRae (Oceanscape), NZ'de kilo koçluğu yapan Sonia'yı (mindempowerment.co.nz) bariatrik hastalar için referral ortaklığı amacıyla tanıttı; Sonia ile Ahmet'in iletişime geçmesi bekleniyor. (kaynak: E-posta (27 Kas 10:51): Moana McRae · E INTROS for Bari coaching)",
@@ -4462,7 +4476,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 04:04",
+  "updated": "2026-11-30 07:47",
   "review": [
     {
       "subject": "RE: Yeniben pay defteri ve güncel pay sahipleri listesi hk.",
@@ -9337,7 +9351,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-11-29",
+  "meetings_date": "2026-11-30",
   "directory": [
     {
       "id": "g5cmcp",
