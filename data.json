@@ -4315,7 +4315,7 @@
       "area": "Şahsi-Todo",
       "status": "gray",
       "summary": "Şahsi yapılacaklar",
-      "updated": "2026-11-24 12:02",
+      "updated": "2026-11-30 20:12",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -4442,6 +4442,22 @@
           "urgency": "gray",
           "text": "Allianz tamamlayıcı sağlık başvuru formu hazır: pci.allianz.com.tr üzerinden bilgileri girip tamamla (aracı: Küçükserim Sigorta)",
           "owner": ""
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "ABD vizesi",
+          "party": "US Visa Scheduling (İstanbul Konsolosluk)",
+          "amount": "",
+          "due": "12 Oca 2027 10:31 vize randevusu",
+          "uid": "raun2h",
+          "source": "mail-gelen",
+          "origin": "E-posta (30 Kas 20:12): do-not-reply@usvisascheduling.com · Randevu Teyidi",
+          "wamid": "1a22d71663f09033",
+          "mail_thread": "1a22d71663f09033",
+          "imp": "high",
+          "due_date": "2027-01-12",
+          "text": "ABD B1/B2 vize randevusu (İstanbul, konsolosluk). Belge teslim: Astoria İş Merkezi, Esentepe (Pick Up). Randevu barkodunu portaldan indir ve yazdır.",
+          "owner": ""
         }
       ],
       "notes": [
@@ -4500,7 +4516,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 19:01",
+  "updated": "2026-11-30 20:12",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4511,7 +4527,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b237ba52168d4",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRkJFMzQ5RTg1MzZGNThGQTQA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E5MTFCNzQ0Q0E3NTdGMjY3QzMA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzRTFCMURENDU4MDMwQUE0QTUA",
@@ -4810,7 +4825,8 @@
     "1a22c3dad337fc20",
     "1a22cc2c74ae9bb4",
     "1a22cee2b175f353",
-    "1a22d2ffb337ec4e"
+    "1a22d2ffb337ec4e",
+    "1a22d71663f09033"
   ],
   "feed_order": [
     "qt5dom",
