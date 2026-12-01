@@ -1315,6 +1315,22 @@
       "due_date": "2026-12-09",
       "title": "Kemal Şafak",
       "note": "Paraşüt ticari e-fatura (₺757). 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Aidat",
+      "party": "Kanyon",
+      "amount": "₺23.478,60",
+      "due": "Vade belirsiz",
+      "uid": "7iowm9",
+      "source": "mail-gelen",
+      "origin": "E-posta (1 Ara 15:39): Kanyon Muhasebe · Fatura Bilgisi",
+      "wamid": "1a2319dd04e63ce8",
+      "mail_thread": "1a2319dd04e63ce8",
+      "amount_try": 23478.6,
+      "urgency": "gray",
+      "title": "Kanyon",
+      "note": "Aralık 2026 konut aidat avansı (D9, BBN 0226), e-Arşiv KEB2026000004118, 01.12.2026; KDV hariç ₺19.565,50 + KDV ₺3.913,10. Apsiyon'dan ödenir."
     }
   ],
   "departments": [
@@ -2065,6 +2081,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-12-01 no KEB2026000004118 ₺23.479 → https://drive.google.com/file/d/1158KXeS2W8Az_D_hjtyARqjRl8l76NAb/view?usp=drivesdk",
+          "at": "2026-12-01 15:39"
+        },
+        {
           "text": "İş Bankası Ek Hesap (2024xxx6088) 03.11–30.11.2026 dönem özeti e-posta eki olarak geldi; ek içeriği okunamadı, tutar/bakiye kontrol edilmeli. (kaynak: E-posta (1 Ara 09:04): Turkiye Is Bankasi A.S · İş Bankası 03.11.2026 - 30.11.20)",
           "at": "2026-12-01 09:05"
         },
@@ -2179,10 +2199,6 @@
         {
           "text": "Paraşüt: 14.11 banka işlemleri aktarıldı. €2.000 çıkış (Ahmet Faruk Fırat) ve €2.000 giriş (Güde Fazıl Özde). 2 işlem Paraşüt'te eşleştirilmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (15 Kas 08:14): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-15 08:14"
-        },
-        {
-          "text": "Paraşüt 13 Kasım banka bildirimi: 17 eşleşmemiş işlem (çoğunlukla yıllık hesap özeti ücreti ₺104,50 / ₺2.090), ayrıca Yeniben'den ₺15.000 çıkış ve ₺16,76 banka gideri. Paraşüt'te banka hesabından eşleştirilecek. (kaynak: E-posta (14 Kas 08:17): Paraşüt · 18 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-14 08:18"
         }
       ],
       "drawer": [
@@ -4570,7 +4586,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 15:23",
+  "updated": "2026-12-01 15:39",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4581,7 +4597,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b7d3d056ca33f",
     "1a1b7deccbaa781e",
     "1a1b7decd8b3e7d4",
     "1a1b9bcded998480",
@@ -4880,7 +4895,8 @@
     "1a2307cbbf0dec47",
     "1a230dd345c369fe",
     "1a23180cf305de96",
-    "1a2318ef1ffc1942"
+    "1a2318ef1ffc1942",
+    "1a2319dd04e63ce8"
   ],
   "feed_order": [
     "qt5dom",
