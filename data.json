@@ -4242,6 +4242,10 @@
       ],
       "notes": [
         {
+          "text": "'Print alınacak evraklar' maili turker.ahmetoglu@kanyon.com.tr adresine teslim edilemedi (alıcı adresi bulunamadı); doğru iletişim adresi teyit edilmeli. (kaynak: E-posta (1 Ara 12:08): postmaster@eczacibasi.com.tr · Undeliverable: Print alına)",
+          "at": "2026-12-01 12:09"
+        },
+        {
           "text": "asistan-mail-to-dashboard Apps Script 30 Kas'ta 4 kez sunucu hatasıyla başarısız oldu; mail akışı kontrol edilmeli. (kaynak: E-posta (1 Ara 04:37): noreply-apps-scripts-notifications@googl · Summary of fai)",
           "at": "2026-12-01 04:38"
         },
@@ -4356,10 +4360,6 @@
         {
           "text": "Yahoo DMARC aggregate raporu (andnewme.com, 4 Kas): otomatik teknik bildirim, aksiyon gerektirmiyor. (kaynak: E-posta (4 Kas 12:54): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Sub)",
           "at": "2026-11-04 12:56"
-        },
-        {
-          "text": "TESLİM TUTANAK maili Kanyon'a (turker.ahmetoglu@kanyon.com.tr) ulaşmadı: alıcı adresi bulunamadı (550 5.1.10). Doğru adres teyit edilmeli. (kaynak: E-posta (4 Kas 10:47): postmaster@eczacibasi.com.tr · Undeliverable: Fwd: TESLİM)",
-          "at": "2026-11-04 10:48"
         }
       ]
     },
@@ -4570,7 +4570,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 10:24",
+  "updated": "2026-12-01 12:09",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4581,7 +4581,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b53fe0f9fbedf",
     "1a1b543343a81d4b",
     "1a1b5b0801438e7e",
     "1a1b7d3d056ca33f",
@@ -4880,7 +4879,8 @@
     "1a23007674dc832b",
     "1a23034f1230e261",
     "1a23054ae9912303",
-    "1a2307cbbf0dec47"
+    "1a2307cbbf0dec47",
+    "1a230dd345c369fe"
   ],
   "feed_order": [
     "qt5dom",
