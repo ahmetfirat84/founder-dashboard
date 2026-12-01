@@ -2049,6 +2049,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "Paraşüt 30 Kas banka özeti: İsCep kredi kartı borç ödemesi toplam ₺2.600 (₺2.500 + ₺100), KMH kredi ücreti ~₺3,34, FAST ile ₺500 giriş (Ahmet). 5 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (1 Ara 08:15): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-01 08:15"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Adobe 2026-11-30 no 3657596160 ₺558 → https://drive.google.com/file/d/1ngBZYGH3ZjeoflJ6IXZjB1WuoFOFSxHg/view?usp=drivesdk",
           "at": "2026-11-30 17:49"
         },
@@ -2162,10 +2166,6 @@
         },
         {
           "text": "12 Kas Garanti'den 11.000 TL MOBIL-FAST çıkışı ve 16,76 TL kesinti Paraşüt'e aktarıldı; 2 işlem eşleşmemiş, hangi ödeme olduğu doğrulanmalı. (kaynak: E-posta (13 Kas 08:56): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-13 08:57"
-        },
-        {
-          "text": "Paraşüt bildirimi (12 Kas): Garanti'den 11.000 TL FAST çıkışı (MOBIL-FAST-2062000272) ve 16,76 TL kesinti Paraşüt'e aktarıldı; 2 işlem henüz eşleşmemiş, Paraşüt banka sayfasından eşleştirilmeli. (kaynak: E-posta (13 Kas 08:56): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-13 08:57"
         }
       ],
@@ -4554,7 +4554,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 07:12",
+  "updated": "2026-12-01 08:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4565,7 +4565,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E5MTFCNzQ0Q0E3NTdGMjY3QzMA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzRTFCMURENDU4MDMwQUE0QTUA",
     "1a1b42d50bf22cae",
     "1a1b4da6c5a5a65a",
@@ -4864,7 +4863,8 @@
     "1a22cee2b175f353",
     "1a22d2ffb337ec4e",
     "1a22d71663f09033",
-    "1a22f3ff25c7eb5e"
+    "1a22f3ff25c7eb5e",
+    "1a23007583a40157"
   ],
   "feed_order": [
     "qt5dom",
