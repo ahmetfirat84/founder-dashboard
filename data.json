@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,9 +8,14 @@
   ],
   "meetings": [
     {
+      "time": "11:50",
+      "title": "DURUŞMA: İcra Hukuk, İtirazın Kaldırılması (2026/368)",
+      "note": "Çağlayan Adliyesi · davalı sensin; Daily ile çakışabilir"
+    },
+    {
       "time": "12:30",
-      "title": "& New Me_Weekly",
-      "note": "Hülya, Selin, Cemre · Google Meet"
+      "title": "& New Me_Daily",
+      "note": "Selin, Hülya, Cemre · Google Meet"
     }
   ],
   "cash_alerts": [
@@ -1302,7 +1307,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-11-30 07:47",
+      "updated": "2026-12-01 07:12",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2028,9 +2033,20 @@
           "source": "email",
           "id": "1a22a29de9139263",
           "feed": false
+        },
+        {
+          "text": "Paraşüt hatırlatması: O2 Sağlık Eğitim Danışmanlık'tan ₺67.500 tahsilat (Cemre-UBER fatura) bugün vadeli; faturanın yönünü doğrula, tahsilatı takip et.",
+          "action_type": "Ödeme",
+          "category": "Tahsilat",
+          "party": "O2 Sağlık Eğitim Danışmanlık",
+          "amount": "₺67.500",
+          "due": "1 Ara (bugün)",
+          "due_date": "2026-12-01",
+          "source": "email",
+          "id": "1a22f1f3b9717809"
         }
       ],
-      "summary": "HubSpot hesabı askıda (€320, hemen öde); Ekim muhtasar ödeme teyidi yok (vade 26 Kas)",
+      "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
           "text": "📎 fatura-gelen arşivlendi: Adobe 2026-11-30 no 3657596160 ₺558 → https://drive.google.com/file/d/1ngBZYGH3ZjeoflJ6IXZjB1WuoFOFSxHg/view?usp=drivesdk",
@@ -2817,7 +2833,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-11-27 07:05",
+      "updated": "2026-12-01 07:12",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3040,9 +3056,20 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a1c6aa75b3aefd9"
+        },
+        {
+          "text": "Ersun Bey Yeniben genel kurulu için hazirun cetvelini gönderdi (30 Kas, .doc ekli): kontrol et, gereken imza/işlemi tamamla.",
+          "action_type": "Belge",
+          "category": "Hukuk",
+          "party": "CPA Türk (Ersun Oruç)",
+          "amount": "",
+          "due": "Tarih belirtilmedi",
+          "urgency": "gray",
+          "source": "email",
+          "id": "1a22c06b9d8d7fd7"
         }
       ],
-      "summary": "Genel kurul bugün 14:00 (Hülya 1:1 ile çakışıyor)",
+      "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
           "text": "Aylin Koca, 27 Kasım 2026 Yeniben genel kuruluna Ankara'da olduğu için katılamayacağını bildirdi (16:55 e-posta). (kaynak: E-posta (26 Kas 19:55): Aylin Koca · Re: Yeniben genel kurul çağrısı, 27 Kasım 2)",
@@ -3143,7 +3170,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-11-30 07:47",
+      "updated": "2026-12-01 07:12",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3285,9 +3312,20 @@
           "due_date": "2026-12-03",
           "text": "Mind Empowerment bariatrik koçluk ortaklığı: taslak yanıtını oku ve görüş, 30 dk online görüşme için uygun saat seç. Ücretler NZD: birebir 6 seans $1.150, 12 hafta grup $800 (KDV dahil). Referans ücreti/gelir paylaşımı açık.",
           "owner": ""
+        },
+        {
+          "text": "William Morris (UK): Hülya HubSpot'ta seni etiketledi; hastayı ciddi bulmadığını ve devam etmeyeceğini yazdı. Lead durumuna karar ver.",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Hülya Alkan / William Morris",
+          "amount": "",
+          "due": "Tarih belirtilmedi",
+          "urgency": "gray",
+          "source": "email",
+          "id": "1a22e1f857425443"
         }
       ],
-      "summary": "Sonia fiyat ve görüşme saati gönderdi (2 Ara'ya kadar teyit); Ekim'den kalan açık işler gecikmiş görünüyor",
+      "summary": "Sonia görüşme saati 2 Ara'ya kadar teyit; William Morris için karar bekliyor; Ekim'den gecikmiş açık işler var",
       "notes": [
         {
           "text": "Moana McRae (Oceanscape), NZ'de kilo koçluğu yapan Sonia'yı (mindempowerment.co.nz) bariatrik hastalar için referral ortaklığı amacıyla tanıttı; Sonia ile Ahmet'in iletişime geçmesi bekleniyor. (kaynak: E-posta (27 Kas 10:51): Moana McRae · E INTROS for Bari coaching)",
@@ -4516,7 +4554,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 04:38",
+  "updated": "2026-12-01 07:12",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -9335,7 +9373,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-11-30",
+  "meetings_date": "2026-12-01",
   "directory": [
     {
       "id": "g5cmcp",
