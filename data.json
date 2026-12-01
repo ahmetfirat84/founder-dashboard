@@ -4274,6 +4274,10 @@
       ],
       "notes": [
         {
+          "text": "EnskAI (Georgi Ivanov): Elite yıllık €4.990 + KDV (ek kullanıcı €500/yıl), 1 yıl taahhüt; 30 dk demo teklifi, karar bekliyor. (kaynak: E-posta (1 Ara 18:46): Georgi Ivanov · Re: Please switch on the Claude connector)",
+          "at": "2026-12-01 18:47"
+        },
+        {
           "text": "Natro: 1 Ocak 2027 yenilemelerinde PHP 8.2 ve eski sürümlü siteler için paket tutarına %7 ile %20 arasında ek ücret uygulanacak; siteleri PHP 8.3+ sürümüne geçirmek bu ücreti önler. (kaynak: E-posta (1 Ara 15:22): Natro Müşteri Hizmetleri · PHP sürüm güncellemesi ve 1 Oc)",
           "at": "2026-12-01 15:23"
         },
@@ -4388,10 +4392,6 @@
         {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' 7 Kasım'da 4 kez hata verdi (sunucu hatası); e-posta aktarımı kontrol edilmeli. (kaynak: E-posta (8 Kas 00:16): noreply-apps-scripts-notifications@googl · Summary of fai)",
           "at": "2026-11-08 00:17"
-        },
-        {
-          "text": "DMARC aggregate raporu (andnewme.com, 5-6 Kasım 2026, Microsoft): bilgi amaçlı otomatik rapor, aksiyon gerekmiyor. (kaynak: E-posta (7 Kas 07:03): DMARC Aggregate Report · Report Domain: andnewme.com Subm)",
-          "at": "2026-11-07 07:04"
         }
       ]
     },
@@ -4602,7 +4602,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 16:30",
+  "updated": "2026-12-01 18:47",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4613,7 +4613,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b7decd8b3e7d4",
     "1a1b9bcded998480",
     "1a1b9de6451e0f2d",
     "1a1ba2cc2d70d190",
@@ -4912,7 +4911,8 @@
     "1a23180cf305de96",
     "1a2318ef1ffc1942",
     "1a2319dd04e63ce8",
-    "1a231cc2d211bfef"
+    "1a231cc2d211bfef",
+    "1a23249b25b77828"
   ],
   "feed_order": [
     "qt5dom",
