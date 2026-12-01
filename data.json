@@ -724,7 +724,7 @@
       "amount_try": 23478.6,
       "urgency": "gray",
       "title": "Kanyon",
-      "note": "Kasım 2026 konut aidat avansı (D9, Bağımsız Bölüm 0226), e-Arşiv KEB2026000003990, 02.11.2026; Apsiyon'dan ödenir 2026-11-05 dekont: ₺36.250 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/15YwVXSItslcbaaLo-0jVqhPtD9WkTnsk/view?usp=drivesdk",
+      "note": "Kasım 2026 konut aidat avansı (D9, Bağımsız Bölüm 0226), e-Arşiv KEB2026000003990, 02.11.2026; Apsiyon'dan ödenir 2026-11-05 dekont: ₺36.250 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/15YwVXSItslcbaaLo-0jVqhPtD9WkTnsk/view?usp=drivesdk YENİ MAİL 01.12 15:08 (1 Ara 15:07 · Kanyon · Kanyon tarafından düzenlenen KEB2026000004118 numaralı e-Arş): 01.12.2026'da yeni e-Arşiv faturası KEB2026000004118 düzenlendi, tutar aynı: ₺23.478,60.",
       "invoice": {
         "no": "KEB2026000003990",
         "date": "2026-11-02",
@@ -4570,7 +4570,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 12:09",
+  "updated": "2026-12-01 15:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4581,7 +4581,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b543343a81d4b",
     "1a1b5b0801438e7e",
     "1a1b7d3d056ca33f",
     "1a1b7deccbaa781e",
@@ -4880,7 +4879,8 @@
     "1a23034f1230e261",
     "1a23054ae9912303",
     "1a2307cbbf0dec47",
-    "1a230dd345c369fe"
+    "1a230dd345c369fe",
+    "1a23180cf305de96"
   ],
   "feed_order": [
     "qt5dom",
