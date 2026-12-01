@@ -2049,6 +2049,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "İş Bankası Ek Hesap (2024xxx6088) 03.11–30.11.2026 dönem özeti e-posta eki olarak geldi; ek içeriği okunamadı, tutar/bakiye kontrol edilmeli. (kaynak: E-posta (1 Ara 09:04): Turkiye Is Bankasi A.S · İş Bankası 03.11.2026 - 30.11.20)",
+          "at": "2026-12-01 09:05"
+        },
+        {
           "text": "Paraşüt bildirimi (30 Kas): İş Bankası kart borcuna 2.600 TL ödeme (2.500 + 100) yapıldı, ayrıca 500 TL FAST girişi ve küçük KMH ücretleri var; Paraşüt'te 5 eşleşmemiş banka işlemi eşleştirilmeli. (kaynak: E-posta (1 Ara 08:15): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-01 08:15"
         },
@@ -2162,10 +2166,6 @@
         },
         {
           "text": "Paraşüt 13 Kasım banka bildirimi: 17 eşleşmemiş işlem (çoğunlukla yıllık hesap özeti ücreti ₺104,50 / ₺2.090), ayrıca Yeniben'den ₺15.000 çıkış ve ₺16,76 banka gideri. Paraşüt'te banka hesabından eşleştirilecek. (kaynak: E-posta (14 Kas 08:17): Paraşüt · 18 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-14 08:18"
-        },
-        {
-          "text": "Paraşüt: 13 Kasım'da İş Bankası'ndan 18 banka işlemi aktarıldı; 17'si eşleşmedi (çoğu 'Hesap Özeti Ücreti' komisyon kayıtları, ayrıca Yeniben Elektronik'e -₺15.000 ve -₺16,76 çıkış). Paraşüt'te banka hesabı sayfasından eşleştirilmesi gerekiyor. (kaynak: E-posta (14 Kas 08:17): Paraşüt · 18 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-14 08:18"
         }
       ],
@@ -4554,7 +4554,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 08:15",
+  "updated": "2026-12-01 09:05",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4565,7 +4565,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b42d50bf22cae",
     "1a1b4da6c5a5a65a",
     "1a1b4fab578824a9",
     "1a1b53fe0f9fbedf",
@@ -4864,7 +4863,8 @@
     "1a22d71663f09033",
     "1a22f3ff25c7eb5e",
     "1a23007583a40157",
-    "1a23007674dc832b"
+    "1a23007674dc832b",
+    "1a23034f1230e261"
   ],
   "feed_order": [
     "qt5dom",
