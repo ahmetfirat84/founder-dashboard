@@ -1331,6 +1331,22 @@
       "urgency": "gray",
       "title": "Kanyon",
       "note": "Aralık 2026 konut aidat avansı (D9, BBN 0226), e-Arşiv KEB2026000004118, 01.12.2026; KDV hariç ₺19.565,50 + KDV ₺3.913,10. Apsiyon'dan ödenir."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Yazılım abonelik",
+      "party": "Google Workspace",
+      "amount": "",
+      "due": "4 Oca 2027 askıya alma",
+      "uid": "mm6uqi",
+      "source": "mail-gelen",
+      "origin": "E-posta (1 Ara 16:29): The Google Workspace Team · Ödeme sorunu: deparyapi.com için Google Workspace Business P",
+      "wamid": "1a231cc2d211bfef",
+      "mail_thread": "1a231cc2d211bfef",
+      "imp": "high",
+      "due_date": "2027-01-04",
+      "title": "Google Workspace",
+      "note": "deparyapi.com Google Workspace Business Plus son ödeme alınamadı; Yönetici konsolu > Faturalandırma'dan ödeme yöntemini güncelle, yoksa 4 Ocak'ta tüm kullanıcı hizmetleri askıya alınır."
     }
   ],
   "departments": [
@@ -4586,7 +4602,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 15:39",
+  "updated": "2026-12-01 16:30",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4597,7 +4613,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b7deccbaa781e",
     "1a1b7decd8b3e7d4",
     "1a1b9bcded998480",
     "1a1b9de6451e0f2d",
@@ -4896,7 +4911,8 @@
     "1a230dd345c369fe",
     "1a23180cf305de96",
     "1a2318ef1ffc1942",
-    "1a2319dd04e63ce8"
+    "1a2319dd04e63ce8",
+    "1a231cc2d211bfef"
   ],
   "feed_order": [
     "qt5dom",
