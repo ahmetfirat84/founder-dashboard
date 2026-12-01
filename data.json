@@ -1362,7 +1362,7 @@
       "imp": "high",
       "urgency": "orange",
       "title": "Google Workspace (andnewme.com)",
-      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde."
+      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli."
     }
   ],
   "departments": [
@@ -4629,7 +4629,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b9de6451e0f2d",
     "1a1ba2cc2d70d190",
     "1a1bad4caa46c811",
     "1a1bbba8b1bcacdc",
@@ -4928,7 +4927,8 @@
     "1a2319dd04e63ce8",
     "1a231cc2d211bfef",
     "1a23249b25b77828",
-    "1a23300bfa57efa9"
+    "1a23300bfa57efa9",
+    "1a23300b4cf08588"
   ],
   "feed_order": [
     "qt5dom",
