@@ -1347,6 +1347,22 @@
       "due_date": "2027-01-04",
       "title": "Google Workspace",
       "note": "deparyapi.com Google Workspace Business Plus son ödeme alınamadı; Yönetici konsolu > Faturalandırma'dan ödeme yöntemini güncelle, yoksa 4 Ocak'ta tüm kullanıcı hizmetleri askıya alınır."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Yazılım abonelik",
+      "party": "Google Workspace (andnewme.com)",
+      "amount": "",
+      "due": "Ödeme reddedildi, hizmet kesilebilir",
+      "uid": "ub5rsy",
+      "source": "mail-gelen",
+      "origin": "E-posta (1 Ara 22:06): Google Payments · Google Workspace: andnewme.com için ödeme reddedildi",
+      "wamid": "1a23300bfa57efa9",
+      "mail_thread": "1a23300bfa57efa9",
+      "imp": "high",
+      "urgency": "orange",
+      "title": "Google Workspace (andnewme.com)",
+      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde."
     }
   ],
   "departments": [
@@ -4602,7 +4618,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 18:47",
+  "updated": "2026-12-01 22:07",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4613,7 +4629,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b9bcded998480",
     "1a1b9de6451e0f2d",
     "1a1ba2cc2d70d190",
     "1a1bad4caa46c811",
@@ -4912,7 +4927,8 @@
     "1a2318ef1ffc1942",
     "1a2319dd04e63ce8",
     "1a231cc2d211bfef",
-    "1a23249b25b77828"
+    "1a23249b25b77828",
+    "1a23300bfa57efa9"
   ],
   "feed_order": [
     "qt5dom",
