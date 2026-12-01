@@ -4188,6 +4188,10 @@
       ],
       "notes": [
         {
+          "text": "asistan-mail-to-dashboard Apps Script 30 Kas'ta 4 kez sunucu hatasıyla başarısız oldu; mail akışı kontrol edilmeli. (kaynak: E-posta (1 Ara 04:37): noreply-apps-scripts-notifications@googl · Summary of fai)",
+          "at": "2026-12-01 04:38"
+        },
+        {
           "text": "Cloudflare: 1 Aralık 2026'dan itibaren Observability (log/trace) ücretlendirmesi GB bazlı oluyor. Workers Paid hesapta dahil kotanın üstü ücretli olacak; kullanımı kontrol et. (kaynak: E-posta (30 Kas 19:00): Cloudflare · [Notice] Cloudflare Observability pricing c)",
           "at": "2026-11-30 19:01"
         },
@@ -4302,10 +4306,6 @@
         {
           "text": "TESLİM TUTANAK maili Kanyon'a (turker.ahmetoglu@kanyon.com.tr) ulaşmadı: alıcı adresi bulunamadı (550 5.1.10). Doğru adres teyit edilmeli. (kaynak: E-posta (4 Kas 10:47): postmaster@eczacibasi.com.tr · Undeliverable: Fwd: TESLİM)",
           "at": "2026-11-04 10:48"
-        },
-        {
-          "text": "GitHub founder-dashboard 'pages build and deployment' çalışması başarısız: build geçti, deploy hata verdi (3 Kas 15:36 UTC). (kaynak: E-posta (3 Kas 18:36): Ahmet Fırat · [ahmetfirat84/founder-dashboard] Run failed)",
-          "at": "2026-11-03 18:37"
         }
       ]
     },
@@ -4516,7 +4516,7 @@
       ]
     }
   ],
-  "updated": "2026-11-30 20:12",
+  "updated": "2026-12-01 04:38",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4527,7 +4527,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRkJFMzQ5RTg1MzZGNThGQTQA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E5MTFCNzQ0Q0E3NTdGMjY3QzMA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzRTFCMURENDU4MDMwQUE0QTUA",
     "1a1b42d50bf22cae",
@@ -4826,7 +4825,8 @@
     "1a22cc2c74ae9bb4",
     "1a22cee2b175f353",
     "1a22d2ffb337ec4e",
-    "1a22d71663f09033"
+    "1a22d71663f09033",
+    "1a22f3ff25c7eb5e"
   ],
   "feed_order": [
     "qt5dom",
