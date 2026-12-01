@@ -4242,6 +4242,10 @@
       ],
       "notes": [
         {
+          "text": "Natro: 1 Ocak 2027 yenilemelerinde PHP 8.2 ve eski sürümlü siteler için paket tutarına %7 ile %20 arasında ek ücret uygulanacak; siteleri PHP 8.3+ sürümüne geçirmek bu ücreti önler. (kaynak: E-posta (1 Ara 15:22): Natro Müşteri Hizmetleri · PHP sürüm güncellemesi ve 1 Oc)",
+          "at": "2026-12-01 15:23"
+        },
+        {
           "text": "'Print alınacak evraklar' maili turker.ahmetoglu@kanyon.com.tr adresine teslim edilemedi (alıcı adresi bulunamadı); doğru iletişim adresi teyit edilmeli. (kaynak: E-posta (1 Ara 12:08): postmaster@eczacibasi.com.tr · Undeliverable: Print alına)",
           "at": "2026-12-01 12:09"
         },
@@ -4356,10 +4360,6 @@
         {
           "text": "DMARC aggregate raporu (andnewme.com, 5-6 Kasım 2026, Microsoft): bilgi amaçlı otomatik rapor, aksiyon gerekmiyor. (kaynak: E-posta (7 Kas 07:03): DMARC Aggregate Report · Report Domain: andnewme.com Subm)",
           "at": "2026-11-07 07:04"
-        },
-        {
-          "text": "Yahoo DMARC aggregate raporu (andnewme.com, 4 Kas): otomatik teknik bildirim, aksiyon gerektirmiyor. (kaynak: E-posta (4 Kas 12:54): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Sub)",
-          "at": "2026-11-04 12:56"
         }
       ]
     },
@@ -4570,7 +4570,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 15:08",
+  "updated": "2026-12-01 15:23",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4581,7 +4581,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b5b0801438e7e",
     "1a1b7d3d056ca33f",
     "1a1b7deccbaa781e",
     "1a1b7decd8b3e7d4",
@@ -4880,7 +4879,8 @@
     "1a23054ae9912303",
     "1a2307cbbf0dec47",
     "1a230dd345c369fe",
-    "1a23180cf305de96"
+    "1a23180cf305de96",
+    "1a2318ef1ffc1942"
   ],
   "feed_order": [
     "qt5dom",
