@@ -1299,6 +1299,22 @@
       "due_date": "2026-11-28",
       "title": "Vergi Dairesi (KDV Ekim 2026)",
       "note": "Ekim 2026 KDV tahakkuk fişi (Zincirlikuyu VD, CPA Türk/Yasemin Hızarcı): KDV tahakkuk ₺168.188,67, mahsup ₺315.283,52, ödenecek yalnız 5035 kalemi ₺791. CPA Türk: ödeme günü bugün."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "",
+      "party": "Kemal Şafak",
+      "amount": "₺757",
+      "due": "8 gün içinde kabul/red",
+      "uid": "o07w8g",
+      "source": "mail-gelen",
+      "origin": "E-posta (1 Ara 09:39): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a23054ae9912303",
+      "mail_thread": "1a23054ae9912303",
+      "amount_try": 757,
+      "due_date": "2026-12-09",
+      "title": "Kemal Şafak",
+      "note": "Paraşüt ticari e-fatura (₺757). 8 gün içinde Paraşüt'te kabul veya red edilmeli."
     }
   ],
   "departments": [
@@ -4554,7 +4570,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 09:05",
+  "updated": "2026-12-01 09:40",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4565,7 +4581,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1b4da6c5a5a65a",
     "1a1b4fab578824a9",
     "1a1b53fe0f9fbedf",
     "1a1b543343a81d4b",
@@ -4864,7 +4879,8 @@
     "1a22f3ff25c7eb5e",
     "1a23007583a40157",
     "1a23007674dc832b",
-    "1a23034f1230e261"
+    "1a23034f1230e261",
+    "1a23054ae9912303"
   ],
   "feed_order": [
     "qt5dom",
