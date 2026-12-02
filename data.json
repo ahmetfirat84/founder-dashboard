@@ -4685,7 +4685,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 12:44",
+  "updated": "2026-12-02 13:18",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4696,7 +4696,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1bfd81400484d6",
     "1a07bea189a201ed",
     "1a0a8c164de211fa",
     "1a0f0c53058a928f",
@@ -4995,7 +4994,8 @@
     "1a23574d26227d16",
     "1a235d29cbc2d854",
     "1a235de35e4ac8e6",
-    "1a23623450f9f21c"
+    "1a23623450f9f21c",
+    "1a23642c6dd271e8"
   ],
   "feed_order": [
     "qt5dom",
@@ -9617,6 +9617,64 @@
   ],
   "meeting_notes": [
     {
+      "id": "uwhxg0",
+      "title": "& New Me_Daily",
+      "date": "2026-12-02",
+      "summary": "Toplantıda 8 aktif lead, fiyatlandırma ve ödeme takibi, doktor/hastane seçenekleri ile yeni Avustralya ve Romanya lead'leri değerlendirildi. Vesna'nın revizyon burun ameliyatı için 4.400 fiyatı korunacak, 400 depozito alınacak. AI ön analiz agent'ı önce arka planda test edilip bugün veya yarın kullanıcılara açılacak.",
+      "thread": "1a23642c6dd271e8",
+      "actions": [
+        {
+          "id": "9gradq",
+          "text": "Vesna'nın revizyon burun ameliyatı için 4.400 fiyatı korunarak 400 depozito alınacak ve hastanın iş yeriyle izin konusunu netleştirmesi takip edilecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Vesna",
+          "status": "proposed"
+        },
+        {
+          "id": "it99aw",
+          "text": "Yanıt vermeyen aktif lead'lere e-posta ve mesaj yoluyla yeniden ulaşılacak.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Yanıt vermeyen aktif lead'ler",
+          "status": "proposed"
+        },
+        {
+          "id": "tdbioe",
+          "text": "Uçak bileti için kesin tutar yerine ortalama fiyat gösterilecek ve fiyatın değişebileceği hastalara açıkça belirtilecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "z57e5l",
+          "text": "Hasta vaka fotoğrafları daha kaliteli toplanacak ve uygun doktor seçenekleriyle eşleştirilecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "cw8363",
+          "text": "AI ön analiz agent'ı arka plan testinin ardından kullanıcıların doğrudan görebileceği şekilde devreye alınacak.",
+          "dep": "ilksen",
+          "owner": "",
+          "due_date": "2026-12-03",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "826dao",
+          "text": "Agent'ın doğruluğu için son günlerdeki doktor görüşleri, vaka bazlı danışmalar ve exportlar sisteme yüklenecek.",
+          "dep": "ilksen",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        }
+      ]
+    },
+    {
       "id": "8uyd97",
       "title": "& New Me_Weekly",
       "date": "2026-11-30",
@@ -10628,63 +10686,6 @@
           "dep": "ecem",
           "owner": "",
           "party": "Taburcu olan hasta",
-          "status": "proposed"
-        }
-      ]
-    },
-    {
-      "id": "q9gfuq",
-      "title": "& New Me_Daily",
-      "date": "2026-10-22",
-      "summary": "Toplantıda leadlerin satışa dönüştürülmesi, ülkelere ve bütçelere göre fiyatlandırma ve tercüme paketleri, hasta operasyonları ve marketplace akışının geliştirilmesi ele alındı. Ekip, hızlı dijital satışlar ile yoğun insan desteği gerektiren uluslararası hastaları birbirinden ayırma konusunda aynı yönde ilerledi. Bir sonraki görüşme ertesi gün benzer saatte yapılacak.",
-      "thread": "1a1632fc81b456ef",
-      "actions": [
-        {
-          "id": "ocb2m6",
-          "text": "Selin Sezgin, fiyat nedeniyle bekleyen meme ve burun adaylarına daha uygun doktor ve paket seçenekleri ile yıl içi işlemler için daha düşük fiyatları iletecek.",
-          "dep": "zeynep",
-          "owner": "Selin Sezgin",
-          "party": "Meme ve burun adayları",
-          "status": "proposed"
-        },
-        {
-          "id": "2ovtx8",
-          "text": "Fiyat nedeniyle kesilen marketplace adaylarına maliyetleri düşürülmüş, kapsamı sadeleştirilmiş (do-it-yourself) yeni teklifler gönderilecek.",
-          "dep": "zeynep",
-          "owner": "",
-          "party": "Marketplace adayları",
-          "status": "proposed"
-        },
-        {
-          "id": "x76b3w",
-          "text": "Almanca, Fransızca ve Arapça için tercümenin dahil olduğu hazır paket seçenekleri oluşturulacak.",
-          "dep": "zeynep",
-          "owner": "Ahmet Fırat",
-          "party": "Arapça konuşan aday",
-          "status": "proposed"
-        },
-        {
-          "id": "9fs2u4",
-          "text": "Facebook ve Nimi paylaşımlarının altında yorum yapanları sisteme lead olarak düzenli aktaracak bir yapı kurulacak.",
-          "dep": "ilksen",
-          "owner": "Ahmet Fırat",
-          "party": "Facebook ve Nimi yorumcuları",
-          "status": "proposed"
-        },
-        {
-          "id": "ev3nmz",
-          "text": "Ameliyathaneye yakın, güvenilir ve uygun otellerden oluşan bir öneri listesi hazırlanacak.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "aafwcz",
-          "text": "Marketplace akış kayıtları toplu incelenip doktor profili butonu, kapatma/geri dönme seçenekleri ve güncel olmayan hastane bilgileri gibi eksikler giderilecek.",
-          "dep": "erkin",
-          "owner": "Ahmet Fırat",
-          "party": "",
           "status": "proposed"
         }
       ]
