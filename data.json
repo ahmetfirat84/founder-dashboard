@@ -4352,7 +4352,9 @@
           "due_date": "2026-12-06",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a2188b896c4d9f1"
+          "id": "1a2188b896c4d9f1",
+          "uid": "euxjzg",
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir."
         }
       ],
       "notes": [
@@ -4685,7 +4687,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 16:55",
+  "updated": "2026-12-02 18:33",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4696,7 +4698,6 @@
     }
   ],
   "asistan_seen": [
-    "1a0f0c53058a928f",
     "1a15382a4d7014e5",
     "1a15449c993ebd0b",
     "1a1bfea75e059d62",
@@ -4995,7 +4996,8 @@
     "1a23623450f9f21c",
     "1a23642c6dd271e8",
     "1a236acee8eac409",
-    "1a237090ec018a01"
+    "1a237090ec018a01",
+    "1a237632078f2538"
   ],
   "feed_order": [
     "qt5dom",
