@@ -1362,7 +1362,13 @@
       "imp": "high",
       "urgency": "orange",
       "title": "Google Workspace (andnewme.com)",
-      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli."
+      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir.",
+      "invoice": {
+        "no": "5757225137",
+        "date": "2026-11-30",
+        "amount_try": 1195.6,
+        "drive_url": "https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk"
+      }
     }
   ],
   "departments": [
@@ -2113,6 +2119,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-11-30 no 5757225137 ₺1.196 → https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk",
+          "at": "2026-12-02 06:16"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-12-01 no KEB2026000004118 ₺23.479 → https://drive.google.com/file/d/1158KXeS2W8Az_D_hjtyARqjRl8l76NAb/view?usp=drivesdk",
           "at": "2026-12-01 15:39"
         },
@@ -2227,10 +2237,6 @@
         {
           "text": "Emre Aktan talebi: GK (27 Kas) öncesi 2023-2025 bilanço, gelir tablosu ve varsa faaliyet raporlarının PDF'i paylaşılacak. (kaynak: E-posta (15 Kas 09:45): emre aktan · Yeniben Genel Kurul – Finansallar)",
           "at": "2026-11-15 09:46"
-        },
-        {
-          "text": "Paraşüt: 14.11 banka işlemleri aktarıldı. €2.000 çıkış (Ahmet Faruk Fırat) ve €2.000 giriş (Güde Fazıl Özde). 2 işlem Paraşüt'te eşleştirilmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (15 Kas 08:14): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-15 08:14"
         }
       ],
       "drawer": [
@@ -4618,7 +4624,7 @@
       ]
     }
   ],
-  "updated": "2026-12-01 22:07",
+  "updated": "2026-12-02 06:16",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4629,7 +4635,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ba2cc2d70d190",
     "1a1bad4caa46c811",
     "1a1bbba8b1bcacdc",
     "1a1bd4fbaae9f087",
@@ -4928,7 +4933,8 @@
     "1a231cc2d211bfef",
     "1a23249b25b77828",
     "1a23300bfa57efa9",
-    "1a23300b4cf08588"
+    "1a23300b4cf08588",
+    "1a234c0b34747909"
   ],
   "feed_order": [
     "qt5dom",
