@@ -4357,6 +4357,10 @@
       ],
       "notes": [
         {
+          "text": "asistan-mail-to-dashboard Apps Script betiği 1 Ara 16:22 ve 2 Ara 00:13'te geçici Google sunucu hatasıyla tamamlanamadı; mail akışını kontrol et. (kaynak: E-posta (2 Ara 16:54): noreply-apps-scripts-notifications@googl · Summary of fai)",
+          "at": "2026-12-02 16:55"
+        },
+        {
           "text": "EnskAI (Georgi Ivanov): Elite yıllık €4.990 + KDV (ek kullanıcı €500/yıl), 1 yıl taahhüt; 30 dk demo teklifi, karar bekliyor. (kaynak: E-posta (1 Ara 18:46): Georgi Ivanov · Re: Please switch on the Claude connector)",
           "at": "2026-12-01 18:47"
         },
@@ -4470,10 +4474,6 @@
         },
         {
           "text": "asistan-mail-to-dashboard Apps Script 7 Kasım 11:21'de 'Gmail operation not allowed' hatasıyla durdu; e-posta aktarımı yeniden yetkilendirilene kadar çalışmayabilir. (kaynak: E-posta (8 Kas 00:16): noreply-apps-scripts-notifications@googl · Summary of fai)",
-          "at": "2026-11-08 00:17"
-        },
-        {
-          "text": "Google Apps Script 'asistan-mail-to-dashboard' 7 Kasım'da 4 kez hata verdi (sunucu hatası); e-posta aktarımı kontrol edilmeli. (kaynak: E-posta (8 Kas 00:16): noreply-apps-scripts-notifications@googl · Summary of fai)",
           "at": "2026-11-08 00:17"
         }
       ]
@@ -4685,7 +4685,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 15:14",
+  "updated": "2026-12-02 16:55",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4696,7 +4696,6 @@
     }
   ],
   "asistan_seen": [
-    "1a0a8c164de211fa",
     "1a0f0c53058a928f",
     "1a15382a4d7014e5",
     "1a15449c993ebd0b",
@@ -4995,7 +4994,8 @@
     "1a235de35e4ac8e6",
     "1a23623450f9f21c",
     "1a23642c6dd271e8",
-    "1a236acee8eac409"
+    "1a236acee8eac409",
+    "1a237090ec018a01"
   ],
   "feed_order": [
     "qt5dom",
