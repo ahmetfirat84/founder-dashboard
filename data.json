@@ -1103,7 +1103,7 @@
       "amount_try": 6770.25,
       "urgency": "orange",
       "title": "Okara",
-      "note": "Okara abonelik ödemesi (Visa *0149) reddedildi; ödeme yöntemi güncellenmezse abonelik duracak. Aynı kart HubSpot ödemelerini de reddediyor. YENİ MAİL 24.11 20:45 (24 Kas 20:45 · Okara · ₺6,791.43 payment to Okara was unsuccessful again): 24 Kas 17:45 tekrar denendi, ₺6.791,43 yine reddedildi (Visa *0149); ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 28.11 23:45 (28 Kas 23:45 · Okara · ₺6,809.74 payment to Okara was unsuccessful again): 28 Kas 20:45 e-postası: Visa *0149 ile tekrar denendi, yine reddedildi; ödeme yöntemi güncellenmezse abonelik durur."
+      "note": "Okara abonelik ödemesi (Visa *0149) reddedildi; ödeme yöntemi güncellenmezse abonelik duracak. Aynı kart HubSpot ödemelerini de reddediyor. YENİ MAİL 24.11 20:45 (24 Kas 20:45 · Okara · ₺6,791.43 payment to Okara was unsuccessful again): 24 Kas 17:45 tekrar denendi, ₺6.791,43 yine reddedildi (Visa *0149); ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 28.11 23:45 (28 Kas 23:45 · Okara · ₺6,809.74 payment to Okara was unsuccessful again): 28 Kas 20:45 e-postası: Visa *0149 ile tekrar denendi, yine reddedildi; ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 02.12 15:14 (2 Ara 15:13 · Support Staff · Re: Reactivating our AI CMO Lite plan with the Black Friday ): Okara mail (2 Ara): Black Friday fiyatı bugün 17:00 (TR)’a kadar geçerli; Lite aylık planı dashboard’dan yeniden başlat, ilk ay $65, sonra $129/ay. Kartın çalıştığından emin ol."
     },
     {
       "action_type": "Ödeme",
@@ -4685,7 +4685,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 13:18",
+  "updated": "2026-12-02 15:14",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4696,7 +4696,6 @@
     }
   ],
   "asistan_seen": [
-    "1a07bea189a201ed",
     "1a0a8c164de211fa",
     "1a0f0c53058a928f",
     "1a15382a4d7014e5",
@@ -4995,7 +4994,8 @@
     "1a235d29cbc2d854",
     "1a235de35e4ac8e6",
     "1a23623450f9f21c",
-    "1a23642c6dd271e8"
+    "1a23642c6dd271e8",
+    "1a236acee8eac409"
   ],
   "feed_order": [
     "qt5dom",
