@@ -1362,7 +1362,7 @@
       "imp": "high",
       "urgency": "orange",
       "title": "Google Workspace (andnewme.com)",
-      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir.",
+      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: Your invoice is available for andnewme.c): Kasım 2026 Workspace faturası 5757225137 geldi, ₺1.195,60 (KDV 0%), karttan otomatik çekilecek; önceki ödeme reddedilmişti, kart bakiyesi/limiti kontrol edilmeli.",
       "invoice": {
         "no": "5757225137",
         "date": "2026-11-30",
@@ -2123,6 +2123,10 @@
           "at": "2026-12-02 06:16"
         },
         {
+          "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-11-30 no 5757225137 ₺1.196 → https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk",
+          "at": "2026-12-02 06:16"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-12-01 no KEB2026000004118 ₺23.479 → https://drive.google.com/file/d/1158KXeS2W8Az_D_hjtyARqjRl8l76NAb/view?usp=drivesdk",
           "at": "2026-12-01 15:39"
         },
@@ -2233,10 +2237,6 @@
         {
           "text": "Paraşüt haftalık özet (16 Kas): gecikmiş tahsilat ₺1.458.529 (66 fatura), gecikmiş gider ₺1.365.572 (474 gider), tüm ödenmemiş gider ₺2.528.659, hesap bakiyesi -₺1.196.210. (kaynak: E-posta (16 Kas 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-11-16 04:03"
-        },
-        {
-          "text": "Emre Aktan talebi: GK (27 Kas) öncesi 2023-2025 bilanço, gelir tablosu ve varsa faaliyet raporlarının PDF'i paylaşılacak. (kaynak: E-posta (15 Kas 09:45): emre aktan · Yeniben Genel Kurul – Finansallar)",
-          "at": "2026-11-15 09:46"
         }
       ],
       "drawer": [
@@ -4635,7 +4635,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1bad4caa46c811",
     "1a1bbba8b1bcacdc",
     "1a1bd4fbaae9f087",
     "1a1bdd542681495e",
@@ -4934,7 +4933,8 @@
     "1a23249b25b77828",
     "1a23300bfa57efa9",
     "1a23300b4cf08588",
-    "1a234c0b34747909"
+    "1a234c0b34747909",
+    "1a234c0a6c964a2d"
   ],
   "feed_order": [
     "qt5dom",
