@@ -194,7 +194,7 @@
       "title": "Orya Hotel",
       "amount": "₺67.589 (kalan; ₺35.000 ödendi)",
       "due": "19-23 Eki kısmi, 31 Eki kapanış",
-      "note": "Orya Hotel 17 Eki WhatsApp: toplam bakiye ₺102.588,57 (son fatura OHL2026000000236, €450 = ₺24.833,39, bunun yalnızca bir kalemi). Plan: önümüzdeki hafta (19-23 Eki) bir ödeme, ay sonuna (31 Eki) kadar kapanış. Provider borçları gider sheet'inde yok. KISMİ ÖDEME 2026-10-23: ₺35.000 ödendi, kalan ₺67.589. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim: Orya'dan ek 85 EUR e-fatura (Paraşüt), bakiyeye dahil olup olmadığı doğrulanmalı. YENİ MAİL 30.10 15:40 (30 Eki 15:39 · Paraşüt · Yeni bir e-Faturanız var): 30 Eki Paraşüt bildirimi: Orya'dan €85 ticari e-fatura geldi; 8 gün içinde (≈7 Kas) kabul/red edilmeli.",
+      "note": "Orya Hotel 17 Eki WhatsApp: toplam bakiye ₺102.588,57 (son fatura OHL2026000000236, €450 = ₺24.833,39, bunun yalnızca bir kalemi). Plan: önümüzdeki hafta (19-23 Eki) bir ödeme, ay sonuna (31 Eki) kadar kapanış. Provider borçları gider sheet'inde yok. KISMİ ÖDEME 2026-10-23: ₺35.000 ödendi, kalan ₺67.589. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim: Orya'dan ek 85 EUR e-fatura (Paraşüt), bakiyeye dahil olup olmadığı doğrulanmalı. YENİ MAİL 30.10 15:40 (30 Eki 15:39 · Paraşüt · Yeni bir e-Faturanız var): 30 Eki Paraşüt bildirimi: Orya'dan €85 ticari e-fatura geldi; 8 gün içinde (≈7 Kas) kabul/red edilmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Ara 2026: Garanti'den Orya Hotel'e ₺40.000 ödeme çıktı (Paraşüt bildirimi); bakiye buna göre düşülmeli.",
       "action_type": "Ödeme",
       "category": "Provider",
       "party": "Orya Hotel",
@@ -2119,6 +2119,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "1 Ara banka (Garanti) Paraşüt bildirimi: Orya Hotel'e ₺40.000 ödeme çıktı, Ahmet'ten ₺40.050 sermaye girişi, ₺8,38 masraf kesintisi. Paraşüt'te 3 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (2 Ara 08:14): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-02 08:14"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-11-30 no 5757225137 ₺1.196 → https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk",
           "at": "2026-12-02 06:16"
         },
@@ -2233,10 +2237,6 @@
         {
           "text": "iyzico şüpheli işlem bildirimi: ödeme ID 4310377782 dolandırıcılık filtresine takıldı ve incelemede. İnceleme sonucu gelene kadar ilgili ürün/hizmet için işlem yapılmaması isteniyor. (kaynak: E-posta (17 Kas 18:43): iyzico · Suspicious transaction detected)",
           "at": "2026-11-17 18:43"
-        },
-        {
-          "text": "Paraşüt haftalık özet (16 Kas): gecikmiş tahsilat ₺1.458.529 (66 fatura), gecikmiş gider ₺1.365.572 (474 gider), tüm ödenmemiş gider ₺2.528.659, hesap bakiyesi -₺1.196.210. (kaynak: E-posta (16 Kas 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
-          "at": "2026-11-16 04:03"
         }
       ],
       "drawer": [
@@ -4628,7 +4628,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 07:14",
+  "updated": "2026-12-02 08:14",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4639,7 +4639,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1bd4fbaae9f087",
     "1a1bdd542681495e",
     "1a1be60d8afae9e5",
     "1a1becb1b5b915d5",
@@ -4938,7 +4937,8 @@
     "1a23300b4cf08588",
     "1a234c0b34747909",
     "1a234c0a6c964a2d",
-    "1a234f5bfbace49c"
+    "1a234f5bfbace49c",
+    "1a2352c8acafe405"
   ],
   "feed_order": [
     "qt5dom",
