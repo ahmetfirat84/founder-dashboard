@@ -1130,7 +1130,7 @@
       "mail_thread": "1a20713c6c30fde2",
       "urgency": "gray",
       "title": "YourBusinessNumber",
-      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli"
+      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş."
     },
     {
       "title": "HubSpot hesabı askıda (fatura 864025700)",
@@ -4628,7 +4628,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 09:25",
+  "updated": "2026-12-02 09:33",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4639,7 +4639,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1becb1b5b915d5",
     "1a1befc61dbebb24",
     "1a1bf4a0f39e299f",
     "1a1bf63415f7ef61",
@@ -4938,7 +4937,8 @@
     "1a234f5bfbace49c",
     "1a2352c8acafe405",
     "1a2352c97bd6b09f",
-    "1a2356dc69374536"
+    "1a2356dc69374536",
+    "1a23574d26227d16"
   ],
   "feed_order": [
     "qt5dom",
