@@ -2133,6 +2133,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "iyzico toplu ödeme: Yeniben Elektronik hesabına 336,03 EUR yatırıldı (02.12.2026, işlem no 3516337907). (kaynak: E-posta (2 Ara 11:15): iyzico · Toplu ödemeniz gerçekleştirildi)",
+          "at": "2026-12-02 11:15"
+        },
+        {
           "text": "İş Bankası 685272023 no'lu üye işyeri POS mali koşul değişikliği bildirimi (2 Ara 2026): yeni oranlar ekte/tabloda, detay İşCep veya İnternet Şubesi'nden doğrulanacak; mail linkine tıklanmayacak. (kaynak: E-posta (2 Ara 09:25): Turkiye Is Bankasi A.S · 685272023 No'lu Üye İşyeri Mali )",
           "at": "2026-12-02 09:25"
         },
@@ -2247,10 +2251,6 @@
         {
           "text": "iyzico toplu ödeme: 18.11.2026 tarihinde Yeniben hesabına €139,21 yatırıldı (işlem no 3495869975); muhasebe eşleştirmesi için not. (kaynak: E-posta (18 Kas 11:08): iyzico · Toplu ödemeniz gerçekleştirildi)",
           "at": "2026-11-18 11:08"
-        },
-        {
-          "text": "Bolt yolculuk fişi: 17 Kas 2026, Helsinki–Espoo, €19.90 (KDV dahil), şirket kartı ••3399 ile çekildi. Gider kaydı için. (kaynak: E-posta (18 Kas 02:58): Bolt · Your Bolt ride on Tuesday)",
-          "at": "2026-11-18 02:58"
         }
       ],
       "drawer": [
@@ -4669,7 +4669,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 09:45",
+  "updated": "2026-12-02 11:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4680,7 +4680,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1befc61dbebb24",
     "1a1bf4a0f39e299f",
     "1a1bf63415f7ef61",
     "1a1bfd81400484d6",
@@ -4979,7 +4978,8 @@
     "1a2352c8acafe405",
     "1a2352c97bd6b09f",
     "1a2356dc69374536",
-    "1a23574d26227d16"
+    "1a23574d26227d16",
+    "1a235d29cbc2d854"
   ],
   "feed_order": [
     "qt5dom",
