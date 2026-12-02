@@ -2917,7 +2917,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-01 07:12",
+      "updated": "2026-12-02 11:28",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3151,6 +3151,22 @@
           "urgency": "gray",
           "source": "email",
           "id": "1a22c06b9d8d7fd7"
+        },
+        {
+          "action_type": "Sözleşme",
+          "category": "Sözleşme değişikliği",
+          "party": "Hepsipay (D Ödeme Elektronik Para)",
+          "amount": "",
+          "due": "Değişikliğe itiraz süresi 1 Oca 2027",
+          "uid": "yj61hf",
+          "source": "mail-gelen",
+          "origin": "E-posta (2 Ara 11:27): Hepsipay · Hepsipay Çerçeve Sözleşme Değişiklik Bilgilendirmesi",
+          "wamid": "1a235de35e4ac8e6",
+          "mail_thread": "1a235de35e4ac8e6",
+          "imp": "low",
+          "due_date": "2027-01-01",
+          "text": "Hepsipay çerçeve sözleşme değişikliği: 30 gün içinde itiraz edilmezse kabul sayılır, itiraz edilirse ücretsiz fesih hakkı var. Çağrı merkezi 4 Oca 2027'de 0850 252 40 16 olur. Güncel sözleşme: hepsipay.com/bireysel/sozlesmeler",
+          "owner": ""
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -4669,7 +4685,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 11:15",
+  "updated": "2026-12-02 11:28",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4680,7 +4696,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1bf4a0f39e299f",
     "1a1bf63415f7ef61",
     "1a1bfd81400484d6",
     "1a07bea189a201ed",
@@ -4979,7 +4994,8 @@
     "1a2352c97bd6b09f",
     "1a2356dc69374536",
     "1a23574d26227d16",
-    "1a235d29cbc2d854"
+    "1a235d29cbc2d854",
+    "1a235de35e4ac8e6"
   ],
   "feed_order": [
     "qt5dom",
