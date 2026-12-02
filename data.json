@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,14 +8,19 @@
   ],
   "meetings": [
     {
-      "time": "11:50",
-      "title": "DURUŞMA: İcra Hukuk, İtirazın Kaldırılması (2026/368)",
-      "note": "Çağlayan Adliyesi · davalı sensin; Daily ile çakışabilir"
-    },
-    {
       "time": "12:30",
       "title": "& New Me_Daily",
       "note": "Selin, Hülya, Cemre · Google Meet"
+    },
+    {
+      "time": "14:00",
+      "title": "Ahmet <> Hülya 1:1",
+      "note": "Hülya · Google Meet"
+    },
+    {
+      "time": "17:00",
+      "title": "Ahmet <> Selin 1:1",
+      "note": "Selin · Google Meet"
     }
   ],
   "cash_alerts": [
@@ -1377,7 +1382,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-01 07:12",
+      "updated": "2026-12-02 09:45",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2114,6 +2119,15 @@
           "due_date": "2026-12-01",
           "source": "email",
           "id": "1a22f1f3b9717809"
+        },
+        {
+          "text": "CPA Türk'ten 3 yıllık finansalları al",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j6V92jWRppq6rh9",
+          "source": "todoist",
+          "plan_date": "2026-12-02"
         }
       ],
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
@@ -3244,7 +3258,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-01 07:12",
+      "updated": "2026-12-02 09:45",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3397,6 +3411,24 @@
           "urgency": "gray",
           "source": "email",
           "id": "1a22e1f857425443"
+        },
+        {
+          "text": "Bella kısmi iade çöz (€550)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j587XMx52FQ5w39",
+          "source": "todoist",
+          "plan_date": "2026-12-02"
+        },
+        {
+          "text": "Aylin için doktorlarla görüş",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j6V8wJ54QxX6w99",
+          "source": "todoist",
+          "plan_date": "2026-12-02"
         }
       ],
       "summary": "Sonia görüşme saati 2 Ara'ya kadar teyit; William Morris için karar bekliyor; Ekim'den gecikmiş açık işler var",
@@ -3746,7 +3778,7 @@
       "name": "ERKİN",
       "area": "Investor Relations",
       "status": "red",
-      "updated": "2026-11-28 08:23",
+      "updated": "2026-12-02 09:45",
       "items": [
         {
           "text": "Slush Helsinki (18-19 Kas) katılım kararı bekliyor; katılım olursa yatırımcı toplantılarını planla",
@@ -3975,6 +4007,15 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a21d2570bea1fbc"
+        },
+        {
+          "text": "Yatırımcılarla online meeting organize et (bu hafta)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j66jGMPP6WVmPCh",
+          "source": "todoist",
+          "plan_date": "2026-12-02"
         }
       ],
       "summary": "Emre Aktan: finansallar ve görüşme günü; Claus maili teslim edilemedi",
@@ -4628,7 +4669,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 09:33",
+  "updated": "2026-12-02 09:45",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -9447,7 +9488,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-01",
+  "meetings_date": "2026-12-02",
   "directory": [
     {
       "id": "g5cmcp",
