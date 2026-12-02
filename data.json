@@ -4037,6 +4037,10 @@
       "summary": "Emre Aktan: finansallar ve görüşme günü; Claus maili teslim edilemedi",
       "notes": [
         {
+          "text": "Saf Investment (Ahmet Faik Taç, Chairman) tanıştırma e-postası: Andnewme ve Stratpharma tarafında iş birliği için Ahmet Faruk Fırat'ı Özkan Bey'e tanıtıyor; Özkan Bey'in iletişime geçmesi bekleniyor. (kaynak: E-posta (2 Ara 12:43): Ahmet Faik Taç · Andnewme & Saf Sağlık İş Birliği Hk.)",
+          "at": "2026-12-02 12:44"
+        },
+        {
           "text": "EEX Journey (Elisa Kitunen): Slush görüşmesi iptal edildi. Ocak-Şubat 2027 Advisory Board programı için başvuru açık, Helsinki seyahatleri şirkete ait. Aralık başı için Calendly görüşme linki var. (kaynak: E-posta (24 Kas 14:30): Elisa Kitunen · Slush follow-up: EEX Journey program)",
           "at": "2026-11-24 14:31"
         },
@@ -4151,10 +4155,6 @@
         {
           "text": "Slush New Nordics Healthtech Matchmaking başvurusu reddedildi (11 Kas). Sorular için organizatör: aleksandra@terkko.fi (kaynak: E-posta (11 Kas 12:24): Slush · [Slush 2026] Event application declined: New Nor)",
           "at": "2026-11-11 12:24"
-        },
-        {
-          "text": "Slush platformunda heal.health CTO Ulaş Mısırlıoğlu'ndan 18 Kasım görüşme talebi var (A11 standı, kan testi tanıtımı); yanıt verilmedi, Slush meeting planıyla birlikte değerlendirilecek. (kaynak: E-posta (10 Kas 17:47): Slush Platform · heal A11 standında 5 dakikada kan testi)",
-          "at": "2026-11-10 17:48"
         }
       ]
     },
@@ -4685,7 +4685,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 11:28",
+  "updated": "2026-12-02 12:44",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4696,7 +4696,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1bf63415f7ef61",
     "1a1bfd81400484d6",
     "1a07bea189a201ed",
     "1a0a8c164de211fa",
@@ -4995,7 +4994,8 @@
     "1a2356dc69374536",
     "1a23574d26227d16",
     "1a235d29cbc2d854",
-    "1a235de35e4ac8e6"
+    "1a235de35e4ac8e6",
+    "1a23623450f9f21c"
   ],
   "feed_order": [
     "qt5dom",
