@@ -2133,6 +2133,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: CK Boğaziçi Elektrik 2026-12-02 no BEA2026051935079 ₺565 → https://drive.google.com/file/d/1d31i8PWE750-XU4sISEe1T7ZSah4s_Ll/view?usp=drivesdk",
+          "at": "2026-12-02 19:33"
+        },
+        {
           "text": "iyzico toplu ödeme: Yeniben Elektronik hesabına 336,03 EUR yatırıldı (02.12.2026, işlem no 3516337907). (kaynak: E-posta (2 Ara 11:15): iyzico · Toplu ödemeniz gerçekleştirildi)",
           "at": "2026-12-02 11:15"
         },
@@ -2247,10 +2251,6 @@
         {
           "text": "iyzico (Yeniben): AMEX kartlarla yalnızca TL ödeme alınabiliyor, döviz kabulü açılmıyor. 4306576148 nolu ödeme banka kart hatasıyla reddedildi. (kaynak: E-posta (18 Kas 20:15): iyzico Destek · RE: American Express kartlarla ödeme kab)",
           "at": "2026-11-18 20:15"
-        },
-        {
-          "text": "iyzico toplu ödeme: 18.11.2026 tarihinde Yeniben hesabına €139,21 yatırıldı (işlem no 3495869975); muhasebe eşleştirmesi için not. (kaynak: E-posta (18 Kas 11:08): iyzico · Toplu ödemeniz gerçekleştirildi)",
-          "at": "2026-11-18 11:08"
         }
       ],
       "drawer": [
@@ -4486,7 +4486,7 @@
       "area": "Şahsi-Todo",
       "status": "gray",
       "summary": "Şahsi yapılacaklar",
-      "updated": "2026-11-30 20:12",
+      "updated": "2026-12-02 19:33",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -4629,6 +4629,23 @@
           "due_date": "2027-01-12",
           "text": "ABD B1/B2 vize randevusu (İstanbul, konsolosluk). Belge teslim: Astoria İş Merkezi, Esentepe (Pick Up). Randevu barkodunu portaldan indir ve yazdır.",
           "owner": ""
+        },
+        {
+          "action_type": "Ödeme",
+          "category": "Elektrik",
+          "party": "CK Boğaziçi Elektrik",
+          "amount": "₺565",
+          "due": "14 Ara",
+          "uid": "0nqj43",
+          "source": "mail-gelen",
+          "origin": "E-posta (2 Ara 19:33): CK Boğaziçi Elektrik Perakende Satış A.Ş · Fatura Bilgilendirme",
+          "wamid": "1a2379a683e0ba35",
+          "mail_thread": "1a2379a683e0ba35",
+          "imp": "low",
+          "amount_try": 565,
+          "due_date": "2026-12-14",
+          "text": "Etiler konut elektrik faturası BEA2026051935079 (03.11-02.12 dönemi), ödenecek ₺565,00; Garanti otomatik ödeme talimatı var, çekilmezse elle öde.",
+          "owner": ""
         }
       ],
       "notes": [
@@ -4687,7 +4704,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 18:33",
+  "updated": "2026-12-02 19:33",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4698,7 +4715,6 @@
     }
   ],
   "asistan_seen": [
-    "1a15382a4d7014e5",
     "1a15449c993ebd0b",
     "1a1bfea75e059d62",
     "1a1c007aae4f0c8f",
@@ -4997,7 +5013,8 @@
     "1a23642c6dd271e8",
     "1a236acee8eac409",
     "1a237090ec018a01",
-    "1a237632078f2538"
+    "1a237632078f2538",
+    "1a2379a683e0ba35"
   ],
   "feed_order": [
     "qt5dom",
