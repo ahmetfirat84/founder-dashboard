@@ -2119,6 +2119,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "İş Bankası 685272023 no'lu üye işyeri POS mali koşul değişikliği bildirimi (2 Ara 2026): yeni oranlar ekte/tabloda, detay İşCep veya İnternet Şubesi'nden doğrulanacak; mail linkine tıklanmayacak. (kaynak: E-posta (2 Ara 09:25): Turkiye Is Bankasi A.S · 685272023 No'lu Üye İşyeri Mali )",
+          "at": "2026-12-02 09:25"
+        },
+        {
           "text": "1 Ara banka (Garanti) Paraşüt bildirimi: Orya Hotel'e ₺40.000 ödeme çıktı, Ahmet'ten ₺40.050 sermaye girişi, ₺8,38 masraf kesintisi. Paraşüt'te 3 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (2 Ara 08:14): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-02 08:14"
         },
@@ -2233,10 +2237,6 @@
         {
           "text": "Bolt yolculuk fişi: 17 Kas 2026, Helsinki–Espoo, €19.90 (KDV dahil), şirket kartı ••3399 ile çekildi. Gider kaydı için. (kaynak: E-posta (18 Kas 02:58): Bolt · Your Bolt ride on Tuesday)",
           "at": "2026-11-18 02:58"
-        },
-        {
-          "text": "iyzico şüpheli işlem bildirimi: ödeme ID 4310377782 dolandırıcılık filtresine takıldı ve incelemede. İnceleme sonucu gelene kadar ilgili ürün/hizmet için işlem yapılmaması isteniyor. (kaynak: E-posta (17 Kas 18:43): iyzico · Suspicious transaction detected)",
-          "at": "2026-11-17 18:43"
         }
       ],
       "drawer": [
@@ -4628,7 +4628,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 08:14",
+  "updated": "2026-12-02 09:25",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4639,7 +4639,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1be60d8afae9e5",
     "1a1becb1b5b915d5",
     "1a1befc61dbebb24",
     "1a1bf4a0f39e299f",
@@ -4938,7 +4937,8 @@
     "1a234c0a6c964a2d",
     "1a234f5bfbace49c",
     "1a2352c8acafe405",
-    "1a2352c97bd6b09f"
+    "1a2352c97bd6b09f",
+    "1a2356dc69374536"
   ],
   "feed_order": [
     "qt5dom",
