@@ -3142,6 +3142,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "Google Analytics bildirimi (2 Ara): 01.02.2027'den itibaren GA'daki IP adresleri Google Ads ölçüm/kişiselleştirme için kullanılacak. AB/İngiltere/İsviçre ziyaretçileri için çerez rızası ve açıklama bağlantısı gerekli (EU User Consent Policy, KVKK ile birlikte incelenmeli). (kaynak: E-posta (2 Ara 07:14): Google Analytics · Use Google Analytics signals for Googl)",
+          "at": "2026-12-02 07:14"
+        },
+        {
           "text": "Aylin Koca, 27 Kasım 2026 Yeniben genel kuruluna Ankara'da olduğu için katılamayacağını bildirdi (16:55 e-posta). (kaynak: E-posta (26 Kas 19:55): Aylin Koca · Re: Yeniben genel kurul çağrısı, 27 Kasım 2)",
           "at": "2026-11-26 19:56"
         },
@@ -4624,7 +4628,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 06:16",
+  "updated": "2026-12-02 07:14",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4635,7 +4639,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1bbba8b1bcacdc",
     "1a1bd4fbaae9f087",
     "1a1bdd542681495e",
     "1a1be60d8afae9e5",
@@ -4934,7 +4937,8 @@
     "1a23300bfa57efa9",
     "1a23300b4cf08588",
     "1a234c0b34747909",
-    "1a234c0a6c964a2d"
+    "1a234c0a6c964a2d",
+    "1a234f5bfbace49c"
   ],
   "feed_order": [
     "qt5dom",
