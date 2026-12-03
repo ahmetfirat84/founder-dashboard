@@ -426,7 +426,7 @@
       "imp": "high",
       "due_date": "2026-10-21",
       "title": "Anthropic",
-      "note": "Claude Team kredi bakiyesi $1,11, günlük ~$0,56 harcamayla yaklaşık 2 günde bitiyor; kredi yüklenmezse ekip erişimi duracak. YENİ MAİL 19.10 17:23 (19 Eki 17:22 · Anthropic · Your organization is out of usage credits): 19 Eki 14:22 Anthropic bildirimi: kredi tamamen bitti, Claude kullanıcıları erişemiyor; kredi yüklenmeli (auto-reload de açılabilir). YENİ MAİL 20.10 10:20 (20 Eki 10:20 · Anthropic · Credits requested for New Me): Team planda bir üye kredi bittiği için devam edemiyor, admin'den kredi eklemesi istendi (20 Eki 07:20). YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic · Your subscription access has been paused): Ödeme başarısız, Team erişimi tüm üyeler için durduruldu; faturanın ödenmemesi halinde 15 gün içinde (yaklaşık 18 Kas) abonelik iptal edilir. YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Kas: $100 abonelik ödemesi Visa ••0333 ile çekilemedi, ödeme yöntemi güncellenmeli. YENİ MAİL 04.11 13:19 (4 Kas 13:17 · Anthropic, PBC · Your receipt from Anthropic, PBC #2525-4912-5300): 4 Kas'ta Team plan faturası LT2VPE3D-0012 ($100, 4 koltuk, 3 Kas–3 Ara) Visa ••0149 ile ödendi, makbuz 2525-4912-5300. YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic · Your subscription access has been paused): 3 Ara: abonelik ödemesi başarısız, tüm üyelerin erişimi duraklatıldı; 15 gün içinde ödenmezse abonelik iptal olur (ödeme tutarı mailde yok).",
+      "note": "Claude Team kredi bakiyesi $1,11, günlük ~$0,56 harcamayla yaklaşık 2 günde bitiyor; kredi yüklenmezse ekip erişimi duracak. YENİ MAİL 19.10 17:23 (19 Eki 17:22 · Anthropic · Your organization is out of usage credits): 19 Eki 14:22 Anthropic bildirimi: kredi tamamen bitti, Claude kullanıcıları erişemiyor; kredi yüklenmeli (auto-reload de açılabilir). YENİ MAİL 20.10 10:20 (20 Eki 10:20 · Anthropic · Credits requested for New Me): Team planda bir üye kredi bittiği için devam edemiyor, admin'den kredi eklemesi istendi (20 Eki 07:20). YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic · Your subscription access has been paused): Ödeme başarısız, Team erişimi tüm üyeler için durduruldu; faturanın ödenmemesi halinde 15 gün içinde (yaklaşık 18 Kas) abonelik iptal edilir. YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Kas: $100 abonelik ödemesi Visa ••0333 ile çekilemedi, ödeme yöntemi güncellenmeli. YENİ MAİL 04.11 13:19 (4 Kas 13:17 · Anthropic, PBC · Your receipt from Anthropic, PBC #2525-4912-5300): 4 Kas'ta Team plan faturası LT2VPE3D-0012 ($100, 4 koltuk, 3 Kas–3 Ara) Visa ••0149 ile ödendi, makbuz 2525-4912-5300. YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic · Your subscription access has been paused): 3 Ara: abonelik ödemesi başarısız, tüm üyelerin erişimi duraklatıldı; 15 gün içinde ödenmezse abonelik iptal olur (ödeme tutarı mailde yok). YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Ara: Anthropic $100 abonelik ödemesi kartta tahsil edilemedi, ödeme yönteminin güncellenmesi gerekiyor.",
       "invoice": {
         "no": "LT2VPE3D-0012",
         "date": "2026-11-03",
@@ -4783,7 +4783,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c48994879a346",
     "1a1c4a9584be1637",
     "1a1c4cac0a00265c",
     "1a1c4e45ce9f02c7",
@@ -5082,7 +5081,8 @@
     "1a23b29d04737fba",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0NkE4RkU2ODREMjYxQ0EyOEIA",
     "1a23b3b8aa45b9b2",
-    "1a23b5b4b95b7a6f"
+    "1a23b5b4b95b7a6f",
+    "1a23b5b48d3e94bb"
   ],
   "feed_order": [
     "qt5dom",
