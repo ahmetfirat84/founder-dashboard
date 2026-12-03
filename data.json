@@ -1381,6 +1381,21 @@
       "urgency": "gray",
       "title": "Kanyon",
       "note": "Kanyon D9 (BBN 0226) tüketim faturası KEC2026000003817, 30.11.2026: su, sıcak su ve ısıtma bedeli, KDV dahil ₺4.357,27. Ödeme Apsiyon üzerinden yapılır."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Kredi",
+      "party": "Akbank (Cemre kredisi)",
+      "amount": "₺6.800",
+      "due": "Her ayın 6'sı",
+      "uid": "yx3wz5",
+      "source": "whatsapp",
+      "origin": "WhatsApp (3 Ara 12:10, sesli not)",
+      "wamid": "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0NkE4RkU2ODREMjYxQ0EyOEIA",
+      "amount_try": 6800,
+      "due_date": "2026-12-06",
+      "title": "Akbank (Cemre kredisi)",
+      "note": "Cemre'nin Akbank kredisi aylık taksiti, her ayın 6'sında ödenecek."
     }
   ],
   "departments": [
@@ -4753,7 +4768,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 12:09",
+  "updated": "2026-12-03 12:10",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4764,7 +4779,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c47da2939b7e1",
     "1a1c47fca743ce11",
     "1a1c48981fda6c5e",
     "1a1c48994879a346",
@@ -5063,7 +5077,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
     "1a23b06676c6122a",
     "1a23b1a7bf29a7a6",
-    "1a23b29d04737fba"
+    "1a23b29d04737fba",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0NkE4RkU2ODREMjYxQ0EyOEIA"
   ],
   "feed_order": [
     "qt5dom",
@@ -10839,20 +10854,12 @@
   ],
   "extra_events": [
     {
-      "date": "2026-11-26",
-      "time": "12:30",
-      "title": "Ahmet Demirel ile buluşma",
-      "note": "Perşembe öğlen buluşma; iş takvimine taşındı",
-      "location": "Parle",
+      "date": "2026-12-06",
+      "time": "",
+      "title": "Cemre Akbank kredi ödemesi ₺6.800",
+      "note": "Her ayın 6'sında tekrarlanan aylık ödeme. Bu kayıt 6 Aralık için; sonraki aylar ayrıca eklenecek.",
+      "location": "",
       "calendar": "is"
-    },
-    {
-      "date": "2026-11-24",
-      "time": "19:00",
-      "title": "Melisalar ile yemek",
-      "note": "Cemre Yamaner'e davet gönderilecek: cemreyamaner@gmail.com",
-      "location": "Beko Ocakbaşı",
-      "calendar": "sahsi"
     }
   ],
   "payroll": {
