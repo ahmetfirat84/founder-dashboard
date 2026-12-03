@@ -2123,6 +2123,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "Paraşüt: 2 Aralık'ta Garanti hesabında 4 banka işlemi eşleşmemiş. Çıkışlar: 50.000 TL MOBIL-FAST havale, 525 TL Özel Sistem ekstre ücreti, 16,76 TL kesinti. Giriş: 50.500 TL CEP ŞUBE sermaye (Ahmet Faruk Fırat). Paraşüt'te eşleştirilecek. (kaynak: E-posta (3 Ara 08:07): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-03 08:08"
+        },
+        {
           "text": "Paraşüt 2 Aralık İş Bankası hareketleri: 8 işlem eşleşmemiş (Paraşüt'te banka hesabı sayfasından eşleştirilmeli). Girişler: Yeniben Elektronik ₺6.000, Ahmet Faruk Fırat ₺2.310. Çıkışlar: İşCep kredi kartı borç ödemesi ₺499 ve ₺2.310, döviz alış virmanı ₺5.808,71, masraf/vergi ₺11,62 + ₺7 + ₺140,02. (kaynak: E-posta (3 Ara 08:05): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-03 08:06"
         },
@@ -2237,10 +2241,6 @@
         {
           "text": "İş Bankası kredi kartı borcu için 60 aya kadar yapılandırma sunuluyor (İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma); aylık faiz %3,25 (vergi-fon hariç), %4,23 (dahil). Karar verilmedi. (kaynak: E-posta (19 Kas 10:58): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
           "at": "2026-11-19 10:59"
-        },
-        {
-          "text": "Paraşüt bildirimi: 18 Kasım 2026'da iyzi üzerinden €139,21 müşteri tahsilatı Garanti hesabına aktarıldı (eşleşmemiş banka işlemi yok). (kaynak: E-posta (19 Kas 08:06): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-19 08:06"
         }
       ],
       "drawer": [
@@ -4730,7 +4730,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 08:06",
+  "updated": "2026-12-03 08:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4741,7 +4741,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c007aae4f0c8f",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDkyMDk4RkQwQTc5RDEyMThFNgA=",
     "1a1c03458f920cce",
     "1a1c04b56587f416",
@@ -5040,7 +5039,8 @@
     "1a237632078f2538",
     "1a2379a683e0ba35",
     "1a23a4b879931cc3",
-    "1a23a4b922d25704"
+    "1a23a4b922d25704",
+    "1a23a4d21401ab0c"
   ],
   "feed_order": [
     "qt5dom",
