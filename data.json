@@ -2142,6 +2142,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "Akbank kredi borç bilgilendirmesi artık e-postaya değil Akbank Mobil > Mesajlarım'a düşüyor; Artı Para gecikmesi (r26) için oradan kontrol et. (kaynak: E-posta (3 Ara 12:08): Cemre Yamaner · Fwd: Kredi Borç Bilgileriniz hk.)",
+          "at": "2026-12-03 12:09"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-11-30 no KEC2026000003817 ₺4.357 → https://drive.google.com/file/d/1LOM3ZkQNrYCoKZGgsmBJe6OkQ17WBikF/view?usp=drivesdk",
           "at": "2026-12-03 11:52"
         },
@@ -2256,10 +2260,6 @@
         {
           "text": "Findeks Uyarı Hizmeti: kaydedilen koşullardan 2 tanesi gerçekleşti (22.11.2026). Detay için Findeks hesabından giriş yapılıp kontrol edilmeli; kredi kartı/kredi gecikmeleriyle ilişkili olabilir. (kaynak: E-posta (22 Kas 09:30): Findeks · Uyarı'dan Bildiriminiz Var!)",
           "at": "2026-11-22 09:30"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (20 Kas): 2 işlem eşleşmemiş, kesinti ₺4,19 ve döviz satış girişi ₺54,48 (EUR 54,483). Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (21 Kas 08:55): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-21 08:55"
         }
       ],
       "drawer": [
@@ -4753,7 +4753,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 11:52",
+  "updated": "2026-12-03 12:09",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4764,7 +4764,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c4797562821ed",
     "1a1c47da2939b7e1",
     "1a1c47fca743ce11",
     "1a1c48981fda6c5e",
@@ -5063,7 +5062,8 @@
     "1a23aa44dfa6d43a",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
     "1a23b06676c6122a",
-    "1a23b1a7bf29a7a6"
+    "1a23b1a7bf29a7a6",
+    "1a23b29d04737fba"
   ],
   "feed_order": [
     "qt5dom",
