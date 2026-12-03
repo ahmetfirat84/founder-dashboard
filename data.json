@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -11,16 +11,6 @@
       "time": "12:30",
       "title": "& New Me_Daily",
       "note": "Selin, Hülya, Cemre · Google Meet"
-    },
-    {
-      "time": "14:00",
-      "title": "Ahmet <> Hülya 1:1",
-      "note": "Hülya · Google Meet"
-    },
-    {
-      "time": "17:00",
-      "title": "Ahmet <> Selin 1:1",
-      "note": "Selin · Google Meet"
     }
   ],
   "cash_alerts": [
@@ -3274,7 +3264,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-02 09:45",
+      "updated": "2026-12-03 07:08",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3445,9 +3435,21 @@
           "uid": "td_6j6V8wJ54QxX6w99",
           "source": "todoist",
           "plan_date": "2026-12-02"
+        },
+        {
+          "text": "Vanessa TeAohuri King (NZ gastric sleeve): Hülya HubSpot'ta seni etiketledi, \"Neomi yeterince yardım etti diyor\"; konuşmaya bak, yanıtla.",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Hülya Alkan / Vanessa TeAohuri King",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "owner": "Ahmet",
+          "source": "email",
+          "id": "1a235543d9f7c8e4"
         }
       ],
-      "summary": "Sonia görüşme saati 2 Ara'ya kadar teyit; William Morris için karar bekliyor; Ekim'den gecikmiş açık işler var",
+      "summary": "Vanessa King konuşmasında etiketlendin; Sonia ve William Morris açık; Ekim'den gecikmiş işler var",
       "notes": [
         {
           "text": "Moana McRae (Oceanscape), NZ'de kilo koçluğu yapan Sonia'yı (mindempowerment.co.nz) bariatrik hastalar için referral ortaklığı amacıyla tanıttı; Sonia ile Ahmet'in iletişime geçmesi bekleniyor. (kaynak: E-posta (27 Kas 10:51): Moana McRae · E INTROS for Bari coaching)",
@@ -3689,8 +3691,8 @@
       "key": "ecem",
       "name": "ECEM",
       "area": "Operasyon & HR",
-      "status": "yellow",
-      "updated": "2026-11-12 22:18",
+      "status": "red",
+      "updated": "2026-12-03 07:08",
       "items": [
         {
           "text": "Payten e-ticaret sanal POS başvurusu (OP-432968) yazışması: son yanıt Payten'den, cevap bekliyor",
@@ -3739,9 +3741,21 @@
           "due_date": "2026-11-13",
           "text": "Hülya Alkan yıllık izin talebi (13-21 Kas, 6 gün, dönüş 23 Kas) Kolay İK'da onay bekliyor.",
           "owner": ""
+        },
+        {
+          "text": "Saf Sağlık iş birliği: Ahmet Faik Taç seni Özkan Ulusoy ile tanıştırdı (Stratpharma tarafı); Özkan Bey'le iletişime geç.",
+          "action_type": "Yanıt",
+          "category": "İş birliği",
+          "party": "Özkan Ulusoy (Saf Sağlık)",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "owner": "Ahmet",
+          "source": "email",
+          "id": "1a23623450f9f21c"
         }
       ],
-      "summary": "1 onay bekliyor",
+      "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
           "text": "Selin tamamlayıcı sigorta (kaynak: WhatsApp (24 Kas 12:09, yazılı))",
@@ -4163,8 +4177,8 @@
       "name": "İDARİ",
       "area": "İdari & Ofis",
       "status": "red",
-      "summary": "Netlify kredi %75; Turkcell ₺7.624,70 (8 Ara)",
-      "updated": "2026-11-27 07:05",
+      "summary": "Netlify kredisi bitti, production deploy durdu; Turkcell ₺7.624,70 (8 Ara)",
+      "updated": "2026-12-03 07:08",
       "items": [
         {
           "uid": "vlmdj8",
@@ -4343,7 +4357,7 @@
           "feed": false
         },
         {
-          "text": "Netlify kredilerinin %75'i kullanıldı (1000 kredi, dönem 7 Kas-6 Ara): deploy'ları sınırla ya da Pro plana geçişe karar ver.",
+          "text": "Netlify kredisi tükendi (2 Ara): production deploy ve Agent Runner durdu. Ek kredi al ya da 6 Aralık dönem yenilemesini bekle; 100 operasyonel kredi de biterse siteler askıya alınır.",
           "action_type": "Ödeme",
           "category": "Abonelik",
           "party": "Netlify",
@@ -4484,9 +4498,9 @@
       "key": "sahsi",
       "name": "AHMET",
       "area": "Şahsi-Todo",
-      "status": "gray",
-      "summary": "Şahsi yapılacaklar",
-      "updated": "2026-12-02 19:33",
+      "status": "red",
+      "summary": "EnskAI demo günü bekliyor; şahsi yapılacaklar",
+      "updated": "2026-12-03 07:08",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -4646,6 +4660,18 @@
           "due_date": "2026-12-14",
           "text": "Etiler konut elektrik faturası BEA2026051935079 (03.11-02.12 dönemi), ödenecek ₺565,00; Garanti otomatik ödeme talimatı var, çekilmezse elle öde.",
           "owner": ""
+        },
+        {
+          "text": "F-F Sport / EnskAI: Georgi 30 dk demo için bu hafta ya da gelecek hafta gün soruyor. Elite €4.990/yıl + ek kullanıcı €500 (KDV hariç); Assist WhatsApp asistanı Starter'a dahil diyor.",
+          "action_type": "Yanıt",
+          "category": "F-F Sport",
+          "party": "Georgi Ivanov (EnskAI)",
+          "amount": "€5.490/yıl (2 kullanıcı)",
+          "due": "",
+          "urgency": "gray",
+          "owner": "Ahmet",
+          "source": "email",
+          "id": "1a2243df2e4a9976"
         }
       ],
       "notes": [
@@ -4704,7 +4730,7 @@
       ]
     }
   ],
-  "updated": "2026-12-02 19:33",
+  "updated": "2026-12-03 07:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -9523,7 +9549,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-02",
+  "meetings_date": "2026-12-03",
   "directory": [
     {
       "id": "g5cmcp",
