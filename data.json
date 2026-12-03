@@ -4678,6 +4678,10 @@
       ],
       "notes": [
         {
+          "text": "VakıfBank yatırım hesabı mutabakatı: SPK gereği yılda bir kez yapılmalı, son gün 31.12.2026 (VakıfBank Mobil veya internet bankacılığı). (kaynak: E-posta (3 Ara 11:30): VAKIFBANK · Mutabakat Bilgilendirme)",
+          "at": "2026-12-03 11:30"
+        },
+        {
           "text": "SciSports'ta 'key' adlı yeni API anahtarı oluşturuldu (F-F Sport Assistant, 26 Aralık 2026'da sona erer). Sen oluşturmadıysan SciSports Developers portalından iptal et. (kaynak: E-posta (26 Kas 23:00): noreply@scisports.com · New API key: key)",
           "at": "2026-11-26 23:02"
         },
@@ -4732,7 +4736,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 10:58",
+  "updated": "2026-12-03 11:30",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4743,7 +4747,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c10505193a53c",
     "1a1c46290c29e391",
     "1a1c4797562821ed",
     "1a1c47da2939b7e1",
@@ -5042,7 +5045,8 @@
     "1a23a6ba98a8bd00",
     "1a23a8de27c6dd69",
     "1a23aa44dfa6d43a",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
+    "1a23b06676c6122a"
   ],
   "feed_order": [
     "qt5dom",
