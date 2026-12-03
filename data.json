@@ -824,7 +824,7 @@
       "amount_try": 184.99,
       "due_date": "2026-11-12",
       "title": "Apple (HiNoter AI Note Taker)",
-      "note": "HiNoter AI haftalık abonelik, ₺184,99 (KDV dahil), 12 Kasım'da yenileniyor. İstemiyorsan App Store'dan iptal et. YENİ MAİL 12.11 14:22 (12 Kas 14:21 · Apple · Your receipt from Apple.): 11 Kas'ta ₺184,99 ödendi (Apple makbuzu, Visa 0149); bir sonraki haftalık yenileme 19 Kasım 2026. YENİ MAİL 19.11 10:16 (19 Kas 10:16 · Apple · Your receipt from Apple.): Apple makbuzu (18 Kas 2026): ₺184,99 Visa ••3399 ile tahsil edildi; sonraki haftalık yenileme 26 Kas 2026. YENİ MAİL 26.11 10:11 (26 Kas 10:11 · Apple · Your receipt from Apple.): 25 Kasım'da ₺184,99 Apple'dan çekildi (makbuz); bir sonraki yenileme 3 Aralık 2026."
+      "note": "HiNoter AI haftalık abonelik, ₺184,99 (KDV dahil), 12 Kasım'da yenileniyor. İstemiyorsan App Store'dan iptal et. YENİ MAİL 12.11 14:22 (12 Kas 14:21 · Apple · Your receipt from Apple.): 11 Kas'ta ₺184,99 ödendi (Apple makbuzu, Visa 0149); bir sonraki haftalık yenileme 19 Kasım 2026. YENİ MAİL 19.11 10:16 (19 Kas 10:16 · Apple · Your receipt from Apple.): Apple makbuzu (18 Kas 2026): ₺184,99 Visa ••3399 ile tahsil edildi; sonraki haftalık yenileme 26 Kas 2026. YENİ MAİL 26.11 10:11 (26 Kas 10:11 · Apple · Your receipt from Apple.): 25 Kasım'da ₺184,99 Apple'dan çekildi (makbuz); bir sonraki yenileme 3 Aralık 2026. YENİ MAİL 03.12 13:20 (3 Ara 13:20 · Apple · Your receipt from Apple.): 2 Aralık'ta Apple'dan ₺184,99 tahsil edildi (Mastercard ••2051); sonraki yenileme 10 Aralık 2026."
     },
     {
       "action_type": "Ödeme",
@@ -4772,7 +4772,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 13:03",
+  "updated": "2026-12-03 13:20",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4783,7 +4783,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c4a9584be1637",
     "1a1c4cac0a00265c",
     "1a1c4e45ce9f02c7",
     "1a1c4e9e7ae2285a",
@@ -5082,7 +5081,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0NkE4RkU2ODREMjYxQ0EyOEIA",
     "1a23b3b8aa45b9b2",
     "1a23b5b4b95b7a6f",
-    "1a23b5b48d3e94bb"
+    "1a23b5b48d3e94bb",
+    "1a23b6b67810ef39"
   ],
   "feed_order": [
     "qt5dom",
