@@ -2123,6 +2123,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (2 Ara, Garanti 73-6292565): 4 banka işlemi Paraşüt'e aktarıldı ama eşleşmemiş. Kalemler: ₺50.000 MOBIL-FAST çıkış, ₺50.500 sermaye girişi (CEP ŞUBE-HVL, Ahmet Faruk Fırat), ₺525 Elektronik Hesap Özeti çıkışı, ₺16,76 kesinti. Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (3 Ara 08:07): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-03 08:08"
+        },
+        {
           "text": "Paraşüt: 2 Aralık'ta Garanti hesabında 4 banka işlemi eşleşmemiş. Çıkışlar: 50.000 TL MOBIL-FAST havale, 525 TL Özel Sistem ekstre ücreti, 16,76 TL kesinti. Giriş: 50.500 TL CEP ŞUBE sermaye (Ahmet Faruk Fırat). Paraşüt'te eşleştirilecek. (kaynak: E-posta (3 Ara 08:07): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-03 08:08"
         },
@@ -2237,10 +2241,6 @@
         {
           "text": "TCMB Sermaye Hareketleri Genelgesi değişikliği (20 Kas 2026, Garanti bilgilendirmesi): yurt dışı kredi kullanımı için bankaya bildirim, doğrudan yurt dışında kullanılan kredilerde 1 ay, 20 Kas öncesi kredilerde 3 ay. Cihan S. €10.000 kredisi için kapsam kontrol edilmeli. (kaynak: E-posta (20 Kas 15:19): Garanti BBVA · TCMB Sermaye Hareketleri Genelgesi Değişi)",
           "at": "2026-11-20 15:20"
-        },
-        {
-          "text": "İş Bankası kredi kartı borcu için 60 aya kadar yapılandırma sunuluyor (İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma); aylık faiz %3,25 (vergi-fon hariç), %4,23 (dahil). Karar verilmedi. (kaynak: E-posta (19 Kas 10:58): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
-          "at": "2026-11-19 10:59"
         }
       ],
       "drawer": [
@@ -4741,7 +4741,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDkyMDk4RkQwQTc5RDEyMThFNgA=",
     "1a1c03458f920cce",
     "1a1c04b56587f416",
     "1a1c0bb752d3ccfe",
@@ -5040,7 +5039,8 @@
     "1a2379a683e0ba35",
     "1a23a4b879931cc3",
     "1a23a4b922d25704",
-    "1a23a4d21401ab0c"
+    "1a23a4d21401ab0c",
+    "1a23a4d2d109ea24"
   ],
   "feed_order": [
     "qt5dom",
