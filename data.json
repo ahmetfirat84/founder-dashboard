@@ -4331,7 +4331,9 @@
           "category": "Ofis",
           "party": "Kanyon",
           "amount": "",
-          "urgency": "gray"
+          "urgency": "gray",
+          "uid": "h2kn6k",
+          "note": "YENİ MAİL 03.12 16:08 (3 Ara 16:07 · KANYON KONUT · C Blok Teras Girişinin Geçici Kapatılması Hakkında Bilgilend): 3 Ara 2026 duyurusu: C Blok teras girişi geçici olarak kapatıldı (Kanyon Konut bilgilendirmesi)."
         },
         {
           "text": "GBC'ye hazır mail taslağını gönder (dekont ekli): ödemeyi teyit ettir, yeni dönem faturası ve güncel sözleşmeyi iste",
@@ -4772,7 +4774,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 14:56",
+  "updated": "2026-12-03 16:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4783,7 +4785,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c4e9e7ae2285a",
     "1a1c553a53a47ae7",
     "19df7cdfe842f328",
     "19fae02dc4e1dd82",
@@ -5082,7 +5083,8 @@
     "1a23b5b48d3e94bb",
     "1a23b6b67810ef39",
     "1a23b75ef52cd81a",
-    "1a23bc2df3e21dc6"
+    "1a23bc2df3e21dc6",
+    "1a23c049edb80f9d"
   ],
   "feed_order": [
     "qt5dom",
