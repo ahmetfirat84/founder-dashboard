@@ -1727,7 +1727,7 @@
             "date": "2026-11-02",
             "amount_try": 26750
           },
-          "note": "YENİ MAİL 04.11 11:45 (4 Kas 11:44 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt e-faturası (04.11): Tetik Turizm ₺32.100, 8 gün içinde kabul/red gerekiyor (son gün ~12 Kas)."
+          "note": "YENİ MAİL 04.11 11:45 (4 Kas 11:44 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt e-faturası (04.11): Tetik Turizm ₺32.100, 8 gün içinde kabul/red gerekiyor (son gün ~12 Kas). 2026-12-03 dekont: ₺32.100 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/17QWAJyEPFyouT6ZXAJ6rQ2lwcFLt1HfR/view?usp=drivesdk"
         },
         {
           "text": "09/2026 KDV paketi: Ersun Bey'e KDV raporu, varsa KDV 2 faturaları, İşpos ve iyzico tahsilat dökümleri. Her ay 18–25'inde istiyor, KDV 2 son günü yaklaşık 25'i. Ağustos paketi 25 Eyl'de gitti, Eylül talebi henüz gelmedi.",
@@ -4732,7 +4732,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 09:43",
+  "updated": "2026-12-03 10:58",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4743,7 +4743,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c0cd48a483e9a",
     "1a1c10505193a53c",
     "1a1c46290c29e391",
     "1a1c4797562821ed",
@@ -5042,7 +5041,8 @@
     "1a23a69d2fdd28d9",
     "1a23a6ba98a8bd00",
     "1a23a8de27c6dd69",
-    "1a23aa44dfa6d43a"
+    "1a23aa44dfa6d43a",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA"
   ],
   "feed_order": [
     "qt5dom",
