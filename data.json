@@ -2123,6 +2123,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "Paraşüt: 2 Aralık banka işlemleri (İş Bankası) Paraşüt'e aktarıldı, 8 işlem eşleşmemiş; banka sayfasından eşleştirilmeli. (kaynak: E-posta (3 Ara 08:05): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-03 08:06"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: CK Boğaziçi Elektrik 2026-12-02 no BEA2026051935079 ₺565 → https://drive.google.com/file/d/1d31i8PWE750-XU4sISEe1T7ZSah4s_Ll/view?usp=drivesdk",
           "at": "2026-12-02 19:33"
         },
@@ -2237,10 +2241,6 @@
         {
           "text": "18 Kasım 2026: Garanti hesabına iyzi üzerinden €139,21 müşteri tahsilatı geldi, Paraşüt'e aktarıldı; eşleşmemiş banka işlemi yok. (kaynak: E-posta (19 Kas 08:06): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-11-19 08:06"
-        },
-        {
-          "text": "iyzico (Yeniben): AMEX kartlarla yalnızca TL ödeme alınabiliyor, döviz kabulü açılmıyor. 4306576148 nolu ödeme banka kart hatasıyla reddedildi. (kaynak: E-posta (18 Kas 20:15): iyzico Destek · RE: American Express kartlarla ödeme kab)",
-          "at": "2026-11-18 20:15"
         }
       ],
       "drawer": [
@@ -4730,7 +4730,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 07:08",
+  "updated": "2026-12-03 08:06",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4741,7 +4741,6 @@
     }
   ],
   "asistan_seen": [
-    "1a15449c993ebd0b",
     "1a1bfea75e059d62",
     "1a1c007aae4f0c8f",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDkyMDk4RkQwQTc5RDEyMThFNgA=",
@@ -5040,7 +5039,8 @@
     "1a236acee8eac409",
     "1a237090ec018a01",
     "1a237632078f2538",
-    "1a2379a683e0ba35"
+    "1a2379a683e0ba35",
+    "1a23a4b879931cc3"
   ],
   "feed_order": [
     "qt5dom",
