@@ -426,11 +426,11 @@
       "imp": "high",
       "due_date": "2026-10-21",
       "title": "Anthropic",
-      "note": "Claude Team kredi bakiyesi $1,11, günlük ~$0,56 harcamayla yaklaşık 2 günde bitiyor; kredi yüklenmezse ekip erişimi duracak. YENİ MAİL 19.10 17:23 (19 Eki 17:22 · Anthropic · Your organization is out of usage credits): 19 Eki 14:22 Anthropic bildirimi: kredi tamamen bitti, Claude kullanıcıları erişemiyor; kredi yüklenmeli (auto-reload de açılabilir). YENİ MAİL 20.10 10:20 (20 Eki 10:20 · Anthropic · Credits requested for New Me): Team planda bir üye kredi bittiği için devam edemiyor, admin'den kredi eklemesi istendi (20 Eki 07:20). YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic · Your subscription access has been paused): Ödeme başarısız, Team erişimi tüm üyeler için durduruldu; faturanın ödenmemesi halinde 15 gün içinde (yaklaşık 18 Kas) abonelik iptal edilir. YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Kas: $100 abonelik ödemesi Visa ••0333 ile çekilemedi, ödeme yöntemi güncellenmeli. YENİ MAİL 04.11 13:19 (4 Kas 13:17 · Anthropic, PBC · Your receipt from Anthropic, PBC #2525-4912-5300): 4 Kas'ta Team plan faturası LT2VPE3D-0012 ($100, 4 koltuk, 3 Kas–3 Ara) Visa ••0149 ile ödendi, makbuz 2525-4912-5300. YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic · Your subscription access has been paused): 3 Ara: abonelik ödemesi başarısız, tüm üyelerin erişimi duraklatıldı; 15 gün içinde ödenmezse abonelik iptal olur (ödeme tutarı mailde yok). YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Ara: Anthropic $100 abonelik ödemesi kartta tahsil edilemedi, ödeme yönteminin güncellenmesi gerekiyor.",
+      "note": "Claude Team kredi bakiyesi $1,11, günlük ~$0,56 harcamayla yaklaşık 2 günde bitiyor; kredi yüklenmezse ekip erişimi duracak. YENİ MAİL 19.10 17:23 (19 Eki 17:22 · Anthropic · Your organization is out of usage credits): 19 Eki 14:22 Anthropic bildirimi: kredi tamamen bitti, Claude kullanıcıları erişemiyor; kredi yüklenmeli (auto-reload de açılabilir). YENİ MAİL 20.10 10:20 (20 Eki 10:20 · Anthropic · Credits requested for New Me): Team planda bir üye kredi bittiği için devam edemiyor, admin'den kredi eklemesi istendi (20 Eki 07:20). YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic · Your subscription access has been paused): Ödeme başarısız, Team erişimi tüm üyeler için durduruldu; faturanın ödenmemesi halinde 15 gün içinde (yaklaşık 18 Kas) abonelik iptal edilir. YENİ MAİL 03.11 13:04 (3 Kas 13:03 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Kas: $100 abonelik ödemesi Visa ••0333 ile çekilemedi, ödeme yöntemi güncellenmeli. YENİ MAİL 04.11 13:19 (4 Kas 13:17 · Anthropic, PBC · Your receipt from Anthropic, PBC #2525-4912-5300): 4 Kas'ta Team plan faturası LT2VPE3D-0012 ($100, 4 koltuk, 3 Kas–3 Ara) Visa ••0149 ile ödendi, makbuz 2525-4912-5300. YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic · Your subscription access has been paused): 3 Ara: abonelik ödemesi başarısız, tüm üyelerin erişimi duraklatıldı; 15 gün içinde ödenmezse abonelik iptal olur (ödeme tutarı mailde yok). YENİ MAİL 03.12 13:03 (3 Ara 13:02 · Anthropic, PBC · $100.00 payment to Anthropic, PBC was unsuccessful): 3 Ara: Anthropic $100 abonelik ödemesi kartta tahsil edilemedi, ödeme yönteminin güncellenmesi gerekiyor. YENİ MAİL 03.12 14:56 (3 Ara 14:55 · Anthropic, PBC · Your receipt from Anthropic, PBC #2415-4129-4168): 3 Ara'da Team plan (4 kullanıcı) $100 Visa 0149 ile ödendi, makbuz 2415-4129-4168; dönem 3 Ara–3 Oca.",
       "invoice": {
-        "no": "LT2VPE3D-0012",
-        "date": "2026-11-03",
-        "drive_url": "https://drive.google.com/file/d/1HFRIruJ8hRJqxLuw4pk5WO6GVKT93idd/view?usp=drivesdk"
+        "no": "LT2VPE3D-0013",
+        "date": "2026-12-03",
+        "drive_url": "https://drive.google.com/file/d/1hgQ-l2crh29bE2fmBnsAA4r_G_Ibpusd/view?usp=drivesdk"
       }
     },
     {
@@ -2157,6 +2157,10 @@
       "summary": "HubSpot askı kaydı (€320) ve Ekim muhtasar ödeme teyidi açık; bugün O2 Sağlık ₺67.500 tahsilat vadesi",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-03 no LT2VPE3D-0013 → https://drive.google.com/file/d/1hgQ-l2crh29bE2fmBnsAA4r_G_Ibpusd/view?usp=drivesdk",
+          "at": "2026-12-03 14:56"
+        },
+        {
           "text": "Akbank kredi borç bilgilendirmesi artık e-postaya değil Akbank Mobil > Mesajlarım'a düşüyor; Artı Para gecikmesi (r26) için oradan kontrol et. (kaynak: E-posta (3 Ara 12:08): Cemre Yamaner · Fwd: Kredi Borç Bilgileriniz hk.)",
           "at": "2026-12-03 12:09"
         },
@@ -2271,10 +2275,6 @@
         {
           "text": "Scandic Helsinki Hub (Booking.com üzerinden, 22 Kas 2026) konaklama faturası e-postaya ekli geldi. Muhtemelen Helsinki Slush seyahati gideri; tutar ve ödeme durumu ekten kontrol edilmeli. (kaynak: E-posta (22 Kas 11:24): Scandic Helsinki Hub through Booking.com · Bill/Invoice )",
           "at": "2026-11-22 11:25"
-        },
-        {
-          "text": "Findeks Uyarı Hizmeti: kaydedilen koşullardan 2 tanesi gerçekleşti (22.11.2026). Detay için Findeks hesabından giriş yapılıp kontrol edilmeli; kredi kartı/kredi gecikmeleriyle ilişkili olabilir. (kaynak: E-posta (22 Kas 09:30): Findeks · Uyarı'dan Bildiriminiz Var!)",
-          "at": "2026-11-22 09:30"
         }
       ],
       "drawer": [
@@ -4772,7 +4772,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 13:32",
+  "updated": "2026-12-03 14:56",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4783,7 +4783,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c4e45ce9f02c7",
     "1a1c4e9e7ae2285a",
     "1a1c553a53a47ae7",
     "19df7cdfe842f328",
@@ -5082,7 +5081,8 @@
     "1a23b5b4b95b7a6f",
     "1a23b5b48d3e94bb",
     "1a23b6b67810ef39",
-    "1a23b75ef52cd81a"
+    "1a23b75ef52cd81a",
+    "1a23bc2df3e21dc6"
   ],
   "feed_order": [
     "qt5dom",
