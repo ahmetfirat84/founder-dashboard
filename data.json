@@ -4780,7 +4780,7 @@
       ]
     }
   ],
-  "updated": "2026-12-03 17:38",
+  "updated": "2026-12-03 17:39",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4788,10 +4788,16 @@
       "date": "2026-11-30T10:35:50.000Z",
       "thread": "1a22c06b9d8d7fd7",
       "note": "Bilinmeyen gönderen, onay gerekir"
+    },
+    {
+      "subject": "2023 2024 ve 2025 finansal tablolar hk",
+      "from": "Ersun Oruc <ersunoruc@cpaturk.com.tr>",
+      "date": "2026-12-03T14:38:59.000Z",
+      "thread": "1a23c58250e1d2ac",
+      "note": "Bilinmeyen gönderen, onay gerekir"
     }
   ],
   "asistan_seen": [
-    "19fae02dc4e1dd82",
     "1a1c55cf960e4170",
     "1a1c57cedb0741d1",
     "1a1c5aa158f52995",
@@ -5090,7 +5096,8 @@
     "1a23bc2df3e21dc6",
     "1a23c049edb80f9d",
     "1a23c0e4ccbaf8f3",
-    "1a23c575dce49776"
+    "1a23c575dce49776",
+    "1a23c58250e1d2ac"
   ],
   "feed_order": [
     "qt5dom",
