@@ -2176,6 +2176,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka özeti (3 Ara): Tetik Turizm'e ₺32.100 ödeme çıktı (Tetik bakiyesi kontrol edilmeli); Gladius Health'ten ₺111.000 tahsilat; Yeniben Elektronik'ten ₺61.491,63 giriş; Ahmet Faruk Fırat'a ₺80.000 çıkış; ₺6.000 MOBIL-FAST transferi; 5 işlem Paraşüt'te eşleşmemiş. (kaynak: E-posta (4 Ara 08:21): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-04 08:21"
+        },
+        {
           "text": "3 Aralık Garanti hesabı (Paraşüt özeti): Tetik Turizm'e ₺32.100 ödeme çıktı (Borçlar'daki Tetik bakiyesiyle eşleşiyor, kapatılmalı); Gladius Health'ten ₺111.000 danışmanlık tahsilatı girdi; Yeniben Elektronik'ten ₺61.491,63 giriş; Ahmet Faruk Fırat'a ₺80.000 transfer (şahsi çekim); 1 adet ₺6.000 MOB (kaynak: E-posta (4 Ara 08:21): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:21"
         },
@@ -2290,10 +2294,6 @@
         {
           "text": "İş Bankası İşCep Linkle tahsilat işlem raporu e-postayla geldi (23 Kas); ek dosya okunamadı, tutarlar kontrol edilecek. (kaynak: E-posta (23 Kas 21:24): Turkiye Is Bankasi A.S · Linkle Tahsilat Rapor)",
           "at": "2026-11-23 21:24"
-        },
-        {
-          "text": "Paraşüt haftalık özet (23 Kas): gecikmiş tahsilat 1.457.777,85 TL (66 fatura), gecikmiş gider 1.424.195,46 TL (477 kalem); Paraşüt verisi eski kayıtları içerebilir, doğrulanmalı. (kaynak: E-posta (23 Kas 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
-          "at": "2026-11-23 04:04"
         }
       ],
       "drawer": [
@@ -4824,7 +4824,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c5aa158f52995",
     "1a1c5b89c39f29c6",
     "1a1c5ba1cf97130d",
     "1a1c5edbdee12893",
@@ -5123,7 +5122,8 @@
     "1a23c575dce49776",
     "1a23c58250e1d2ac",
     "1a23e4614ba4f170",
-    "1a23f7fbc8387bb1"
+    "1a23f7fbc8387bb1",
+    "1a23f7fc82943c8c"
   ],
   "feed_order": [
     "qt5dom",
