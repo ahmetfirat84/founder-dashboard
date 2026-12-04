@@ -160,7 +160,10 @@
       "action_type": "Ödeme",
       "category": "Vergi / SGK",
       "party": "SGK",
-      "due_date": "2026-09-16"
+      "due_date": "2026-09-16",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Borçlar sekmesinde taksit taksit izleniyor (mükerrer satır)"
     },
     {
       "title": "CPA Türk",
@@ -187,7 +190,7 @@
     },
     {
       "title": "Orya Hotel",
-      "amount": "₺67.589 (kalan; ₺35.000 ödendi)",
+      "amount": "₺27.589 kalan (+ 20.10 sonrası faturalar)",
       "due": "19-23 Eki kısmi, 31 Eki kapanış",
       "note": "Orya Hotel 17 Eki WhatsApp: toplam bakiye ₺102.588,57 (son fatura OHL2026000000236, €450 = ₺24.833,39, bunun yalnızca bir kalemi). Plan: önümüzdeki hafta (19-23 Eki) bir ödeme, ay sonuna (31 Eki) kadar kapanış. Provider borçları gider sheet'inde yok. KISMİ ÖDEME 2026-10-23: ₺35.000 ödendi, kalan ₺67.589. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim: Orya'dan ek 85 EUR e-fatura (Paraşüt), bakiyeye dahil olup olmadığı doğrulanmalı. YENİ MAİL 30.10 15:40 (30 Eki 15:39 · Paraşüt · Yeni bir e-Faturanız var): 30 Eki Paraşüt bildirimi: Orya'dan €85 ticari e-fatura geldi; 8 gün içinde (≈7 Kas) kabul/red edilmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Ara 2026: Garanti'den Orya Hotel'e ₺40.000 ödeme çıktı (Paraşüt bildirimi); bakiye buna göre düşülmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Aralık 2026'da Garanti hesabından Orya Hotel'e ₺40.000 çıkış (Paraşüt banka bildirimi, eşleşmemiş). YENİ MAİL 04.12 11:49 (4 Ara 11:48 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt'e 85 EUR ticari e-fatura geldi (04.12); 8 gün içinde kabul/red edilmeli, son gün yaklaşık 12.12.",
       "action_type": "Ödeme",
@@ -232,7 +235,10 @@
       "category": "Vergi / SGK",
       "party": "SGK cari prim + maaşlar",
       "due_date": "2026-10-31",
-      "uid": "n9ij9z"
+      "uid": "n9ij9z",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Maaşlar 06.11 ödendi; SGK primi Borçlar sekmesinde izleniyor"
     },
     {
       "title": "HubSpot fatura 842326601 – kart reddedildi",
@@ -243,7 +249,10 @@
       "due": "28 Eki (askıya alma)",
       "due_date": "2026-10-28",
       "note": "Kart ödemesi başarısız, fatura vadesi 17 Eki geçti. Ödeme yenilenmezse 28 Eki'de hesap askıya alınır.",
-      "id": "1a1472d5074b5651"
+      "id": "1a1472d5074b5651",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
     },
     {
       "title": "Genel kurul / tescil masrafı",
@@ -555,7 +564,10 @@
       "amount": "",
       "due": "28.10.2026",
       "due_date": "2026-10-28",
-      "note": "Retry yapılmazsa 28.10'da hesap askıya alınır (Hub ID 143451706)"
+      "note": "Retry yapılmazsa 28.10'da hesap askıya alınır (Hub ID 143451706)",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
     },
     {
       "title": "HubSpot fatura 842326601 ödeme reddedildi",
@@ -565,7 +577,10 @@
       "amount": "€320,00",
       "due": "28.10.2026",
       "due_date": "2026-10-28",
-      "note": "Kart *0149 reddedildi; 28.10'da hesap askıya alınır (Sales Pro €50 + Reporting €50 + Marketing Pro €220)."
+      "note": "Kart *0149 reddedildi; 28.10'da hesap askıya alınır (Sales Pro €50 + Reporting €50 + Marketing Pro €220).",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
     },
     {
       "action_type": "Ödeme",
@@ -598,7 +613,10 @@
       "imp": "high",
       "due_date": "2026-11-02",
       "title": "Paraşüt",
-      "note": "Paraşüt abonelik ödemesi kartta tahsil edilemedi (Sınırlı Destek Yıllık + Kontör, 6 taksit). Kartı güncelle, yoksa hesap erişimi 2 Kasım'da kesilir. Yenilenme tarihi 26 Ekim. YENİ MAİL 02.11 11:24 (2 Kas 11:24 · Paraşüt · Paraşüt Hesabınız Dondurulmuştur): 02.11 Paraşüt maili: abonelik tahsil edilemediği için hesap dondurulmuş; yeniden abonelik için kart bilgisi girilmesi gerekiyor. YENİ MAİL 05.11 04:02 (5 Kas 04:01 · Paraşüt · Yapılacak Ödemeniz Var): 5 Kas 2026 Paraşüt ödeme günü hatırlatması: bugün vadeli giderler var (tutar mailde belirtilmemiş)"
+      "note": "Paraşüt abonelik ödemesi kartta tahsil edilemedi (Sınırlı Destek Yıllık + Kontör, 6 taksit). Kartı güncelle, yoksa hesap erişimi 2 Kasım'da kesilir. Yenilenme tarihi 26 Ekim. YENİ MAİL 02.11 11:24 (2 Kas 11:24 · Paraşüt · Paraşüt Hesabınız Dondurulmuştur): 02.11 Paraşüt maili: abonelik tahsil edilemediği için hesap dondurulmuş; yeniden abonelik için kart bilgisi girilmesi gerekiyor. YENİ MAİL 05.11 04:02 (5 Kas 04:01 · Paraşüt · Yapılacak Ödemeniz Var): 5 Kas 2026 Paraşüt ödeme günü hatırlatması: bugün vadeli giderler var (tutar mailde belirtilmemiş)",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "02.11 kartla ₺12.747,40 ödendi"
     },
     {
       "action_type": "Ödeme",
@@ -652,7 +670,10 @@
       "imp": "high",
       "urgency": "orange",
       "title": "Google Cloud Platform",
-      "note": "Proje 'My Project' (my-project-1540220831272) faturalandırma hesabı (010C76-14BE6C-9C5949) geçmiş borçlu veya geçerli ödeme bilgisi yok. Kart güncellenmezse Google Cloud/Firebase/API hizmetleri askıya alınır. YENİ MAİL 31.10 15:30 (31 Eki 15:29 · Google Payments · Google Cloud Platform & APIs: 010C76-14BE6C-9C5949 için ö): 31 Eki 12:29: Visa *0149 ile ödeme reddedildi (yetersiz bakiye). Hizmet kısa süre devam eder; ödeme yöntemi güncellenip bakiye ödenmeli. YENİ MAİL 31.10 15:30 (31 Eki 15:29 · Google Cloud Platform, Firebase, and API · Action required: your billing ac): 31 Ekim Google e-postası: faturalandırma hesabı gecikmiş/geçersiz ödeme bilgisi, ödeme bilgisi güncellenmeli, hizmetler askıya alınabilir. YENİ MAİL 31.10 15:30 (31 Eki 15:29 · Google Payments · Google Cloud Platform & APIs: Payment was declined for 01): 31 Eki: Visa ••0149 kartından çekim yetersiz bakiye nedeniyle reddedildi; hizmet kısa süre devam edebilir, ödeme yöntemi güncellenip bakiye ödenmeli. YENİ MAİL 01.11 11:49 (1 Kas 11:48 · Google Payments · Google Cloud Platform & APIs: Ödeme alındı): 01.11.2026: ₺500 ödeme alındı (Visa ••0149, ref CLOUD 4LCQw3); askıya alma riski için kalan bakiye teyit edilmeli. YENİ MAİL 01.11 11:49 (1 Kas 11:48 · Google Payments · Google Cloud Platform & APIs: Payment received): 1 Kas 2026: Google Cloud'a ₺500 ödeme alındı (Visa ••0149), faturalandırma kart ödemesiyle yenilendi, kalan bakiye teyit edilmeli. YENİ MAİL 01.11 22:48 (1 Kas 22:48 · Google Cloud Platform, Firebase, and API · Your Project: My Project is at ri): Google'dan 1 Kas 2026: faturalandırma hesabı (010C76-14BE6C-9C5949) ödeme bilgisi geçersiz/gecikmiş, hizmetlerin kesilmemesi için ödeme bilgisi güncellenmeli. YENİ MAİL 01.11 22:48 (1 Kas 22:48 · Google Cloud Platform, Firebase, and API · Action required: your billing acc): 1 Kas 2026 Google mail: faturalandırma hesabı 010C76-14BE6C-9C5949 gecikmiş/geçersiz ödeme bilgisi, askıya alma ve fesih riski var. YENİ MAİL 02.11 10:14 (2 Kas 10:13 · Google Payments · Google Cloud Platform & APIs: 010C76-14BE6C-9C5949 için öd): 1 Kas 2026 ödeme reddedildi (Visa ••0149, yetersiz bakiye); hizmet kısa süre devam ediyor, bakiye ödenmezse kesinti riski. YENİ MAİL 02.11 10:14 (2 Kas 10:13 · Google Payments · Google Cloud Platform & APIs: Payment was declined for 010): 1 Kas 2026: Visa ••0149 kartından yapılan ödeme yetersiz bakiye nedeniyle reddedildi; hizmet kısa süre çalışmaya devam eder, banka ile çözülüp ödeme yöntemi güncellenmeli. YENİ MAİL 02.11 14:49 (2 Kas 14:48 · Google Payments · Google Cloud Platform & APIs: Ödeme alındı): 2 Kas 2026: ₺218,03 Google Cloud ödemesi alındı (Visa ••0149, ref CLOUD LxzQzN). YENİ MAİL 02.11 14:49 (2 Kas 14:48 · Google Payments · Google Cloud Platform & APIs: Payment received): 2 Kas 2026: Google Cloud'a ₺218,03 ödeme (Visa ••0149) uygulandı, müşteri ID 010C76-14BE6C-9C5949. YENİ MAİL 25.11 00:51 (25 Kas 00:51 · Google Cloud Platform · [Pricing Update] Changes to Google Workspace API us): Google Workspace API limitleri değişiyor: 1 Şubat 2027'de MCP zorunluluğu, 1 Nisan 2027'de Scaled tier ücretlendirmesi; my-project-1540220831272 etkilenen proje listesinde."
+      "note": "Proje 'My Project' (my-project-1540220831272) faturalandırma hesabı (010C76-14BE6C-9C5949) geçmiş borçlu veya geçerli ödeme bilgisi yok. Kart güncellenmezse Google Cloud/Firebase/API hizmetleri askıya alınır. YENİ MAİL 31.10 15:30 (31 Eki 15:29 · Google Payments · Google Cloud Platform & APIs: 010C76-14BE6C-9C5949 için ö): 31 Eki 12:29: Visa *0149 ile ödeme reddedildi (yetersiz bakiye). Hizmet kısa süre devam eder; ödeme yöntemi güncellenip bakiye ödenmeli. YENİ MAİL 31.10 15:30 (31 Eki 15:29 · Google Cloud Platform, Firebase, and API · Action required: your billing ac): 31 Ekim Google e-postası: faturalandırma hesabı gecikmiş/geçersiz ödeme bilgisi, ödeme bilgisi güncellenmeli, hizmetler askıya alınabilir. YENİ MAİL 31.10 15:30 (31 Eki 15:29 · Google Payments · Google Cloud Platform & APIs: Payment was declined for 01): 31 Eki: Visa ••0149 kartından çekim yetersiz bakiye nedeniyle reddedildi; hizmet kısa süre devam edebilir, ödeme yöntemi güncellenip bakiye ödenmeli. YENİ MAİL 01.11 11:49 (1 Kas 11:48 · Google Payments · Google Cloud Platform & APIs: Ödeme alındı): 01.11.2026: ₺500 ödeme alındı (Visa ••0149, ref CLOUD 4LCQw3); askıya alma riski için kalan bakiye teyit edilmeli. YENİ MAİL 01.11 11:49 (1 Kas 11:48 · Google Payments · Google Cloud Platform & APIs: Payment received): 1 Kas 2026: Google Cloud'a ₺500 ödeme alındı (Visa ••0149), faturalandırma kart ödemesiyle yenilendi, kalan bakiye teyit edilmeli. YENİ MAİL 01.11 22:48 (1 Kas 22:48 · Google Cloud Platform, Firebase, and API · Your Project: My Project is at ri): Google'dan 1 Kas 2026: faturalandırma hesabı (010C76-14BE6C-9C5949) ödeme bilgisi geçersiz/gecikmiş, hizmetlerin kesilmemesi için ödeme bilgisi güncellenmeli. YENİ MAİL 01.11 22:48 (1 Kas 22:48 · Google Cloud Platform, Firebase, and API · Action required: your billing acc): 1 Kas 2026 Google mail: faturalandırma hesabı 010C76-14BE6C-9C5949 gecikmiş/geçersiz ödeme bilgisi, askıya alma ve fesih riski var. YENİ MAİL 02.11 10:14 (2 Kas 10:13 · Google Payments · Google Cloud Platform & APIs: 010C76-14BE6C-9C5949 için öd): 1 Kas 2026 ödeme reddedildi (Visa ••0149, yetersiz bakiye); hizmet kısa süre devam ediyor, bakiye ödenmezse kesinti riski. YENİ MAİL 02.11 10:14 (2 Kas 10:13 · Google Payments · Google Cloud Platform & APIs: Payment was declined for 010): 1 Kas 2026: Visa ••0149 kartından yapılan ödeme yetersiz bakiye nedeniyle reddedildi; hizmet kısa süre çalışmaya devam eder, banka ile çözülüp ödeme yöntemi güncellenmeli. YENİ MAİL 02.11 14:49 (2 Kas 14:48 · Google Payments · Google Cloud Platform & APIs: Ödeme alındı): 2 Kas 2026: ₺218,03 Google Cloud ödemesi alındı (Visa ••0149, ref CLOUD LxzQzN). YENİ MAİL 02.11 14:49 (2 Kas 14:48 · Google Payments · Google Cloud Platform & APIs: Payment received): 2 Kas 2026: Google Cloud'a ₺218,03 ödeme (Visa ••0149) uygulandı, müşteri ID 010C76-14BE6C-9C5949. YENİ MAİL 25.11 00:51 (25 Kas 00:51 · Google Cloud Platform · [Pricing Update] Changes to Google Workspace API us): Google Workspace API limitleri değişiyor: 1 Şubat 2027'de MCP zorunluluğu, 1 Nisan 2027'de Scaled tier ücretlendirmesi; my-project-1540220831272 etkilenen proje listesinde.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Google 'Payment received' (02.11), sonrasında yeni ret yok"
     },
     {
       "action_type": "Ödeme",
@@ -687,7 +708,10 @@
       "due_date": "2026-10-17",
       "urgency": "red",
       "note": "Hub 143451706: 17 Eki vadeli ödeme yapılmadı, hesap askıda; ödenmezse terminate edilir (geri dönüşsüz). Hesap & Faturalama'dan öde.",
-      "id": "1a194ce37004aa3c"
+      "id": "1a194ce37004aa3c",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
     },
     {
       "action_type": "Ödeme",
@@ -924,7 +948,10 @@
       "amount_try": 12747,
       "due_date": "2026-11-17",
       "title": "Paraşüt Yazılım Teknolojileri A.Ş.",
-      "note": "Paraşüt'ten ticari e-fatura geldi (₺12.747,40). 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+      "note": "Paraşüt'ten ticari e-fatura geldi (₺12.747,40). 8 gün içinde Paraşüt'te kabul veya red edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "02.11 kartla ₺12.747,40 ödendi"
     },
     {
       "action_type": "Ödeme",
@@ -940,7 +967,10 @@
       "amount_try": 22356.16,
       "due_date": "2026-11-18",
       "title": "USHAŞ Uluslararası Sağlık Hizmetleri A.Ş.",
-      "note": "USHAŞ'tan ticari e-fatura geldi (Paraşüt): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+      "note": "USHAŞ'tan ticari e-fatura geldi (Paraşüt): 8 gün içinde Paraşüt'te kabul veya red edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Paraşüt gider faturası kapalı (kalan 0)"
     },
     {
       "action_type": "Ödeme",
@@ -983,7 +1013,10 @@
       "mail_thread": "1a1d03533bc1a66d",
       "due_date": "2026-11-20",
       "title": "DANK GIDA SAN VE TİC A.Ş.",
-      "note": "Paraşüt'e gelen e-fatura: DANK GIDA, temel ₺3.815,00. KDV ve ödeme detayı faturada; kabul/red süresi içinde işlem yapılmalı."
+      "note": "Paraşüt'e gelen e-fatura: DANK GIDA, temel ₺3.815,00. KDV ve ödeme detayı faturada; kabul/red süresi içinde işlem yapılmalı.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Borç değil: 8 günlük e-fatura kabul/red süresi doldu"
     },
     {
       "action_type": "Ödeme",
@@ -1033,7 +1066,10 @@
       "amount_try": 7437,
       "due_date": "2026-11-24",
       "title": "Zümrüt Parfümeri",
-      "note": "Zümrüt Parfümeri'den gelen ticari e-fatura (₺7.437,00) Paraşüt'te 8 gün içinde kabul veya red edilmeli."
+      "note": "Zümrüt Parfümeri'den gelen ticari e-fatura (₺7.437,00) Paraşüt'te 8 gün içinde kabul veya red edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Borç değil: 8 günlük e-fatura kabul/red süresi doldu"
     },
     {
       "action_type": "Ödeme",
@@ -1061,7 +1097,10 @@
       "amount": "€320",
       "due": "28 Kas 2026 (askıya alma)",
       "due_date": "2026-11-28",
-      "note": "Kart *0149 reddedildi; 'Retry payment' ya da ödeme yöntemini güncelle. 28.11'de askıya alınır."
+      "note": "Kart *0149 reddedildi; 'Retry payment' ya da ödeme yöntemini güncelle. 28.11'de askıya alınır.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
     },
     {
       "action_type": "Ödeme",
@@ -1078,7 +1117,10 @@
       "amount_try": 720,
       "due_date": "2026-11-26",
       "title": "Galata Advisors",
-      "note": "Galata Advisors Kurumsal Danışmanlık e-fatura (₺720) Paraşüt'e geldi; 8 gün içinde kabul veya red edilmeli."
+      "note": "Galata Advisors Kurumsal Danışmanlık e-fatura (₺720) Paraşüt'e geldi; 8 gün içinde kabul veya red edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "18.11 kurumsal kart ₺720"
     },
     {
       "action_type": "Ödeme",
@@ -1138,7 +1180,10 @@
       "due_date": "2026-11-17",
       "note": "30 Kas 04:55 maili: 17 Kas vadeli ödeme alınamadığı için hesap ASKIDA (Hub 143451706). Ödenirse erişim geri gelir; hesap kapatılırsa (terminate) geri döndürülemez. Account & Billing'den öde / kartı değiştir. Kart …0149 26 Kas'ta yine reddedildi (yeni uyarı maili); 28.11'de askıya alma riski. Yeniden dene veya ödeme yöntemini güncelle. YENİ MAİL 28.11 04:42 (28 Kas 04:41 · Todoist · Ahmet’s task(s) for 28 Nov 2026 → 1 due, 10+ overdue): Todoist hatırlatması (28 Kas): HubSpot €320 ödenmezse hesap bugün askıya alınacak.",
       "uid": "enwcpv",
-      "urgency": "red"
+      "urgency": "red",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
     },
     {
       "action_type": "Ödeme",
@@ -1326,7 +1371,10 @@
       "amount_try": 23478.6,
       "urgency": "gray",
       "title": "Kanyon",
-      "note": "Aralık 2026 konut aidat avansı (D9, BBN 0226), e-Arşiv KEB2026000004118, 01.12.2026; KDV hariç ₺19.565,50 + KDV ₺3.913,10. Apsiyon'dan ödenir."
+      "note": "Aralık 2026 konut aidat avansı (D9, BBN 0226), e-Arşiv KEB2026000004118, 01.12.2026; KDV hariç ₺19.565,50 + KDV ₺3.913,10. Apsiyon'dan ödenir.",
+      "done": true,
+      "doneAt": "2026-12-04 15:05",
+      "proof": "Mükerrer kayıt"
     },
     {
       "action_type": "Ödeme",
@@ -1552,7 +1600,10 @@
             ],
             "thread": "1a1472d5074b5651",
             "note": "fatura 842326601 ayrı mail, 28 Eki'de hesap askıya alınır"
-          }
+          },
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "text": "Ersun Bey'e banka ekstreleri: TÜM TL ve döviz hesapları, 01.04–30.09.2026 (2 Eki talebi; Q3 geçici vergi için). Yanıt ve ekstre gönderimi mailde yok. Önceki dönemler (01.01–31.03, 01.04–30.06) için de gönderim görünmüyor, hepsini tek pakette gönder. AYNI EKSTRELER Paraşüt toplu temizliğinde de kullanılacak: banka çıkışlarını açık gider faturalarıyla eşleştirip doğru ödeme tarihleriyle Paraşüt'e işleyeceğiz (İş Bankası, VakıfBank, Garanti, varsa Enpara; 01.10.2025 – bugün).",
@@ -1708,7 +1759,10 @@
             ]
           },
           "uid": "r4v9rb",
-          "note": "YENİ MAİL 26.10 13:40 (26 Eki 13:39 · Paraşüt · Yeni bir e-Faturanız var): Orya Hotel'den 85 EUR ticari e-fatura geldi (26 Eki); 3 Kas'a kadar Paraşüt'te kabul/red edilmeli. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim Paraşüt maili: Orya Otelcilik'ten 85 EUR ticari e-fatura geldi, 8 gün içinde (≈4 Kas) kabul/red edilmeli. YENİ MAİL 09.11 17:44 (9 Kas 17:44 · Paraşüt · Yeni bir e-Faturanız var): Yeni Pharmago e-faturası (09 Kas): ₺7.937,52, 8 gün içinde (~17 Kas) kabul/red edilmeli."
+          "note": "YENİ MAİL 26.10 13:40 (26 Eki 13:39 · Paraşüt · Yeni bir e-Faturanız var): Orya Hotel'den 85 EUR ticari e-fatura geldi (26 Eki); 3 Kas'a kadar Paraşüt'te kabul/red edilmeli. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim Paraşüt maili: Orya Otelcilik'ten 85 EUR ticari e-fatura geldi, 8 gün içinde (≈4 Kas) kabul/red edilmeli. YENİ MAİL 09.11 17:44 (9 Kas 17:44 · Paraşüt · Yeni bir e-Faturanız var): Yeni Pharmago e-faturası (09 Kas): ₺7.937,52, 8 gün içinde (~17 Kas) kabul/red edilmeli.",
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "8 günlük kabul/red süresi 20-21.10'da doldu"
         },
         {
           "text": "CPA Türk bordro ve ödemeler: 09/2026 bordrosu (1 Eki) incelenmedi; 08/2026 vergi/SGK tahakkukları (28 Eyl: muhtasar+KDV 28 Eyl, SGK 30 Eyl) ödendi mi teyit et, tutarlar mailde sadece PDF'te.",
@@ -1794,7 +1848,10 @@
             "thread": "1a0ce9ff728e1076",
             "note": "Ağustos paketi örnek: 23 ve 25 Eyl'de istendi, Ahmet 25 Eyl'de KDV raporu + İşpos/iyzico dökümlerini gönderdi. Eylül talebi henüz gelmedi"
           },
-          "note": "YENİ MAİL 21.10 10:56 (21 Eki 10:55 · Ersun Oruc · 9/2026 dönem fatura listesi hk): Ersun Oruç 21 Ekim 07:55'te 09/2026 KDV listelerini ve KDV 2 faturalarını yeniden istedi."
+          "note": "YENİ MAİL 21.10 10:56 (21 Eki 10:55 · Ersun Oruc · 9/2026 dönem fatura listesi hk): Ersun Oruç 21 Ekim 07:55'te 09/2026 KDV listelerini ve KDV 2 faturalarını yeniden istedi.",
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "KDV paketi Ersun Bey'e gönderildi (9/2026 ve 10/2026 mailleri)"
         },
         {
           "text": "09/2026 vergi ve SGK ödemeleri: tahakkuk dosyaları ~26–28 Eki'de gelir (muhtasar + KDV ~28 Eki, SGK 30 Eki). Ödeme için nakit planla, tutarlar PDF'te.",
@@ -1904,7 +1961,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a16615813383299",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "action_type": "Belge",
@@ -1943,7 +2003,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a175897a12518e4",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "action_type": "Belge",
@@ -1972,7 +2035,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a194ce37004aa3c",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "action_type": "Yanıt",
@@ -2044,7 +2110,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a1eaea42873d4f1",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "text": "HubSpot faturası 864025700 (€320, vade 17.11) – bkz. kart reddi kaydı",
@@ -2057,7 +2126,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a1eaea0d49f8f3a",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "action_type": "Belge",
@@ -2087,7 +2159,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a209d9a9e2d9e2b",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "text": "Ekim 2026 muhtasar ₺70.539,22 (vade 26 Kas, ödendiğine dair teyit görülmedi) ve SGK ₺355,08 (vade 30 Kas).",
@@ -2113,7 +2188,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a219515e9b69944",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "text": "Teşvik: HubSpot — kart reddedildi, €320 fatura ödenmezse hesap 28.11'de askıya alınacak",
@@ -2123,7 +2201,10 @@
           "uid": "td_6j5MPc2cCfGHxQm9",
           "source": "todoist",
           "plan_date": "2026-11-28",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "text": "HubSpot hesabı ödeme yapılmadığı için ASKIDA (vadesi 17 Kas): bakiyeyi öde, yoksa hesap kalıcı olarak kapatılabilir",
@@ -2136,7 +2217,10 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a22a29de9139263",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "HubSpot makbuzları: 01.11 (kart 0149) ve 30.11 (kart 3399), €320 + €320"
         },
         {
           "text": "Paraşüt hatırlatması: O2 Sağlık Eğitim Danışmanlık'tan ₺67.500 tahsilat (Cemre-UBER fatura) bugün vadeli; faturanın yönünü doğrula, tahsilatı takip et.",
@@ -2668,7 +2752,10 @@
           "note": "Ödenmezse teşvik ödemeleri durdurulmuş durumda. Kasım'da gecikme zammı eklenecek. Ödeme sonrası dekont HİB'e mail ile iletilecek.",
           "due_date": "2026-10-31",
           "urgency": "red",
-          "imp": "high"
+          "imp": "high",
+          "done": true,
+          "doneAt": "2026-12-04 15:05",
+          "proof": "Drive dekont 2026-10-30_HIB_74912TL (Garanti)"
         },
         {
           "text": "IC Hospital - Barış'tan revize sözleşme imzası bekleniyor",
@@ -9383,14 +9470,16 @@
       "id": "cpa",
       "name": "CPA Türk mali müşavirlik (geçmiş bakiye)",
       "kind": "Kapama planı",
-      "left": 185800,
+      "left": 139350,
       "left_est": false,
       "note": "Kaynak: 4–7 Ağustos 2026 yazışması (Yasemin Hızarcı). 5 Ağu: toplam 165.600 (90.000 + 7×10.800), 23.000 ödenmiş, kalan 142.600. Ahmet'in 7 Ağu planı: Eylül–Aralık her ayın 15'i ₺46.450 (önceki ayın hizmet bedeli 10.800 + bakiye taksiti 35.650), toplam 185.800; Aralık faturası Ocak'ta olağan akışta. 5 Ağu'dan beri hiç ödeme olmadı: 15 Eylül taksiti ödenmedi. 20.10: ilk taksit en geç ay sonuna kadar ödenecek, plan bir ay kayıyor (her taksitte ücret + bakiye birlikte kaydığı için son taksit 15 Ocak 2027). Yasemin Hanım'a yeni takvimi yazılı bildir. Dikkat: kalan 185.800 = 142.600 bakiye + Ağu–Kas hizmet bedelleri (4×10.800).",
       "rows": [
         {
           "d": "2026-10-31",
           "amt": 46450,
-          "label": "Taksit 1 (planda 15 Eylül, ödenmedi): Ağustos faturası 10.800 + bakiye taksiti 35.650. Söz: en geç ay sonu"
+          "label": "Taksit 1 (planda 15 Eylül, ödenmedi): Ağustos faturası 10.800 + bakiye taksiti 35.650. Söz: en geç ay sonu",
+          "paid": "2026-11-02",
+          "proof": "Drive dekont 2026-11-02_CPA-Turk_46450TL"
         },
         {
           "d": "2026-11-15",
@@ -9429,13 +9518,13 @@
       "id": "kanyon-aidat",
       "name": "Kanyon ev aidatı (geçmiş dönem)",
       "kind": "Aidat borcu",
-      "left": 24171.27,
+      "left": 52417.72,
       "note": "18.10.2026: ₺50.000 ödendi (VakıfBank kart ••3399), geçmiş dönemden ₺24.171,27 kaldı. Aylık güncel aidat ayrıca ₺23.478,60 (Apsiyon). Kalan tutarı Apsiyon'dan kontrol et.",
       "rows": [
         {
-          "d": "2026-10-18",
-          "amt": 24171.27,
-          "label": "Geçmiş dönem kalan"
+          "d": "2026-11-23",
+          "amt": 52417.72,
+          "label": "Kanyon açık bakiye (Kanyon Finans maili 23.11)"
         }
       ]
     },
@@ -9443,45 +9532,60 @@
       "id": "tedarikci",
       "name": "Tedarikçi borçları (Alacak-Verecek sheet)",
       "kind": "Cari · vade çoğu belirsiz",
-      "left": 412657.16000000003,
+      "left": 297988.57,
       "left_est": true,
       "link": "",
       "note": "Kaynak: Ahmet'in 'Alacak-Verecek Takip Sheet'i (docs.google.com/spreadsheets/d/1youuRhFstBXYHFNFBiSdCWo04RVZ45JPSdnLKJkN2fg) ve Paraşüt. Vital Hotel Fulya ₺27.949 19.10'da ÖDENDİ (listeden çıktı). Multident'in önceki borcu (Dallas, ₺181.200) geçen hafta ÖDENDİ; şu an ödenmemiş Multident faturası yok, sadece Nate için fatura beklenecek. Temmuz stopaj farkı makbuzda mahsup edilmişti. Tarihsiz satırlar fatura var, vade/plan henüz belirlenmedi: ödeme günü verince tarih ver. Eski IC faturaları (₺989.911) Nurcan Sarıbal mail mutabakatıyla kapalı. BHT (Clayton K., ₺89.600) geçen hafta ÖDENDİ (listeden çıktı). IC Hospital Priyer Nand (₺66.951,48) 30.09'da ÖDENDİ (Nurcan Sarıbal yazışması: 'Bakiye kapanmıştır'); Paraşüt'e ödeme kaydı girilmemiş. 19.10'da Nurcan yeni bakiye/fatura bildirdi (muhtemelen Nate): fatura gelince eklenecek. Shaun, Bella ve Elaine (IC): hasta ödemeyi yaptı ama ameliyat olmadı, hastane faturası kesilmedi, BORÇ DOĞMADI (Ahmet); bunlar gelecek maliyet olarak nakit planında (cash_forecast) izlenir.",
       "rows": [
         {
           "d": "",
-          "amt": null,
-          "label": "Multident · Nate'in dişleri (Visit 1 + Visit 2): fatura kesilince tutar belli olacak",
+          "amt": 100000,
+          "label": "Multident · 30.10 faturası ₺157.800, kalan ₺100.000 (Paraşüt)",
           "est": true
         },
         {
           "d": "2026-10-31",
           "amt": 32100,
-          "label": "Tetik Turizm · 2 transfer faturası ₺32.100 (Emre Bey'in bildirdiği bakiye); ödeme ay sonuna kadar (31.10) konuşuldu"
+          "label": "Tetik Turizm · 2 transfer faturası ₺32.100 (Emre Bey'in bildirdiği bakiye); ödeme ay sonuna kadar (31.10) konuşuldu",
+          "paid": "2026-10-21",
+          "proof": "İş Bankası dekontu (Drive 2026-10-21_Tetik-Turizm_32100TL)"
         },
         {
           "d": "2026-10-31",
-          "amt": 102588.57,
-          "label": "Orya Hotel · toplam bakiye ₺102.588,57 (9 fatura, son OHL…236 ₺24.833,39). Plan: 19–23 Eki bir kısmi ödeme, 31 Eki'ye kadar kapanış",
+          "amt": 75000,
+          "label": "Orya Hotel · kısmi ödeme (35.000 + 40.000)",
+          "paid": "2026-12-01",
+          "proof": "İş Bankası 23.10 ₺35.000 + Garanti 01.12 ₺40.000"
+        },
+        {
+          "d": "2026-10-31",
+          "amt": 27588.57,
+          "label": "Orya Hotel · kalan (₺102.588,57 bakiyeden ₺75.000 ödendi; 20.10 sonrası kesilen yeni faturalar hariç)",
           "est": false
         },
         {
           "d": "2026-10-20",
           "amt": 18244.98,
           "label": "Fulya Ada Eczanesi · 4 ilaç faturası (02.09, ECZ…31–34): 5.820 + 5.325 + 1.279,98 + 5.820 = ₺18.244,98. Çok gecikti: BUGÜN ödenecek",
-          "est": false
+          "est": false,
+          "paid": "2026-10-21",
+          "proof": "İş Bankası, 4 işlem + Drive dekont"
         },
         {
           "d": "2026-10-23",
           "amt": 22950.05,
           "label": "Barivital (= Pharmago) · protein: Barivital muhasebesinin bakiyesi ₺22.950,05, ödeme sözü Cuma 23.10. (Paraşüt'te 3 yeni fatura ₺19.225 daha açık görünüyor, onların Barivital bakiyesinde olmadığı doğrulanacak)",
-          "est": false
+          "est": false,
+          "paid": "2026-10-23",
+          "proof": "Drive dekont 2026-10-23_Barivital_22950TL"
         },
         {
           "d": "",
           "amt": 66373.56,
           "label": "IC Hospital · Nate M. gastric sleeve: tutar ₺66.373,56 (Nurcan Hanım listesi, mail mutabakatı yapıldı). E-fatura bugün gelecek, gelince vade belli olur",
-          "est": true
+          "est": true,
+          "paid": "2026-10-30",
+          "proof": "Drive dekont 2026-10-30_IC-Hospital_66374TL"
         },
         {
           "d": "",
@@ -9628,7 +9732,7 @@
       "id": "ay-sonu",
       "name": "Ekim sonu yaklaşan diğer ödemeler",
       "kind": "Takvim (toplama dahil değil: maaş borç değil)",
-      "left": 9773,
+      "left": 0,
       "left_est": true,
       "note": "Kaynak: Ahmet'in 'aylık gider analizi' sheet'i, Ekim 2026 Ödemeler sekmesi. Paraşüt yıllık yenileme ₺9.773 (28.10). Ekim maaşları bordro neti ≈₺149.094 (Hülya + Selin + Cemre + Bayram; Eylül 2026 bordrosu, Ahmet'in kendi çekimi dahil değil) takvim için gösterilir, 'Kalan toplam'a sadece Paraşüt yıllık dahil. HubSpot ₺76.245 (kart reddedildi, 28.10 askı) ve SGK Eylül primi ayrı satırlarda.",
       "rows": [
@@ -9636,7 +9740,9 @@
           "d": "2026-10-28",
           "amt": 9773,
           "label": "Paraşüt yıllık abonelik",
-          "est": true
+          "est": true,
+          "paid": "2026-11-02",
+          "proof": "Kart 0149, ₺12.747,40 (Paraşüt gider faturası kapalı)"
         },
         {
           "d": "2026-10-31",
