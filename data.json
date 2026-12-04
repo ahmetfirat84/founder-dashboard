@@ -3233,7 +3233,7 @@
           "due_date": "2027-02-01",
           "text": "Play Console'da trader status beyanı (Hesap detayları > Hakkınızda). Yapılmazsa tüm uygulamalar ve geliştirici hesabı Google Play'den kaldırılır. Trader ise uygulama başına onay ve Hizmet Şartları linki gerekir; telefon ve adres public görünür.",
           "owner": "",
-          "note": "YENİ MAİL 05.11 03:06 (5 Kas 03:06 · Google Play · Declare your trader status to continue distributing apps on ): Google Play mailine göre trader status beyanı 1 Şubat 2027'ye kadar Play Console'dan yapılmalı; yapılmazsa tüm uygulamalar ve geliştirici hesabı global olarak kaldırılır. YENİ MAİL 19.11 23:34 (19 Kas 23:33 · Google Play · Updates to the Play Age Signals API and support for age assu): 19 Kas Google Play e-postası: Ocak 2027'den Kaliforniya ve Brezilya için Age Signals API yaş sinyali paylaşımı zorunlu; uygulama bu bölgelerde kullanılıyorsa etkilenir."
+          "note": "YENİ MAİL 05.11 03:06 (5 Kas 03:06 · Google Play · Declare your trader status to continue distributing apps on ): Google Play mailine göre trader status beyanı 1 Şubat 2027'ye kadar Play Console'dan yapılmalı; yapılmazsa tüm uygulamalar ve geliştirici hesabı global olarak kaldırılır. YENİ MAİL 19.11 23:34 (19 Kas 23:33 · Google Play · Updates to the Play Age Signals API and support for age assu): 19 Kas Google Play e-postası: Ocak 2027'den Kaliforniya ve Brezilya için Age Signals API yaş sinyali paylaşımı zorunlu; uygulama bu bölgelerde kullanılıyorsa etkilenir. YENİ MAİL 04.12 15:25 (4 Ara 15:24 · Google Play · Action required – Declare your trader status by February 1, ): Beyan 1 Şubat 2027'ye kadar yapılmazsa uygulama güncellemeleri engellenir ve geliştirici profili ile tüm uygulamalar Google Play'den global olarak kaldırılır."
         },
         {
           "text": "Copytrack telif iddiası (B4297F): andnewme.com/news/top-10-most-admired-celebritiy-nose-job sayfasındaki görsel (hak sahibi yuriyzhuravov, Almanya). Lisans kanıtı varsa 19.11'e kadar yanıtla; yoksa görseli kaldır ve 18.11'e kadar €450 tazminat veya €588,50 lisans seçeneği",
@@ -4913,7 +4913,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 15:20",
+  "updated": "2026-12-04 15:25",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4931,7 +4931,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c90de661dc64a",
     "1a1c90df1284e3f7",
     "1a1c99e3daef38da",
     "1a1c9ec0961a6d4d",
@@ -5230,7 +5229,8 @@
     "1a2403da25f14646",
     "1a240d8d1a0b042e",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA=",
-    "1a240ff9d860421b"
+    "1a240ff9d860421b",
+    "1a24103c05a98e79"
   ],
   "feed_order": [
     "qt5dom",
