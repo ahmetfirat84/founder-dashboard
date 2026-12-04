@@ -3745,7 +3745,7 @@
       "name": "ECEM",
       "area": "Operasyon & HR",
       "status": "red",
-      "updated": "2026-12-03 07:08",
+      "updated": "2026-12-04 14:38",
       "items": [
         {
           "text": "Payten e-ticaret sanal POS başvurusu (OP-432968) yazışması: son yanıt Payten'den, cevap bekliyor",
@@ -3806,6 +3806,21 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a23623450f9f21c"
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "İzin onayı",
+          "party": "Hülya Alkan",
+          "amount": "",
+          "due": "7 Ara Pzt (izin başlangıcı)",
+          "uid": "suepry",
+          "source": "mail-gelen",
+          "origin": "E-posta (4 Ara 14:38): Kolay İK · Time off Request",
+          "wamid": "1a240d8d1a0b042e",
+          "mail_thread": "1a240d8d1a0b042e",
+          "due_date": "2026-12-07",
+          "text": "Hülya Alkan yıllık izin talebi (7-9 Ara, 2 gün, dönüş 9 Ara 09:00) Kolay İK'da onay bekliyor.",
+          "owner": ""
         }
       ],
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
@@ -4806,7 +4821,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 11:49",
+  "updated": "2026-12-04 14:38",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4824,7 +4839,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c6f1004267c27",
     "1a1c7472de8143fd",
     "1a1c8587d94a3bf8",
     "1a1c90de661dc64a",
@@ -5123,7 +5137,8 @@
     "1a23f820d6efbc84",
     "1a23f85189e53fb8",
     "1a23f8523601b017",
-    "1a2403da25f14646"
+    "1a2403da25f14646",
+    "1a240d8d1a0b042e"
   ],
   "feed_order": [
     "qt5dom",
