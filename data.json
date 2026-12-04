@@ -8082,9 +8082,8 @@
         {
           "d": "2026-10-19",
           "amt": 61298.37,
-          "label": "Taksit 3",
-          "inst": true,
-          "paid": "2026-10-18"
+          "label": "Taksit 3 (18.10 ödemesi taksit 2 içindi; Ahmet 04.12: sonrasında ödeme yok)",
+          "inst": true
         },
         {
           "d": "2026-11-19",
