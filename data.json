@@ -9746,8 +9746,15 @@
         },
         {
           "d": "2026-10-31",
-          "amt": 149094,
-          "label": "Maaşlar: Hülya + Selin + Cemre + Bayram (bordro net, Eylül bordrosu; Ahmet hariç)",
+          "amt": 148075.5,
+          "label": "Maaşlar Eylül: Hülya + Selin + Cemre",
+          "paid": "2026-11-06",
+          "proof": "Paraşüt maaş kayıtları 09.2026 kalan 0 + banka çıkışları"
+        },
+        {
+          "d": "2026-10-31",
+          "amt": 1018.5,
+          "label": "Maaşlar Eylül: bordro toplamından kalan fark (Bayram payı olabilir, teyit)",
           "est": true
         }
       ]
