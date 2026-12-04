@@ -8077,7 +8077,7 @@
         "txt": "Ödenmeyen taksit sayısı 4 olursa tecil bozulur (SGK Genelge 2026/7)"
       },
       "link": "s9mc5u",
-      "note": "Her taksit 3 kalem (Prim + İşsizlik + İPC) = ₺61.298,37. Banka: SGK Ödemesi > 4/1-A İşveren Tahsilatları > İşveren İcra Taksidi. Taksit 1 ve 2 ödendi. Hafta sonuna denk gelen 19'u Pazartesiye kaydırıldı; tutarlar sabit varsayıldı.",
+      "note": "SGK yeni yapılandırma (Genelge 2026/24, haber kaynaklı, TEYİTSİZ): başvuru + ilk taksit en geç 01.02.2027; henüz başvurulmadı. CPA Türk teyidine kadar eski bozulma kuralları geçerli. Her taksit 3 kalem (Prim + İşsizlik + İPC) = ₺61.298,37. Banka: SGK Ödemesi > 4/1-A İşveren Tahsilatları > İşveren İcra Taksidi. Taksit 1 ve 2 ödendi. Hafta sonuna denk gelen 19'u Pazartesiye kaydırıldı; tutarlar sabit varsayıldı.",
       "rows": [
         {
           "d": "2026-10-19",
@@ -8512,7 +8512,7 @@
         "txt": "Takvim yılında 4 taksit ödenmezse yapılandırma bozulur; 3'e kadar ödenmeyen, tecil faiziyle son taksite kadar ödenirse bozulmaz"
       },
       "link": "nq4r9c",
-      "note": "Banka: SGK Ödemesi > 4/1-B > Borç Kodu 4006 · 'Kısmi ödeme' ile plandaki tutarı elle yaz (ekranda toplam kalan çıkar, tamamını ödeme). Son ödeme günü tatile denk gelirse ilk iş günü.",
+      "note": "SGK yeni yapılandırma (Genelge 2026/24, haber kaynaklı, TEYİTSİZ): başvuru + ilk taksit en geç 01.02.2027; henüz başvurulmadı. CPA Türk teyidine kadar eski bozulma kuralları geçerli. Banka: SGK Ödemesi > 4/1-B > Borç Kodu 4006 · 'Kısmi ödeme' ile plandaki tutarı elle yaz (ekranda toplam kalan çıkar, tamamını ödeme). Son ödeme günü tatile denk gelirse ilk iş günü.",
       "rows": [
         {
           "d": "2026-08-31",
@@ -8972,7 +8972,8 @@
           "label": "4041 Sonraki ay primi",
           "inst": true
         }
-      ]
+      ],
+      "note": "SGK yeni yapılandırma (Genelge 2026/24, haber kaynaklı, TEYİTSİZ): başvuru + ilk taksit en geç 01.02.2027; henüz başvurulmadı. CPA Türk teyidine kadar eski bozulma kuralları geçerli."
     },
     {
       "id": "sgk-cari",
@@ -8986,7 +8987,7 @@
         "txt": "Takvim yılında 4 cari ayın primi ödenmezse tecil bozulur (SGK Genelge 2026/7)"
       },
       "link": "f2dpoa",
-      "note": "Ağustos primi (vade 30.09) SGK kayıtlarında ödenmemiş görünüyor, dekont bulunamadı; doğrula. Eylül primi vadesi ≈30.10, tutar tahmini.",
+      "note": "SGK yeni yapılandırma (Genelge 2026/24, haber kaynaklı, TEYİTSİZ): başvuru + ilk taksit en geç 01.02.2027; henüz başvurulmadı. CPA Türk teyidine kadar eski bozulma kuralları geçerli. Ağustos primi (vade 30.09) SGK kayıtlarında ödenmemiş görünüyor, dekont bulunamadı; doğrula. Eylül primi vadesi ≈30.10, tutar tahmini.",
       "rows": [
         {
           "d": "2026-09-30",
