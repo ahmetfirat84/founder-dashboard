@@ -2176,6 +2176,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "3 Aralık 2026: Garanti hesabından ₺61.491,63 çıkış (CEP ŞUBE-HVL, alıcı YENİBEN ELEKTRO). Paraşüt'te eşleşmemiş; hangi ödemeye ait olduğu kontrol edilecek. (kaynak: E-posta (4 Ara 08:23): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-04 08:24"
+        },
+        {
           "text": "Paraşüt banka özeti (3 Ara): Tetik Turizm'e ₺32.100 ödeme çıktı (Tetik bakiyesi kontrol edilmeli); Gladius Health'ten ₺111.000 tahsilat; Yeniben Elektronik'ten ₺61.491,63 giriş; Ahmet Faruk Fırat'a ₺80.000 çıkış; ₺6.000 MOBIL-FAST transferi; 5 işlem Paraşüt'te eşleşmemiş. (kaynak: E-posta (4 Ara 08:21): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:21"
         },
@@ -2290,10 +2294,6 @@
         {
           "text": "iyzico toplu ödeme bildirimi (25.11.2026): Yeniben hesabına ₺125.239,49 yatırıldı; işlem no 3501450639, 3503162000, 3503163525. (kaynak: E-posta (25 Kas 11:02): iyzico · Toplu ödemeniz gerçekleştirildi)",
           "at": "2026-11-25 11:03"
-        },
-        {
-          "text": "İş Bankası İşCep Linkle tahsilat işlem raporu e-postayla geldi (23 Kas); ek dosya okunamadı, tutarlar kontrol edilecek. (kaynak: E-posta (23 Kas 21:24): Turkiye Is Bankasi A.S · Linkle Tahsilat Rapor)",
-          "at": "2026-11-23 21:24"
         }
       ],
       "drawer": [
@@ -4806,7 +4806,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 08:21",
+  "updated": "2026-12-04 08:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4824,7 +4824,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c5b89c39f29c6",
     "1a1c5ba1cf97130d",
     "1a1c5edbdee12893",
     "1a1c687b04873150",
@@ -5123,7 +5122,8 @@
     "1a23c58250e1d2ac",
     "1a23e4614ba4f170",
     "1a23f7fbc8387bb1",
-    "1a23f7fc82943c8c"
+    "1a23f7fc82943c8c",
+    "1a23f8200860c14e"
   ],
   "feed_order": [
     "qt5dom",
