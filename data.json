@@ -2282,6 +2282,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "CPA Türk (Yasemin Hızarcı) Kasım 2026 ücret bordrosunu gönderdi (ekte); kontrol edilecek. (kaynak: E-posta (4 Ara 17:35): Yasemin Hizarci · 2026 KASIM DÖNEMİ ÜCRET BORDROSU)",
+          "at": "2026-12-04 17:36"
+        },
+        {
           "text": "Paraşüt banka bildirimi (3 Ara): Yeniben'den 6.000 TL giriş, aynı tutar İşCep kredi kartı borç ödemesine çıkış; 2 eşleşmemiş işlem Paraşüt'te eşleştirilecek. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:27"
         },
@@ -2396,10 +2400,6 @@
         {
           "text": "Paraşüt haftalık özeti (30 Kas): bu hafta ödenecek 2 gider ₺120.000; gecikmiş ödemeler ₺1.424.905 (477 gider); gecikmiş tahsilatlar ₺836.693 (62 fatura); hesaptaki toplam para -₺1.846.983. (kaynak: E-posta (30 Kas 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-11-30 04:04"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Turkcell Satış A.Ş. 2026-11-30 no SCI2026000048385 ₺37 → https://drive.google.com/file/d/1grS4fbTGOpXRspHD9Gvx2Urtv53pvIcr/view?usp=drivesdk",
-          "at": "2026-11-30 01:01"
         }
       ],
       "drawer": [
@@ -4930,7 +4930,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 16:49",
+  "updated": "2026-12-04 17:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4948,7 +4948,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ca1d855f8c060",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEI1NkQ5OTFCRThDNUI4NjQzMAA=",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFEODM4NTU5QTdCQzVDMzAwQkYA",
     "1a1ca83aa354d480",
@@ -5247,7 +5246,8 @@
     "1a24103c05a98e79",
     "1a24127297da6d31",
     "1a241394bfa60978",
-    "1a24150c8810bf80"
+    "1a24150c8810bf80",
+    "1a2417b4e8feface"
   ],
   "feed_order": [
     "qt5dom",
