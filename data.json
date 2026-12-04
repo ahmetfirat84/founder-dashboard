@@ -2176,6 +2176,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka bildirimi (3 Ara 2026, İş Bankası): 6.000 TL giriş (Yeniben Elektronik FAST) ve 6.000 TL çıkış (İşCep kredi kartı borç ödemesi). Paraşüt'te 2 eşleşmemiş işlem var, eşleştirilmeli. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-04 08:27"
+        },
+        {
           "text": "3 Aralık 2026 Garanti hesabından Yeniben Elektronik'e ₺61.491,63 banka çıkışı Paraşüt'e aktarıldı; Paraşüt'te 1 işlem eşleşmemiş, eşleştirme gerekiyor. (kaynak: E-posta (4 Ara 08:23): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:24"
         },
@@ -2290,10 +2294,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Sportmonks 2026-11-29 no 269032 → https://drive.google.com/file/d/1cdpNIB09CifoGeVZjiMpP6JCMbJBX3ui/view?usp=drivesdk",
           "at": "2026-11-29 21:32"
-        },
-        {
-          "text": "Paraşüt'e 26.11 tarihinde aktarılan 2 banka işlemi (-20,00 TL 'CEP ŞUBE-HVL' ve -4,19 TL kesinti) eşleşmemiş durumda, Paraşüt banka sayfasından eşleştirilmeli. (kaynak: E-posta (27 Kas 14:35): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-11-27 14:36"
         }
       ],
       "drawer": [
@@ -4806,7 +4806,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 08:24",
+  "updated": "2026-12-04 08:27",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4824,7 +4824,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c5edbdee12893",
     "1a1c687b04873150",
     "1a1c6dd75f6e0940",
     "1a1c6f1004267c27",
@@ -5123,7 +5122,8 @@
     "1a23f7fbc8387bb1",
     "1a23f7fc82943c8c",
     "1a23f8200860c14e",
-    "1a23f820d6efbc84"
+    "1a23f820d6efbc84",
+    "1a23f85189e53fb8"
   ],
   "feed_order": [
     "qt5dom",
