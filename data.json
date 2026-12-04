@@ -2257,7 +2257,9 @@
           "urgency": "gray",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a23c93e894747a7"
+          "id": "1a23c93e894747a7",
+          "uid": "2saxhk",
+          "note": "YENİ MAİL 04.12 15:20 (4 Ara 15:20 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 t): 4 Ara: CPA Türk (Yasemin Hızarcı) 30.09.2026 bilanço ve likidite oranı talebini (B-21 tecil başvurusu) aldı, hazırlayıp dönüş yapacak."
         }
       ],
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
@@ -4911,7 +4913,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 14:44",
+  "updated": "2026-12-04 15:20",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4929,7 +4931,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c8587d94a3bf8",
     "1a1c90de661dc64a",
     "1a1c90df1284e3f7",
     "1a1c99e3daef38da",
@@ -5228,7 +5229,8 @@
     "1a23f8523601b017",
     "1a2403da25f14646",
     "1a240d8d1a0b042e",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA="
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA=",
+    "1a240ff9d860421b"
   ],
   "feed_order": [
     "qt5dom",
