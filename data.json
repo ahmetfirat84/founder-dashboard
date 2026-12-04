@@ -4821,7 +4821,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 14:38",
+  "updated": "2026-12-04 14:44",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4839,7 +4839,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c7472de8143fd",
     "1a1c8587d94a3bf8",
     "1a1c90de661dc64a",
     "1a1c90df1284e3f7",
@@ -5138,7 +5137,8 @@
     "1a23f85189e53fb8",
     "1a23f8523601b017",
     "1a2403da25f14646",
-    "1a240d8d1a0b042e"
+    "1a240d8d1a0b042e",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA="
   ],
   "feed_order": [
     "qt5dom",
@@ -10920,6 +10920,14 @@
       "note": "Her ayın 6'sında tekrarlanan aylık ödeme. Bu kayıt 6 Aralık için; sonraki aylar ayrıca eklenecek.",
       "location": "",
       "calendar": "is"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "14:00",
+      "title": "Aftaçlar ev ziyareti",
+      "note": "Cemre'ye davet gönderilecek (davet ekleme bu işlemde yok, manuel yapılmalı)",
+      "location": "",
+      "calendar": "sahsi"
     }
   ],
   "payroll": {
