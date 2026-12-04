@@ -2176,6 +2176,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka bildirimi (3 Ara): Yeniben'den 6.000 TL giriş, aynı tutar İşCep kredi kartı borç ödemesine çıkış; 2 eşleşmemiş işlem Paraşüt'te eşleştirilecek. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-04 08:27"
+        },
+        {
           "text": "Paraşüt banka bildirimi (3 Ara 2026, İş Bankası): 6.000 TL giriş (Yeniben Elektronik FAST) ve 6.000 TL çıkış (İşCep kredi kartı borç ödemesi). Paraşüt'te 2 eşleşmemiş işlem var, eşleştirilmeli. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:27"
         },
@@ -2290,10 +2294,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Turkcell Satış A.Ş. 2026-11-30 no SCI2026000048385 ₺37 → https://drive.google.com/file/d/1grS4fbTGOpXRspHD9Gvx2Urtv53pvIcr/view?usp=drivesdk",
           "at": "2026-11-30 01:01"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Sportmonks 2026-11-29 no 269032 → https://drive.google.com/file/d/1cdpNIB09CifoGeVZjiMpP6JCMbJBX3ui/view?usp=drivesdk",
-          "at": "2026-11-29 21:32"
         }
       ],
       "drawer": [
@@ -4824,7 +4824,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c687b04873150",
     "1a1c6dd75f6e0940",
     "1a1c6f1004267c27",
     "1a1c7472de8143fd",
@@ -5123,7 +5122,8 @@
     "1a23f7fc82943c8c",
     "1a23f8200860c14e",
     "1a23f820d6efbc84",
-    "1a23f85189e53fb8"
+    "1a23f85189e53fb8",
+    "1a23f8523601b017"
   ],
   "feed_order": [
     "qt5dom",
