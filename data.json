@@ -1454,6 +1454,23 @@
       "due_date": "2026-12-06",
       "title": "Akbank (Cemre kredisi)",
       "note": "Cemre'nin Akbank kredisi aylık taksiti, her ayın 6'sında ödenecek."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Muhasebe",
+      "party": "CPA Türk",
+      "amount": "₺37.500",
+      "due": "15.12.2026",
+      "uid": "6qn21o",
+      "source": "mail-gelen",
+      "origin": "E-posta (4 Ara 16:23): Yasemin Hizarci · 2027 Yılı Yasal Defter Masrafları Hakkında ",
+      "wamid": "1a241394bfa60978",
+      "mail_thread": "1a241394bfa60978",
+      "imp": "high",
+      "amount_try": 37500,
+      "due_date": "2026-12-15",
+      "title": "CPA Türk",
+      "note": "2027 yasal defter masrafları (noter onay, kırtasiye, veri saklama, e-Defter beratı); Yasemin Hızarcı talebi"
     }
   ],
   "departments": [
@@ -4913,7 +4930,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 16:13",
+  "updated": "2026-12-04 16:23",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4931,7 +4948,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c99e3daef38da",
     "1a1c9ec0961a6d4d",
     "1a1ca1d855f8c060",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEI1NkQ5OTFCRThDNUI4NjQzMAA=",
@@ -5230,7 +5246,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA=",
     "1a240ff9d860421b",
     "1a24103c05a98e79",
-    "1a24127297da6d31"
+    "1a24127297da6d31",
+    "1a241394bfa60978"
   ],
   "feed_order": [
     "qt5dom",
