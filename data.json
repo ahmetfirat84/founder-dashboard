@@ -2176,6 +2176,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "3 Aralık Garanti hesabı (Paraşüt özeti): Tetik Turizm'e ₺32.100 ödeme çıktı (Borçlar'daki Tetik bakiyesiyle eşleşiyor, kapatılmalı); Gladius Health'ten ₺111.000 danışmanlık tahsilatı girdi; Yeniben Elektronik'ten ₺61.491,63 giriş; Ahmet Faruk Fırat'a ₺80.000 transfer (şahsi çekim); 1 adet ₺6.000 MOB (kaynak: E-posta (4 Ara 08:21): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-04 08:21"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-11-30 no KEC2026000003817 ₺4.357 → https://drive.google.com/file/d/1LOM3ZkQNrYCoKZGgsmBJe6OkQ17WBikF/view?usp=drivesdk",
           "at": "2026-12-03 16:18"
         },
@@ -2289,10 +2293,6 @@
         },
         {
           "text": "Paraşüt haftalık özet (23 Kas): gecikmiş tahsilat 1.457.777,85 TL (66 fatura), gecikmiş gider 1.424.195,46 TL (477 kalem); Paraşüt verisi eski kayıtları içerebilir, doğrulanmalı. (kaynak: E-posta (23 Kas 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
-          "at": "2026-11-23 04:04"
-        },
-        {
-          "text": "Paraşüt haftalık özet (23 Kas): gecikmiş tahsilat 66 fatura ₺1.457.778; gecikmiş gider 477 kalem ₺1.424.195. Paraşüt'teki eski açıklar ödenmiş olabilir, mutabakat gerekli. (kaynak: E-posta (23 Kas 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-11-23 04:04"
         }
       ],
@@ -4806,7 +4806,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04 07:15",
+  "updated": "2026-12-04 08:21",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4824,7 +4824,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1c57cedb0741d1",
     "1a1c5aa158f52995",
     "1a1c5b89c39f29c6",
     "1a1c5ba1cf97130d",
@@ -5123,7 +5122,8 @@
     "1a23c0e4ccbaf8f3",
     "1a23c575dce49776",
     "1a23c58250e1d2ac",
-    "1a23e4614ba4f170"
+    "1a23e4614ba4f170",
+    "1a23f7fbc8387bb1"
   ],
   "feed_order": [
     "qt5dom",
