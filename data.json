@@ -1489,7 +1489,7 @@
       "amount_try": 1000,
       "urgency": "orange",
       "title": "Uber",
-      "note": "Uber ₺1.000 ödemesi başarısız (Visa ••0149, Isbank Startup Kart). Ödeme yöntemi güncellenmeli veya tekrar denenmeli."
+      "note": "Uber ₺1.000 ödemesi başarısız (Visa ••0149, Isbank Startup Kart). Ödeme yöntemi güncellenmeli veya tekrar denenmeli. YENİ MAİL 05.12 12:14 (5 Ara 12:13 · Uber Receipts · [New Me] Your Saturday morning trip with Uber): 5 Ara 11:42 yolculuk ₺1.000 yine başarısız; 12:13'te ₺960 denemesi de başarısız, kart ••0149 (Isbank Startup Kart)."
     }
   ],
   "departments": [
@@ -4977,7 +4977,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 12:13",
+  "updated": "2026-12-05 12:14",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4995,7 +4995,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cadf81145d556",
     "1a1cadea8d639767",
     "1a1cafd4504291cd",
     "1a1cb0f3ca91a623",
@@ -5294,7 +5293,8 @@
     "1a244a2308392f81",
     "1a244a23e882e041",
     "1a244aac9357dbc6",
-    "1a2457ad82e666a5"
+    "1a2457ad82e666a5",
+    "1a2457ada2df1873"
   ],
   "feed_order": [
     "qt5dom",
