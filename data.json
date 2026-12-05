@@ -4252,7 +4252,9 @@
           "due_date": "2026-12-04",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a1ddf4748a11b43"
+          "id": "1a1ddf4748a11b43",
+          "uid": "oxi0p9",
+          "note": "YENİ MAİL 05.12 17:34 (5 Ara 17:33 · emre aktan · Re: Yeniben Genel Kurul – Finansallar): Emre Aktan 10 Aralık'ı uygun buluyor (Yeniben Genel Kurul – Finansallar toplantısı)."
         },
         {
           "text": "Claus'a (cbollrath@jacques-d.com) giden Kasım güncellemesi 27 Kas'ta teslim edilemedi (550 5.4.1, adres reddedildi). Doğru adresi bul ya da başka kanaldan ilet.",
@@ -4977,7 +4979,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 16:45",
+  "updated": "2026-12-05 17:34",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4995,7 +4997,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cb1b3b457e266",
     "1a1cb1ab80910035",
     "1a1cb9853c436f91",
     "1a1cba948737c84d",
@@ -5294,7 +5295,8 @@
     "1a245c909d7755a7",
     "1a246674b5f70377",
     "1a2466854e606dfb",
-    "1a246730789cca75"
+    "1a246730789cca75",
+    "1a246a036ce5ba9c"
   ],
   "feed_order": [
     "qt5dom",
