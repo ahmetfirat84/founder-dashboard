@@ -1474,6 +1474,22 @@
       "due_date": "2026-12-15",
       "title": "CPA Türk",
       "note": "2027 yasal defter masrafları (noter onay, kırtasiye, veri saklama, e-Defter beratı); Yasemin Hızarcı talebi"
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Ulaşım",
+      "party": "Uber",
+      "amount": "₺1.000",
+      "due": "Ödeme başarısız, tekrar denenmeli",
+      "uid": "5e27lh",
+      "source": "mail-gelen",
+      "origin": "E-posta (5 Ara 12:13): Uber Receipts · [New Me] Your Saturday morning trip with Uber",
+      "wamid": "1a2457ad82e666a5",
+      "mail_thread": "1a2457ad82e666a5",
+      "amount_try": 1000,
+      "urgency": "orange",
+      "title": "Uber",
+      "note": "Uber ₺1.000 ödemesi başarısız (Visa ••0149, Isbank Startup Kart). Ödeme yöntemi güncellenmeli veya tekrar denenmeli."
     }
   ],
   "departments": [
@@ -4961,7 +4977,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 08:26",
+  "updated": "2026-12-05 12:13",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4979,7 +4995,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cac71cf9a9451",
     "1a1cadf81145d556",
     "1a1cadea8d639767",
     "1a1cafd4504291cd",
@@ -5278,7 +5293,8 @@
     "1a243c712c14a9cc",
     "1a244a2308392f81",
     "1a244a23e882e041",
-    "1a244aac9357dbc6"
+    "1a244aac9357dbc6",
+    "1a2457ad82e666a5"
   ],
   "feed_order": [
     "qt5dom",
