@@ -3069,7 +3069,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-02 11:28",
+      "updated": "2026-12-05 04:18",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3318,6 +3318,22 @@
           "imp": "low",
           "due_date": "2027-01-01",
           "text": "Hepsipay çerçeve sözleşme değişikliği: 30 gün içinde itiraz edilmezse kabul sayılır, itiraz edilirse ücretsiz fesih hakkı var. Çağrı merkezi 4 Oca 2027'de 0850 252 40 16 olur. Güncel sözleşme: hepsipay.com/bireysel/sozlesmeler",
+          "owner": ""
+        },
+        {
+          "action_type": "Sözleşme",
+          "category": "",
+          "party": "Manychat",
+          "amount": "",
+          "due": "16 Ara 2026",
+          "uid": "0h1oxo",
+          "source": "mail-gelen",
+          "origin": "E-posta (5 Ara 04:17): Manychat · Ahmet Fırat, here are Updates to Manychat’s Legal Documents",
+          "wamid": "1a243c712c14a9cc",
+          "mail_thread": "1a242f20768d4eb9",
+          "imp": "low",
+          "due_date": "2026-12-16",
+          "text": "Manychat ToS, DPA ve Gizlilik güncellemesi 16 Aralık'ta yürürlüğe giriyor; kullanmaya devam etmek kabul sayılır. AI özellikleri verisinin OpenAI/Azure ile paylaşımı dahil gözden geçirilmeli.",
           "owner": ""
         }
       ],
@@ -4930,7 +4946,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 04:02",
+  "updated": "2026-12-05 04:18",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4948,7 +4964,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ca8c1a4890897",
     "1a1ca8eab24fdde4",
     "1a1ca98bbe80bc3c",
     "1a1cac564d7ef2fe",
@@ -5247,7 +5262,8 @@
     "1a2417b4e8feface",
     "1a242de4bb2f9df6",
     "1a243b8a3b95eb0c",
-    "1a243b8ac8174a62"
+    "1a243b8ac8174a62",
+    "1a243c712c14a9cc"
   ],
   "feed_order": [
     "qt5dom",
