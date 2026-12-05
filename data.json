@@ -2301,6 +2301,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: CK Boğaziçi Elektrik 2026-12-05 no BEA2026052718227 ₺535 → https://drive.google.com/file/d/18--2JroyGOO1A-2-M7Zu3kLFWNCRw20R/view?usp=drivesdk",
+          "at": "2026-12-06 00:45"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-05 no 4J3TVLAX-0035 → https://drive.google.com/file/d/1vayleDyr_QVTwIr1B0wflZ_h8KAaQ3KS/view?usp=drivesdk",
           "at": "2026-12-05 16:45"
         },
@@ -2415,10 +2419,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-11-30 no 5757225137 ₺1.196 → https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk",
           "at": "2026-12-02 06:16"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-12-01 no KEB2026000004118 ₺23.479 → https://drive.google.com/file/d/1158KXeS2W8Az_D_hjtyARqjRl8l76NAb/view?usp=drivesdk",
-          "at": "2026-12-01 15:39"
         }
       ],
       "drawer": [
@@ -4732,7 +4732,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "EnskAI demo günü bekliyor; şahsi yapılacaklar",
-      "updated": "2026-12-04 07:15",
+      "updated": "2026-12-06 00:45",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -4917,6 +4917,23 @@
           "source": "email",
           "id": "1a23c575dce49776",
           "feed": false
+        },
+        {
+          "action_type": "Ödeme",
+          "category": "",
+          "party": "CK Boğaziçi Elektrik",
+          "amount": "₺535",
+          "due": "15 Ara",
+          "uid": "c4mib7",
+          "source": "mail-gelen",
+          "origin": "E-posta (6 Ara 00:44): CK Boğaziçi Elektrik Perakende Satış A.Ş · Fatura Bilgilendirme",
+          "wamid": "1a2482a910b58db3",
+          "mail_thread": "1a2482a910b58db3",
+          "imp": "low",
+          "amount_try": 535,
+          "due_date": "2026-12-15",
+          "text": "Etiler konut elektrik faturası BEA2026052718227 (06.11-05.12 dönemi), ödenecek ₺535,00; İş Bankası otomatik ödeme talimatı var.",
+          "owner": ""
         }
       ],
       "notes": [
@@ -4979,7 +4996,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 17:34",
+  "updated": "2026-12-06 00:45",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4997,7 +5014,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cb1ab80910035",
     "1a1cb9853c436f91",
     "1a1cba948737c84d",
     "1a1cc583e3bfd797",
@@ -5296,7 +5312,8 @@
     "1a246674b5f70377",
     "1a2466854e606dfb",
     "1a246730789cca75",
-    "1a246a036ce5ba9c"
+    "1a246a036ce5ba9c",
+    "1a2482a910b58db3"
   ],
   "feed_order": [
     "qt5dom",
