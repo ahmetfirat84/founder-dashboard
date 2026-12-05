@@ -2285,6 +2285,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt 05.12 bildirimi: 4 Aralık'ta 4.000 TL FAST transferi, 28.075 TL maaş FAST ve kesintiler Paraşüt'e aktarıldı; 3 banka işlemi hâlâ eşleştirilmemiş (Kasa ve Bankalar). (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-05 08:17"
+        },
+        {
           "text": "Paraşüt 05.12: 04.12 Garanti hesabında 4.000 TL FAST çıkışı, 28.075 TL maaş FAST çıkışı ve küçük kesinti tutarları Paraşüt'e aktarıldı; 3 işlem eşleştirilmemiş, Paraşüt kasa ve bankalar ekranından eşleştirilmeli. (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-05 08:17"
         },
@@ -2399,10 +2403,6 @@
         {
           "text": "Paraşüt 30 Kas banka özeti: İsCep kredi kartı borç ödemesi toplam ₺2.600 (₺2.500 + ₺100), KMH kredi ücreti ~₺3,34, FAST ile ₺500 giriş (Ahmet). 5 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (1 Ara 08:15): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-01 08:15"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Adobe 2026-11-30 no 3657596160 ₺558 → https://drive.google.com/file/d/1ngBZYGH3ZjeoflJ6IXZjB1WuoFOFSxHg/view?usp=drivesdk",
-          "at": "2026-11-30 17:49"
         }
       ],
       "drawer": [
@@ -4979,7 +4979,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ca98bbe80bc3c",
     "1a1cac564d7ef2fe",
     "1a1cac71cf9a9451",
     "1a1cadf81145d556",
@@ -5278,7 +5277,8 @@
     "1a243b8a3b95eb0c",
     "1a243b8ac8174a62",
     "1a243c712c14a9cc",
-    "1a244a2308392f81"
+    "1a244a2308392f81",
+    "1a244a23e882e041"
   ],
   "feed_order": [
     "qt5dom",
