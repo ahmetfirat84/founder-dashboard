@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,9 +8,9 @@
   ],
   "meetings": [
     {
-      "time": "12:30",
-      "title": "& New Me_Daily",
-      "note": "Selin, Hülya, Cemre · Google Meet"
+      "time": "19:00",
+      "title": "⚽ Başakşehir - Fenerbahçe",
+      "note": ""
     }
   ],
   "cash_alerts": [
@@ -852,7 +852,10 @@
       "amount_try": 184.99,
       "due_date": "2026-11-12",
       "title": "Apple (HiNoter AI Note Taker)",
-      "note": "HiNoter AI haftalık abonelik, ₺184,99 (KDV dahil), 12 Kasım'da yenileniyor. İstemiyorsan App Store'dan iptal et. YENİ MAİL 12.11 14:22 (12 Kas 14:21 · Apple · Your receipt from Apple.): 11 Kas'ta ₺184,99 ödendi (Apple makbuzu, Visa 0149); bir sonraki haftalık yenileme 19 Kasım 2026. YENİ MAİL 19.11 10:16 (19 Kas 10:16 · Apple · Your receipt from Apple.): Apple makbuzu (18 Kas 2026): ₺184,99 Visa ••3399 ile tahsil edildi; sonraki haftalık yenileme 26 Kas 2026. YENİ MAİL 26.11 10:11 (26 Kas 10:11 · Apple · Your receipt from Apple.): 25 Kasım'da ₺184,99 Apple'dan çekildi (makbuz); bir sonraki yenileme 3 Aralık 2026. YENİ MAİL 03.12 13:20 (3 Ara 13:20 · Apple · Your receipt from Apple.): 2 Aralık'ta Apple'dan ₺184,99 tahsil edildi (Mastercard ••2051); sonraki yenileme 10 Aralık 2026."
+      "note": "HiNoter AI haftalık abonelik, ₺184,99 (KDV dahil), 12 Kasım'da yenileniyor. İstemiyorsan App Store'dan iptal et. YENİ MAİL 12.11 14:22 (12 Kas 14:21 · Apple · Your receipt from Apple.): 11 Kas'ta ₺184,99 ödendi (Apple makbuzu, Visa 0149); bir sonraki haftalık yenileme 19 Kasım 2026. YENİ MAİL 19.11 10:16 (19 Kas 10:16 · Apple · Your receipt from Apple.): Apple makbuzu (18 Kas 2026): ₺184,99 Visa ••3399 ile tahsil edildi; sonraki haftalık yenileme 26 Kas 2026. YENİ MAİL 26.11 10:11 (26 Kas 10:11 · Apple · Your receipt from Apple.): 25 Kasım'da ₺184,99 Apple'dan çekildi (makbuz); bir sonraki yenileme 3 Aralık 2026. YENİ MAİL 03.12 13:20 (3 Ara 13:20 · Apple · Your receipt from Apple.): 2 Aralık'ta Apple'dan ₺184,99 tahsil edildi (Mastercard ••2051); sonraki yenileme 10 Aralık 2026.",
+      "done": true,
+      "doneAt": "2026-12-05 07:09",
+      "proof": "Apple makbuzu 02.12.2026: HiNoter ₺184,99 tahsil edildi (Mastercard ••2051)"
     },
     {
       "action_type": "Ödeme",
@@ -1479,7 +1482,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-04 07:15",
+      "updated": "2026-12-05 07:09",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2279,7 +2282,7 @@
           "note": "YENİ MAİL 04.12 15:20 (4 Ara 15:20 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 t): 4 Ara: CPA Türk (Yasemin Hızarcı) 30.09.2026 bilanço ve likidite oranı talebini (B-21 tecil başvurusu) aldı, hazırlayıp dönüş yapacak."
         }
       ],
-      "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
+      "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
           "text": "Paraşüt e-postası (5 Ara): bugün vadesi gelen giderler var; tutar ve taraf mailde belirtilmemiş, Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
@@ -3442,7 +3445,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-03 07:08",
+      "updated": "2026-12-05 07:09",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3625,9 +3628,21 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a235543d9f7c8e4"
+        },
+        {
+          "text": "Poko Rongo (gastric sleeve): Hülya HubSpot'ta seni etiketledi (4 Ara). EF %50 altı kalp geçmişi nedeniyle İstanbul Cerrahi yapamıyor; koroner yoğun bakımlı hastane aranıyor, Klinik No1'in önerdiği doktordan fiyat bekleniyor. Hastaya €400-500 fark söylendi, düşünüyor; onkoloji onayı geldi, bakiye bekliyor.",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Hülya Alkan / Poko Rongo",
+          "amount": "€50 depozito ödendi; fark €400-500",
+          "due": "",
+          "urgency": "gray",
+          "owner": "",
+          "source": "email",
+          "id": "1a23ff7a39cc0167"
         }
       ],
-      "summary": "Vanessa King konuşmasında etiketlendin; Sonia ve William Morris açık; Ekim'den gecikmiş işler var",
+      "summary": "Poko Rongo (hastane/fiyat farkı) ve Vanessa King etiketleri açık; Sonia, William Morris ve Ekim'den gecikmiş işler duruyor",
       "notes": [
         {
           "text": "Moana McRae (Oceanscape), NZ'de kilo koçluğu yapan Sonia'yı (mindempowerment.co.nz) bariatrik hastalar için referral ortaklığı amacıyla tanıttı; Sonia ile Ahmet'in iletişime geçmesi bekleniyor. (kaynak: E-posta (27 Kas 10:51): Moana McRae · E INTROS for Bari coaching)",
@@ -4946,7 +4961,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 04:18",
+  "updated": "2026-12-05 07:09",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -9798,7 +9813,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-04",
+  "meetings_date": "2026-12-05",
   "directory": [
     {
       "id": "g5cmcp",
