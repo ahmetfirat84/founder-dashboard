@@ -2285,6 +2285,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt (4 Ara 2026): İş Bankası'nda 4 işlem eşleşmemiş. Maaş çıkışları 2x ₺60.000, döviz satış virmanı +₺116.763, Yeniben girişi +₺4.000, EFT ücretleri 2x ₺83,75. Paraşüt'te eşleştirilmeli. (kaynak: E-posta (5 Ara 08:26): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-05 08:26"
+        },
+        {
           "text": "Paraşüt 05.12 bildirimi: 4 Aralık'ta 4.000 TL FAST transferi, 28.075 TL maaş FAST ve kesintiler Paraşüt'e aktarıldı; 3 banka işlemi hâlâ eşleştirilmemiş (Kasa ve Bankalar). (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-05 08:17"
         },
@@ -2398,10 +2402,6 @@
         },
         {
           "text": "Paraşüt bildirimi (30 Kas): İş Bankası kart borcuna 2.600 TL ödeme (2.500 + 100) yapıldı, ayrıca 500 TL FAST girişi ve küçük KMH ücretleri var; Paraşüt'te 5 eşleşmemiş banka işlemi eşleştirilmeli. (kaynak: E-posta (1 Ara 08:15): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-01 08:15"
-        },
-        {
-          "text": "Paraşüt 30 Kas banka özeti: İsCep kredi kartı borç ödemesi toplam ₺2.600 (₺2.500 + ₺100), KMH kredi ücreti ~₺3,34, FAST ile ₺500 giriş (Ahmet). 5 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (1 Ara 08:15): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-01 08:15"
         }
       ],
@@ -4961,7 +4961,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 08:17",
+  "updated": "2026-12-05 08:26",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4979,7 +4979,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cac564d7ef2fe",
     "1a1cac71cf9a9451",
     "1a1cadf81145d556",
     "1a1cadea8d639767",
@@ -5278,7 +5277,8 @@
     "1a243b8ac8174a62",
     "1a243c712c14a9cc",
     "1a244a2308392f81",
-    "1a244a23e882e041"
+    "1a244a23e882e041",
+    "1a244aac9357dbc6"
   ],
   "feed_order": [
     "qt5dom",
