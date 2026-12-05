@@ -2282,6 +2282,10 @@
       "summary": "HubSpot askı (€320) ve Ekim muhtasar teyidi açık; B-21 tecil için Ersun'dan bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt e-postası (5 Ara): bugün vadesi gelen giderler var; tutar ve taraf mailde belirtilmemiş, Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
+          "at": "2026-12-05 04:02"
+        },
+        {
           "text": "Paraşüt hatırlatması (5 Ara 2026): bugün vadeli giderler var, tutar ve kalemler e-postada yok; Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
           "at": "2026-12-05 04:02"
         },
@@ -2395,10 +2399,6 @@
         },
         {
           "text": "Paraşüt: O2 Sağlık Eğitim Danışmanlık için her ayın son gününe ₺67.500 tekrarlayan fatura kaydı oluşturuldu (Cemre-UBER); fatura yönü (kesilen/gelen) doğrulanacak. (kaynak: E-posta (30 Kas 08:06): Paraşüt · Tekrarlayan Fatura Kaydınız Oluşturuldu)",
-          "at": "2026-11-30 08:07"
-        },
-        {
-          "text": "Paraşüt: O2 Sağlık Eğitim Danışmanlık'a bağlı tekrarlayan fatura kaydı oluşturuldu (Cemre-UBER, ₺67.500, her ayın son günü). Yön (gelen/giden) belirsiz. (kaynak: E-posta (30 Kas 08:06): Paraşüt · Tekrarlayan Fatura Kaydınız Oluşturuldu)",
           "at": "2026-11-30 08:07"
         }
       ],
@@ -4948,7 +4948,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ca83aa354d480",
     "1a1ca8c1a4890897",
     "1a1ca8eab24fdde4",
     "1a1ca98bbe80bc3c",
@@ -5247,7 +5246,8 @@
     "1a24150c8810bf80",
     "1a2417b4e8feface",
     "1a242de4bb2f9df6",
-    "1a243b8a3b95eb0c"
+    "1a243b8a3b95eb0c",
+    "1a243b8ac8174a62"
   ],
   "feed_order": [
     "qt5dom",
