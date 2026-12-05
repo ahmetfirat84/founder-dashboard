@@ -2301,6 +2301,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Uber Turkey Yazılım e-faturası (Paraşüt, 05 Ara): temel ₺90, KDV dahil tutar ve vade e-faturada. Ödeme durumu teyit edilmeli. (kaynak: E-posta (5 Ara 13:38): Paraşüt · Yeni bir e-Faturanız var)",
+          "at": "2026-12-05 13:39"
+        },
+        {
           "text": "Paraşüt (4 Ara 2026): İş Bankası'nda 4 işlem eşleşmemiş. Maaş çıkışları 2x ₺60.000, döviz satış virmanı +₺116.763, Yeniben girişi +₺4.000, EFT ücretleri 2x ₺83,75. Paraşüt'te eşleştirilmeli. (kaynak: E-posta (5 Ara 08:26): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-05 08:26"
         },
@@ -2415,10 +2419,6 @@
         {
           "text": "İş Bankası Ek Hesap (2024xxx6088) 03.11–30.11.2026 dönem özeti e-posta eki olarak geldi; ek içeriği okunamadı, tutar/bakiye kontrol edilmeli. (kaynak: E-posta (1 Ara 09:04): Turkiye Is Bankasi A.S · İş Bankası 03.11.2026 - 30.11.20)",
           "at": "2026-12-01 09:05"
-        },
-        {
-          "text": "Paraşüt bildirimi (30 Kas): İş Bankası kart borcuna 2.600 TL ödeme (2.500 + 100) yapıldı, ayrıca 500 TL FAST girişi ve küçük KMH ücretleri var; Paraşüt'te 5 eşleşmemiş banka işlemi eşleştirilmeli. (kaynak: E-posta (1 Ara 08:15): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-01 08:15"
         }
       ],
       "drawer": [
@@ -4977,7 +4977,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 12:14",
+  "updated": "2026-12-05 13:39",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4995,7 +4995,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cadea8d639767",
     "1a1cafd4504291cd",
     "1a1cb0f3ca91a623",
     "1a1cb1383f62f4fa",
@@ -5294,7 +5293,8 @@
     "1a244a23e882e041",
     "1a244aac9357dbc6",
     "1a2457ad82e666a5",
-    "1a2457ada2df1873"
+    "1a2457ada2df1873",
+    "1a245c909d7755a7"
   ],
   "feed_order": [
     "qt5dom",
