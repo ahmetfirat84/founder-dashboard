@@ -2301,6 +2301,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-05 no 4J3TVLAX-0035 → https://drive.google.com/file/d/1vayleDyr_QVTwIr1B0wflZ_h8KAaQ3KS/view?usp=drivesdk",
+          "at": "2026-12-05 16:45"
+        },
+        {
           "text": "Uber Turkey Yazılım e-faturası (Paraşüt, 05 Ara): temel ₺90, KDV dahil tutar ve vade e-faturada. Ödeme durumu teyit edilmeli. (kaynak: E-posta (5 Ara 13:38): Paraşüt · Yeni bir e-Faturanız var)",
           "at": "2026-12-05 13:39"
         },
@@ -2415,10 +2419,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-12-01 no KEB2026000004118 ₺23.479 → https://drive.google.com/file/d/1158KXeS2W8Az_D_hjtyARqjRl8l76NAb/view?usp=drivesdk",
           "at": "2026-12-01 15:39"
-        },
-        {
-          "text": "İş Bankası Ek Hesap (2024xxx6088) 03.11–30.11.2026 dönem özeti e-posta eki olarak geldi; ek içeriği okunamadı, tutar/bakiye kontrol edilmeli. (kaynak: E-posta (1 Ara 09:04): Turkiye Is Bankasi A.S · İş Bankası 03.11.2026 - 30.11.20)",
-          "at": "2026-12-01 09:05"
         }
       ],
       "drawer": [
@@ -4977,7 +4977,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 16:33",
+  "updated": "2026-12-05 16:45",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4995,7 +4995,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cb1383f62f4fa",
     "1a1cb1b3b457e266",
     "1a1cb1ab80910035",
     "1a1cb9853c436f91",
@@ -5294,7 +5293,8 @@
     "1a2457ada2df1873",
     "1a245c909d7755a7",
     "1a246674b5f70377",
-    "1a2466854e606dfb"
+    "1a2466854e606dfb",
+    "1a246730789cca75"
   ],
   "feed_order": [
     "qt5dom",
