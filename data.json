@@ -2285,6 +2285,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt 05.12: 04.12 Garanti hesabında 4.000 TL FAST çıkışı, 28.075 TL maaş FAST çıkışı ve küçük kesinti tutarları Paraşüt'e aktarıldı; 3 işlem eşleştirilmemiş, Paraşüt kasa ve bankalar ekranından eşleştirilmeli. (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-05 08:17"
+        },
+        {
           "text": "Paraşüt e-postası (5 Ara): bugün vadesi gelen giderler var; tutar ve taraf mailde belirtilmemiş, Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
           "at": "2026-12-05 04:02"
         },
@@ -2399,10 +2403,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Adobe 2026-11-30 no 3657596160 ₺558 → https://drive.google.com/file/d/1ngBZYGH3ZjeoflJ6IXZjB1WuoFOFSxHg/view?usp=drivesdk",
           "at": "2026-11-30 17:49"
-        },
-        {
-          "text": "Paraşüt: O2 Sağlık Eğitim Danışmanlık için her ayın son gününe ₺67.500 tekrarlayan fatura kaydı oluşturuldu (Cemre-UBER); fatura yönü (kesilen/gelen) doğrulanacak. (kaynak: E-posta (30 Kas 08:06): Paraşüt · Tekrarlayan Fatura Kaydınız Oluşturuldu)",
-          "at": "2026-11-30 08:07"
         }
       ],
       "drawer": [
@@ -4961,7 +4961,7 @@
       ]
     }
   ],
-  "updated": "2026-12-05 07:09",
+  "updated": "2026-12-05 08:17",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -4979,7 +4979,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ca8eab24fdde4",
     "1a1ca98bbe80bc3c",
     "1a1cac564d7ef2fe",
     "1a1cac71cf9a9451",
@@ -5278,7 +5277,8 @@
     "1a242de4bb2f9df6",
     "1a243b8a3b95eb0c",
     "1a243b8ac8174a62",
-    "1a243c712c14a9cc"
+    "1a243c712c14a9cc",
+    "1a244a2308392f81"
   ],
   "feed_order": [
     "qt5dom",
