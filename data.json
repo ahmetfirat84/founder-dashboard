@@ -2295,6 +2295,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 5 Aralık'ta Garanti hesabından €336 döviz satışı (Mobil DÖVİZ SATIŞ, kur 53,866) Paraşüt'e aktarıldı. Eşleşmemiş 1 işlem var, Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-06 08:14"
+        },
+        {
           "text": "Paraşüt: 5 Aralık'taki Garanti €336 döviz satış işlemi (Mobil DÖVİZ SATIŞ) Paraşüt'te eşleşmemiş, banka hesabı ekranından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-06 08:14"
         },
@@ -2409,10 +2413,6 @@
         {
           "text": "1 Ara banka (Garanti) Paraşüt bildirimi: Orya Hotel'e ₺40.000 ödeme çıktı, Ahmet'ten ₺40.050 sermaye girişi, ₺8,38 masraf kesintisi. Paraşüt'te 3 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (2 Ara 08:14): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-02 08:14"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-11-30 no 5757225137 ₺1.196 → https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk",
-          "at": "2026-12-02 06:16"
         }
       ],
       "drawer": [
@@ -5008,7 +5008,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cba948737c84d",
     "1a1cc583e3bfd797",
     "1a1cc97d13fb92f2",
     "1a1cdc812868ef6a",
@@ -5307,7 +5306,8 @@
     "1a246730789cca75",
     "1a246a036ce5ba9c",
     "1a2482a910b58db3",
-    "1a249c5c6988ccd0"
+    "1a249c5c6988ccd0",
+    "1a249c5d23820248"
   ],
   "feed_order": [
     "qt5dom",
