@@ -4932,6 +4932,10 @@
       ],
       "notes": [
         {
+          "text": "Apple Hesabı (ahmet@yeniben.com) adı 6 Ara 13:23'te 'Ahmet Fırat'tan 'AHMET FARUK FIRAT'a değişti. Siz yapmadıysanız account.apple.com üzerinden parolayı değiştirin. (kaynak: E-posta (6 Ara 13:23): Apple · Apple Hesabı bilgileriniz güncellendi.)",
+          "at": "2026-12-06 13:24"
+        },
+        {
           "text": "VakıfBank yatırım hesabı mutabakatı: SPK gereği yılda bir kez yapılmalı, son gün 31.12.2026 (VakıfBank Mobil veya internet bankacılığı). (kaynak: E-posta (3 Ara 11:30): VAKIFBANK · Mutabakat Bilgilendirme)",
           "at": "2026-12-03 11:30"
         },
@@ -4990,7 +4994,7 @@
       ]
     }
   ],
-  "updated": "2026-12-06 08:30",
+  "updated": "2026-12-06 13:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5008,7 +5012,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce344a1a81d61",
     "1a1ce382968f20b6",
     "1a1ce38348dc3682",
     "1a1ce382d380dbc4",
@@ -5307,7 +5310,8 @@
     "1a249c5d491e65a6",
     "1a249c89b111761d",
     "1a249c8a5d2cdbd9",
-    "1a249d4e38a4ee46"
+    "1a249d4e38a4ee46",
+    "1a24ae1a057f3698"
   ],
   "feed_order": [
     "qt5dom",
