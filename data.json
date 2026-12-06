@@ -1450,7 +1450,7 @@
       "amount_try": 6800,
       "due_date": "2026-12-06",
       "title": "Akbank (Cemre kredisi)",
-      "note": "Cemre'nin Akbank kredisi aylık taksiti, her ayın 6'sında ödenecek."
+      "note": "Cemre'nin Akbank kredisi aylık taksiti, her ayın 6'sında ödenecek. YENİ MAİL 06.12 08:30 (6 Ara 08:30 · Memorae · Cemre'nin kredisi bugün, randevular yarına · 6 Aralık): Memorae hatırlatması: Cemre Akbank kredi ödemesi bugün (6 Ara), ₺6.800."
     },
     {
       "action_type": "Ödeme",
@@ -4990,7 +4990,7 @@
       ]
     }
   ],
-  "updated": "2026-12-06 08:17",
+  "updated": "2026-12-06 08:30",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5008,7 +5008,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce098fc18bde4",
     "1a1ce344a1a81d61",
     "1a1ce382968f20b6",
     "1a1ce38348dc3682",
@@ -5307,7 +5306,8 @@
     "1a249c5c65029709",
     "1a249c5d491e65a6",
     "1a249c89b111761d",
-    "1a249c8a5d2cdbd9"
+    "1a249c8a5d2cdbd9",
+    "1a249d4e38a4ee46"
   ],
   "feed_order": [
     "qt5dom",
