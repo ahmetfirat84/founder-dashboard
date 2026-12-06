@@ -2295,6 +2295,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 5 Ara banka işlemleri aktarıldı (Garanti 73-6292565); 4 işlem eşleştirilmemiş, Paraşüt kasa-bankalar sayfasından eşleştirilmeli. Kalemler: -4.000 TL havale, +18.098,98 TL döviz satışı (EUR 53.866), -22.200 TL Ahmet Faruk Fırat'a CEP ŞUBE çıkışı, ayrıca 2 adet ₺8,37-8,38 kesinti. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-06 08:14"
+        },
+        {
           "text": "Paraşüt: 5 Aralık'ta Garanti hesabından €336 döviz satışı (Mobil DÖVİZ SATIŞ, kur 53,866) Paraşüt'e aktarıldı. Eşleşmemiş 1 işlem var, Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-06 08:14"
         },
@@ -2409,10 +2413,6 @@
         {
           "text": "İş Bankası 685272023 no'lu üye işyeri POS mali koşul değişikliği bildirimi (2 Ara 2026): yeni oranlar ekte/tabloda, detay İşCep veya İnternet Şubesi'nden doğrulanacak; mail linkine tıklanmayacak. (kaynak: E-posta (2 Ara 09:25): Turkiye Is Bankasi A.S · 685272023 No'lu Üye İşyeri Mali )",
           "at": "2026-12-02 09:25"
-        },
-        {
-          "text": "1 Ara banka (Garanti) Paraşüt bildirimi: Orya Hotel'e ₺40.000 ödeme çıktı, Ahmet'ten ₺40.050 sermaye girişi, ₺8,38 masraf kesintisi. Paraşüt'te 3 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (2 Ara 08:14): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-02 08:14"
         }
       ],
       "drawer": [
@@ -5008,7 +5008,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cc583e3bfd797",
     "1a1cc97d13fb92f2",
     "1a1cdc812868ef6a",
     "1a1cdf416c9b9e47",
@@ -5307,7 +5306,8 @@
     "1a246a036ce5ba9c",
     "1a2482a910b58db3",
     "1a249c5c6988ccd0",
-    "1a249c5d23820248"
+    "1a249c5d23820248",
+    "1a249c5c65029709"
   ],
   "feed_order": [
     "qt5dom",
