@@ -4427,6 +4427,10 @@
       "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
       "notes": [
         {
+          "text": "Özlem Petek Hün (o.petekhun@gmail.com) Jotform formu ile &NewMe Yatırımcı Toplantısı'na 10 Aralık Perşembe katılacağını bildirdi. (kaynak: E-posta (7 Ara 22:25): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
+          "at": "2026-12-07 22:25"
+        },
+        {
           "text": "Yatırımcı toplantısı formu: Erol Toker (eroltoker1969@gmail.com) 10 Aralık Perşembe katılacağını bildirdi. (kaynak: E-posta (7 Ara 20:57): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
           "at": "2026-12-07 20:57"
         },
@@ -4541,10 +4545,6 @@
         {
           "text": "Slush: W11 Ventures'tan Nikolas Mastroyiannopoulos toplantı talebimizi reddetti; yatırım odaklarıyla tam uyuşmadığımızı belirtti (12 Kas). (kaynak: E-posta (12 Kas 18:41): Slush · Nikolas Mastroyiannopoulos has declined your mee)",
           "at": "2026-11-12 18:42"
-        },
-        {
-          "text": "Slush: TIBAS Ventures (Ece Sarica) toplantı talebini reddetti (12 Kas); yatırım odağı uyumsuz, yeni talep gönderilebilir. (kaynak: E-posta (12 Kas 18:34): Slush · Ece Sarica has declined your meeting request)",
-          "at": "2026-11-12 18:35"
         }
       ]
     },
@@ -5191,7 +5191,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 20:57",
+  "updated": "2026-12-07 22:25",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5209,7 +5209,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d03533bc1a66d",
     "1a1d035523e48784",
     "1a1d03559a442c0f",
     "1a1d05c798330a74",
@@ -5508,7 +5507,8 @@
     "1a250c8909c80403",
     "1a250f7754a71373",
     "1a2511ceda7e526e",
-    "1a251a72f66c134e"
+    "1a251a72f66c134e",
+    "1a251f788ed42436"
   ],
   "feed_order": [
     "qt5dom",
