@@ -1510,6 +1510,22 @@
       "urgency": "gray",
       "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok.",
       "mail_thread": "1a24a936c337d7a4"
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Ulaşım",
+      "party": "Uber",
+      "amount": "₺984,25",
+      "due": "Bugün (başarısız ödeme)",
+      "uid": "lrtyo7",
+      "source": "mail-gelen",
+      "origin": "E-posta (7 Ara 12:48): Uber Receipts · [New Me] Your Monday afternoon trip with Uber",
+      "wamid": "1a24fe7e97fbb542",
+      "mail_thread": "1a24fe7e97fbb542",
+      "amount_try": 984.25,
+      "due_date": "2026-12-07",
+      "title": "Uber",
+      "note": "Uber yolculuk ücreti başarısız ödeme (Visa ••0149): ₺944,25 yolculuk + ₺40 booking fee. Ödeme yapılmalı."
     }
   ],
   "departments": [
@@ -5152,7 +5168,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 12:21",
+  "updated": "2026-12-07 12:49",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5170,7 +5186,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cee80a60036e1",
     "1a1cf01151e7ad11",
     "1a1cf299108839ea",
     "1a1cf3074d05ddb6",
@@ -5469,7 +5484,8 @@
     "1a24ef5e293afea8",
     "1a24f79ba7513319",
     "1a24f9676f3f9dd4",
-    "1a24fce6d26311a9"
+    "1a24fce6d26311a9",
+    "1a24fe7e97fbb542"
   ],
   "feed_order": [
     "qt5dom",
