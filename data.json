@@ -4411,6 +4411,10 @@
       "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
       "notes": [
         {
+          "text": "Selcuk Bayer (selcukbayer@gmail.com) yatırımcı toplantısı formunu doldurdu; tercih ettiği tarih 17 Aralık Çarşamba. (kaynak: E-posta (7 Ara 16:54): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
+          "at": "2026-12-07 16:54"
+        },
+        {
           "text": "Arda Aksaray (&NewMe Update toplantısı): mailde '10 Aralık Çarşamba 20.30' yazıyor, ama 10 Aralık Perşembe. Çarşamba 9 Aralık mı, Perşembe 10 Aralık mı teyit edilmeli. (kaynak: E-posta (7 Ara 16:18): Arda Aksaray · Re: &NewMe Update toplantı: 10 Aralık Çarş)",
           "at": "2026-12-07 16:19"
         },
@@ -4525,10 +4529,6 @@
         {
           "text": "Slush: Gizem Sezer (Boğaziçi Ventures) toplantı talebini reddetti; yatırımcı uyumu düşük, 12 Kas 2026. (kaynak: E-posta (12 Kas 16:23): Slush · Gizem Sezer has declined your meeting request)",
           "at": "2026-11-12 16:23"
-        },
-        {
-          "text": "Slush 2026: Jean-Charles Samuelian-Werve (Alan CEO) Q&A başvurusu alındı, organizatörün kararı bekleniyor (andrea.valdivia@slush.org). (kaynak: E-posta (12 Kas 13:01): Slush · [Slush 2026] Application received: Jean-Charles )",
-          "at": "2026-11-12 13:02"
         }
       ]
     },
@@ -5175,7 +5175,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 16:19",
+  "updated": "2026-12-07 16:54",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5193,7 +5193,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cff173f96bd2f",
     "1a1cffa9ad7b25dd",
     "1a1d0112b2f43cde",
     "1a1d016517d312d2",
@@ -5492,7 +5491,8 @@
     "1a25046a718fc6a2",
     "1a25086789c24787",
     "1a2508687d54bd53",
-    "1a250a83adf853fd"
+    "1a250a83adf853fd",
+    "1a250c8909c80403"
   ],
   "feed_order": [
     "qt5dom",
