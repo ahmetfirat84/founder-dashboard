@@ -4411,6 +4411,10 @@
       "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
       "notes": [
         {
+          "text": "Arda Aksaray (&NewMe Update toplantısı): mailde '10 Aralık Çarşamba 20.30' yazıyor, ama 10 Aralık Perşembe. Çarşamba 9 Aralık mı, Perşembe 10 Aralık mı teyit edilmeli. (kaynak: E-posta (7 Ara 16:18): Arda Aksaray · Re: &NewMe Update toplantı: 10 Aralık Çarş)",
+          "at": "2026-12-07 16:19"
+        },
+        {
           "text": "Claus Bollrath (7 Ara): Danışman değerlendirmesi olumlu yönler (aylık gider ~€6.600, AI kanalı ChatGPT'de görünüyor) ve olumsuz yönler (2026 zararı ~€37k, sat�ış düşüşü, 21 iptal, Mart yatırım turu olmadı, vergi/SGK borcu) içeriyor. €50.000 yatırımını yüksek riskli sayıyor, yeni yatırım yapmayacak.  (kaynak: E-posta (7 Ara 14:32): Claus Bollrath | JACQUES D. · Re: Yeniben general assembl)",
           "at": "2026-12-07 14:32"
         },
@@ -4525,10 +4529,6 @@
         {
           "text": "Slush 2026: Jean-Charles Samuelian-Werve (Alan CEO) Q&A başvurusu alındı, organizatörün kararı bekleniyor (andrea.valdivia@slush.org). (kaynak: E-posta (12 Kas 13:01): Slush · [Slush 2026] Application received: Jean-Charles )",
           "at": "2026-11-12 13:02"
-        },
-        {
-          "text": "Slush 'The Morning After: How AI is Rewriting Healthcare Investment' brunch kaydı onaylandı: 19 Kas, 11:00–13:00, Venue 4. (kaynak: E-posta (11 Kas 20:11): Slush · [Slush 2026] You're in: The Morning After: How A)",
-          "at": "2026-11-11 20:12"
         }
       ]
     },
@@ -5175,7 +5175,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 15:42",
+  "updated": "2026-12-07 16:19",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5193,7 +5193,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cfed314734449",
     "1a1cff173f96bd2f",
     "1a1cffa9ad7b25dd",
     "1a1d0112b2f43cde",
@@ -5492,7 +5491,8 @@
     "1a1a20e0c9b8f3f6",
     "1a25046a718fc6a2",
     "1a25086789c24787",
-    "1a2508687d54bd53"
+    "1a2508687d54bd53",
+    "1a250a83adf853fd"
   ],
   "feed_order": [
     "qt5dom",
