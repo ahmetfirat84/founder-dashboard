@@ -4427,6 +4427,10 @@
       "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
       "notes": [
         {
+          "text": "Osman Alp Arlı (FOMO Ventures) &NewMe Yatırımcı Toplantısı'na 10 Aralık Perşembe katılacağını Jotform formuyla bildirdi (07.12). (kaynak: E-posta (7 Ara 18:26): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
+          "at": "2026-12-07 18:26"
+        },
+        {
           "text": "Selcuk Bayer (selcukbayer@gmail.com) yatırımcı toplantısı formunu doldurdu; tercih ettiği tarih 17 Aralık Çarşamba. (kaynak: E-posta (7 Ara 16:54): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
           "at": "2026-12-07 16:54"
         },
@@ -4541,10 +4545,6 @@
         {
           "text": "Slush: Anastasios Economou (iGrow Venture Partners) toplantı talebini reddetti (12 Kas). Yanıt bekleyen bir iş değil. (kaynak: E-posta (12 Kas 17:08): Slush · Anastasios Economou has declined your meeting re)",
           "at": "2026-11-12 17:08"
-        },
-        {
-          "text": "Slush: Gizem Sezer (Boğaziçi Ventures) toplantı talebini reddetti; yatırımcı uyumu düşük, 12 Kas 2026. (kaynak: E-posta (12 Kas 16:23): Slush · Gizem Sezer has declined your meeting request)",
-          "at": "2026-11-12 16:23"
         }
       ]
     },
@@ -5191,7 +5191,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 17:45",
+  "updated": "2026-12-07 18:26",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5209,7 +5209,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d0112b2f43cde",
     "1a1d016517d312d2",
     "1a1d03533bc1a66d",
     "1a1d035523e48784",
@@ -5508,7 +5507,8 @@
     "1a2508687d54bd53",
     "1a250a83adf853fd",
     "1a250c8909c80403",
-    "1a250f7754a71373"
+    "1a250f7754a71373",
+    "1a2511ceda7e526e"
   ],
   "feed_order": [
     "qt5dom",
