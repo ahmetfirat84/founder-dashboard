@@ -4076,6 +4076,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "Selin Sezgin '& New Me_Weekly' (7 Ara 2026, 12:45-13:45) davetini kabul etti. (kaynak: E-posta (7 Ara 12:20): Selin Sezgin · Accepted: & New Me_Weekly @ Mon Dec 7, 202)",
+          "at": "2026-12-07 12:21"
+        },
+        {
           "text": "Selin Sezgin, 13:30-14:00 '& New Me_Daily' toplantısının davetini kabul etti (Google Takvim bildirimi). (kaynak: E-posta (3 Ara 12:28): Selin Sezgin · Accepted: & New Me_Daily @ Thu Dec 3, 2026)",
           "at": "2026-12-03 12:28"
         },
@@ -5148,7 +5152,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 11:20",
+  "updated": "2026-12-07 12:21",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5166,7 +5170,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce6d40eed1a95",
     "1a1cee80a60036e1",
     "1a1cf01151e7ad11",
     "1a1cf299108839ea",
@@ -5465,7 +5468,8 @@
     "1a24e7d963d6b25a",
     "1a24ef5e293afea8",
     "1a24f79ba7513319",
-    "1a24f9676f3f9dd4"
+    "1a24f9676f3f9dd4",
+    "1a24fce6d26311a9"
   ],
   "feed_order": [
     "qt5dom",
