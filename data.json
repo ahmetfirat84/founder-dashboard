@@ -1525,7 +1525,7 @@
       "amount_try": 984.25,
       "due_date": "2026-12-07",
       "title": "Uber",
-      "note": "Uber yolculuk ücreti başarısız ödeme (Visa ••0149): ₺944,25 yolculuk + ₺40 booking fee. Ödeme yapılmalı. YENİ MAİL 07.12 12:49 (7 Ara 12:48 · Uber Receipts · [New Me] Your Monday afternoon trip with Uber): 7 Ara 12:48 yeni e-posta: ₺984,25 yine başarısız (Visa ••0149), ayrıca ₺740 çekimi görünüyor; ödeme tamamlanmamış, ödeme yöntemi değiştirilebilir. YENİ MAİL 07.12 12:49 (7 Ara 12:48 · Uber Receipts · [New Me] Your Monday afternoon trip with Uber): Uber e-postası 07.12 12:48: ₺984,25 denemesi başarısız; ₺740 çekilmiş görünüyor, kalan ₺244,25 (Visa ••0149) başarısız, ödeme bekliyor. YENİ MAİL 07.12 12:53 (7 Ara 12:52 · Uber Receipts · [New Me] Your Monday afternoon trip with Uber): Makbuz: 07.12 12:52 ödeme alındı, Visa ••0149 ₺740 + Garanti Bonus ₺244,25 (toplam ₺984,25)"
+      "note": "Uber yolculuk ücreti başarısız ödeme (Visa ••0149): ₺944,25 yolculuk + ₺40 booking fee. Ödeme yapılmalı. YENİ MAİL 07.12 12:49 (7 Ara 12:48 · Uber Receipts · [New Me] Your Monday afternoon trip with Uber): 7 Ara 12:48 yeni e-posta: ₺984,25 yine başarısız (Visa ••0149), ayrıca ₺740 çekimi görünüyor; ödeme tamamlanmamış, ödeme yöntemi değiştirilebilir. YENİ MAİL 07.12 12:49 (7 Ara 12:48 · Uber Receipts · [New Me] Your Monday afternoon trip with Uber): Uber e-postası 07.12 12:48: ₺984,25 denemesi başarısız; ₺740 çekilmiş görünüyor, kalan ₺244,25 (Visa ••0149) başarısız, ödeme bekliyor. YENİ MAİL 07.12 12:53 (7 Ara 12:52 · Uber Receipts · [New Me] Your Monday afternoon trip with Uber): Makbuz: 07.12 12:52 ödeme alındı, Visa ••0149 ₺740 + Garanti Bonus ₺244,25 (toplam ₺984,25) YENİ MAİL 07.12 15:42 (7 Ara 15:41 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt'e Uber Turkey'den 40 TL temel e-fatura geldi (booking fee kalemi olabilir, KDV ayrıca)."
     }
   ],
   "departments": [
@@ -5170,7 +5170,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 14:32",
+  "updated": "2026-12-07 15:42",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5188,7 +5188,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cf86f67556d8d",
     "1a1cfd863daa3306",
     "1a1cfed314734449",
     "1a1cff173f96bd2f",
@@ -5487,7 +5486,8 @@
     "1a24feb48732f46b",
     "1a19b9942825aa0d",
     "1a1a20e0c9b8f3f6",
-    "1a25046a718fc6a2"
+    "1a25046a718fc6a2",
+    "1a25086789c24787"
   ],
   "feed_order": [
     "qt5dom",
