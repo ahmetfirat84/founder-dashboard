@@ -2295,6 +2295,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt haftalık özeti (07.12): hesap bakiyesi -₺1.760.185,02; gecikmiş tahsilat ₺833.748,48 (62 fatura); gecikmiş ödeme ₺1.511.575,28 (478 gider); ödenmemiş gider toplamı ₺2.651.350,44. (kaynak: E-posta (7 Ara 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
+          "at": "2026-12-07 04:04"
+        },
+        {
           "text": "Paraşüt: 5 Aralık'taki İş Bankası işlemleri (İşCep kart borç ödemeleri ₺4.000, ₺850, ₺595; gelen FAST ₺850 ve ₺4.000) Paraşüt'te eşleştirilmemiş, kasa-bankalar sayfasından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:16): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-06 08:17"
         },
@@ -2409,10 +2413,6 @@
         {
           "text": "Paraşüt: 2 Aralık banka işlemleri (İş Bankası) Paraşüt'e aktarıldı, 8 işlem eşleşmemiş; banka sayfasından eşleştirilmeli. (kaynak: E-posta (3 Ara 08:05): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-03 08:06"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: CK Boğaziçi Elektrik 2026-12-02 no BEA2026051935079 ₺565 → https://drive.google.com/file/d/1d31i8PWE750-XU4sISEe1T7ZSah4s_Ll/view?usp=drivesdk",
-          "at": "2026-12-02 19:33"
         }
       ],
       "drawer": [
@@ -4994,7 +4994,7 @@
       ]
     }
   ],
-  "updated": "2026-12-06 14:20",
+  "updated": "2026-12-07 04:04",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5012,7 +5012,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce38348dc3682",
     "1a1ce382d380dbc4",
     "1a1ce38391c256b7",
     "1a1ce380b1ff13e2",
@@ -5311,7 +5310,8 @@
     "1a249c8a5d2cdbd9",
     "1a249d4e38a4ee46",
     "1a24ae1a057f3698",
-    "1a24b1512180ab73"
+    "1a24b1512180ab73",
+    "1a24e072228a1edb"
   ],
   "feed_order": [
     "qt5dom",
