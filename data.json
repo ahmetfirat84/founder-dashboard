@@ -2723,7 +2723,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "yellow",
-      "updated": "2026-11-09 07:00",
+      "updated": "2026-12-07 17:45",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3064,6 +3064,22 @@
           "plan_date": "2026-11-09",
           "done": true,
           "doneAt": "2026-11-09 14:40"
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "HİB Eğitim",
+          "party": "HİB",
+          "amount": "",
+          "due": "21 Ara 2026",
+          "uid": "tlkbrt",
+          "source": "mail-gelen",
+          "origin": "E-posta (7 Ara 16:56): Hizmet İhracatçıları Birliği Genel Sekre · Ticaret Bakanlığı İhracat Süreçleri ve Devlet Destekle",
+          "wamid": "1a250f7754a71373",
+          "mail_thread": "1a250f7754a71373",
+          "imp": "low",
+          "due_date": "2026-12-21",
+          "text": "Ticaret Bakanlığı İhracat Süreçleri ve Devlet Destekleri Eğitimi (22-24 Aralık, ücretsiz): kayıt bağlantısı üzerinden başvur; başvuruda kullanılan e-posta 21 Aralık katılım linkinin geleceği adres olmalı.",
+          "owner": ""
         }
       ],
       "summary": "HİB aidatı ₺74.912,04 (Ekim sonu), IC Hospital imzası, periyodik DYS/Paraşüt işleri",
@@ -5175,7 +5191,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 16:54",
+  "updated": "2026-12-07 17:45",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5193,7 +5209,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cffa9ad7b25dd",
     "1a1d0112b2f43cde",
     "1a1d016517d312d2",
     "1a1d03533bc1a66d",
@@ -5492,7 +5507,8 @@
     "1a25086789c24787",
     "1a2508687d54bd53",
     "1a250a83adf853fd",
-    "1a250c8909c80403"
+    "1a250c8909c80403",
+    "1a250f7754a71373"
   ],
   "feed_order": [
     "qt5dom",
