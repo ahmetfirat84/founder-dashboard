@@ -3769,6 +3769,10 @@
       "summary": "HubSpot–Facebook bağlantısı koptu; Ekim'den kalan açık işler gecikmiş görünüyor",
       "notes": [
         {
+          "text": "Google Search Console (f-fsport.com): sayfaların indekslenmemesi uyarısı. Nedenler: alternatif sayfa/canonical etiketi, Google'ın farklı canonical seçmesi, yönlendirmeli sayfa, kullanıcı canonical'ı olmayan kopya. İndeksleme raporunu incele. (kaynak: E-posta (7 Ara 05:23): Google Search Console Team · New reasons prevent pages fr)",
+          "at": "2026-12-07 05:24"
+        },
+        {
           "text": "Google Search Console: cemreyamaner.com için 'Page indexed without content' nedeniyle bazı sayfalar indexlenmiyor (26 Kas). İçerik boş görünen sayfalar kontrol edilmeli. (kaynak: E-posta (26 Kas 17:00): Google Search Console Team · New reasons prevent pages f)",
           "at": "2026-11-26 17:01"
         },
@@ -3883,10 +3887,6 @@
         {
           "text": "Instagram gönderisi: https://www.instagram.com/p/De1hPLwDtBb/ (kaynak: WhatsApp (24 Eki 09:59, yazılı))",
           "at": "2026-10-24 09:59"
-        },
-        {
-          "text": "X paylaşımı linki not edildi: https://x.com/oozn/status/2113350236508971305 (kaynak: WhatsApp (23 Eki 09:06, yazılı))",
-          "at": "2026-10-23 09:06"
         }
       ]
     },
@@ -4994,7 +4994,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 04:04",
+  "updated": "2026-12-07 05:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5012,7 +5012,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce382d380dbc4",
     "1a1ce38391c256b7",
     "1a1ce380b1ff13e2",
     "1a1ce3c5af3af5ec",
@@ -5311,7 +5310,8 @@
     "1a249d4e38a4ee46",
     "1a24ae1a057f3698",
     "1a24b1512180ab73",
-    "1a24e072228a1edb"
+    "1a24e072228a1edb",
+    "1a24e508da7ce6cb"
   ],
   "feed_order": [
     "qt5dom",
