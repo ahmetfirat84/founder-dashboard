@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
     "Bugün kapanış tarihli dealleri (Hamza B. €4.980, Briahn T. €2.646) ve \"ulaşılmaya çalışıldı\" leadlerini netleştir",
     "HealthTürkiye yenileme ücretini ve CPA Türk 2025 kurumlar vergisi beyannamesini kontrol et"
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "time": "12:30",
+      "title": "& New Me_Weekly",
+      "note": "Hülya, Selin, Cemre · Google Meet"
+    }
+  ],
   "cash_alerts": [
     {
       "title": "Fulya Ada Eczanesi ilaç faturaları",
@@ -634,7 +640,10 @@
       "invoice": {
         "no": "",
         "date": "2026-10-29"
-      }
+      },
+      "done": true,
+      "doneAt": "2026-12-07 07:11",
+      "proof": "İş Bankası talimatlı ödeme dökümü (5 Ara maili): 06.11 Turkcell ₺621,00, fatura 7757203598"
     },
     {
       "action_type": "Ödeme",
@@ -1304,7 +1313,10 @@
         "no": "269032",
         "date": "2026-11-29",
         "drive_url": "https://drive.google.com/file/d/1cdpNIB09CifoGeVZjiMpP6JCMbJBX3ui/view?usp=drivesdk"
-      }
+      },
+      "done": true,
+      "doneAt": "2026-12-07 07:11",
+      "proof": "Süresi dolan deneme hatırlatması (29 Kas); fatura €128 kesildi, Sportmonks ödemesi Paid"
     },
     {
       "action_type": "Ödeme",
@@ -1483,7 +1495,21 @@
       "amount_try": 1000,
       "urgency": "orange",
       "title": "Uber",
-      "note": "Uber ₺1.000 ödemesi başarısız (Visa ••0149, Isbank Startup Kart). Ödeme yöntemi güncellenmeli veya tekrar denenmeli. YENİ MAİL 05.12 12:14 (5 Ara 12:13 · Uber Receipts · [New Me] Your Saturday morning trip with Uber): 5 Ara 11:42 yolculuk ₺1.000 yine başarısız; 12:13'te ₺960 denemesi de başarısız, kart ••0149 (Isbank Startup Kart)."
+      "note": "Uber ₺1.000 ödemesi başarısız (Visa ••0149, Isbank Startup Kart). Ödeme yöntemi güncellenmeli veya tekrar denenmeli. YENİ MAİL 05.12 12:14 (5 Ara 12:13 · Uber Receipts · [New Me] Your Saturday morning trip with Uber): 5 Ara 11:42 yolculuk ₺1.000 yine başarısız; 12:13'te ₺960 denemesi de başarısız, kart ••0149 (Isbank Startup Kart).",
+      "done": true,
+      "doneAt": "2026-12-07 07:11",
+      "proof": "Uber makbuzu (5 Ara 12:13): Visa ••0149 ile ₺960 + ₺40 tahsil edildi"
+    },
+    {
+      "title": "VakıfBank kart ekstresi (6 Ara)",
+      "action_type": "Ödeme",
+      "category": "Kredi kartı",
+      "party": "VakıfBank",
+      "amount": "",
+      "due": "Ekstre ekinde",
+      "urgency": "gray",
+      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok.",
+      "mail_thread": "1a24a936c337d7a4"
     }
   ],
   "departments": [
@@ -1492,7 +1518,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-05 07:09",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2290,6 +2316,28 @@
           "id": "1a23c93e894747a7",
           "uid": "2saxhk",
           "note": "YENİ MAİL 04.12 15:20 (4 Ara 15:20 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 t): 4 Ara: CPA Türk (Yasemin Hızarcı) 30.09.2026 bilanço ve likidite oranı talebini (B-21 tecil başvurusu) aldı, hazırlayıp dönüş yapacak."
+        },
+        {
+          "text": "VakıfBank kredi kartı hesap özeti geldi (6 Ara): ekten toplam, asgari tutar ve son ödeme tarihini kontrol et",
+          "action_type": "Ödeme",
+          "category": "Banka",
+          "party": "VakıfBank",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "owner": "",
+          "source": "email",
+          "id": "1a24a936c337d7a4",
+          "feed": false
+        },
+        {
+          "text": "Yeni yapılandırma: SGK başvur",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j73w9P45F3G2Vvh",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -3455,7 +3503,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-05 07:09",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3650,6 +3698,27 @@
           "owner": "",
           "source": "email",
           "id": "1a23ff7a39cc0167"
+        },
+        {
+          "text": "Eaudessey Rogan Savage (NZ, gastric sleeve) detaylı medikal formu doldurdu (5 Ara): 171,6 kg / 190,5 cm; diyabet, tansiyon, kolesterol, uyku apnesi, ilaç listesi uzun. Tıbbi değerlendirmeye gönder ve hastaya dönüş yapıldığını teyit et",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Eaudessey Rogan Savage",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "owner": "",
+          "source": "email",
+          "id": "1a24862d00b8f355"
+        },
+        {
+          "text": "Satışçı performans raporunu tekrar aktif et (live olsun)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j6c7Pxv3f75MGg9",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
       "summary": "Poko Rongo (hastane/fiyat farkı) ve Vanessa King etiketleri açık; Sonia, William Morris ve Ekim'den gecikmiş işler duruyor",
@@ -3693,7 +3762,7 @@
       "name": "İLKSEN",
       "area": "Marketing",
       "status": "red",
-      "updated": "2026-11-28 08:23",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "text": "Yeni reklam leadlerinin tam akışını analiz et/izle (kaçak olmasın, qualified lead oranları)",
@@ -3764,6 +3833,15 @@
           "urgency": "gray",
           "source": "email",
           "id": "1a218601e0bc2a40"
+        },
+        {
+          "text": "Traffic-Lead-Hasta sayısını artır (önce mevcudu ölç)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j743mgQxqmgcm59",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
       "summary": "HubSpot–Facebook bağlantısı koptu; Ekim'den kalan açık işler gecikmiş görünüyor",
@@ -3895,7 +3973,7 @@
       "name": "ECEM",
       "area": "Operasyon & HR",
       "status": "red",
-      "updated": "2026-12-04 14:38",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "text": "Payten e-ticaret sanal POS başvurusu (OP-432968) yazışması: son yanıt Payten'den, cevap bekliyor",
@@ -3971,6 +4049,24 @@
           "due_date": "2026-12-07",
           "text": "Hülya Alkan yıllık izin talebi (7-9 Ara, 2 gün, dönüş 9 Ara 09:00) Kolay İK'da onay bekliyor.",
           "owner": ""
+        },
+        {
+          "text": "Provider Relations",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j4wcQRMcx8f3rrh",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
+        },
+        {
+          "text": "Ayberk'ten €800 tahsilatı al",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j7fmqVvC4X94349",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
@@ -4030,7 +4126,7 @@
       "name": "ERKİN",
       "area": "Investor Relations",
       "status": "red",
-      "updated": "2026-12-04 07:15",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "text": "Slush Helsinki (18-19 Kas) katılım kararı bekliyor; katılım olursa yatırımcı toplantılarını planla",
@@ -4237,13 +4333,13 @@
           "owner": ""
         },
         {
-          "text": "Ersun Bey 2023-2025 bilanço ve gelir tablolarını gönderdi (3 Ara, 6 xlsx): Emre Aktan'a ilet (faaliyet raporu ekte yok)",
-          "action_type": "Belge",
+          "text": "Yatırımcı toplantısı: Emre Aktan 10 Aralık'ı uygun buldu (finansallar 3 Ara'da iletildi); tarihi netleştirip tüm yatırımcılara davet gönder",
+          "action_type": "Toplantı",
           "category": "Yatırımcı",
           "party": "Emre Aktan",
           "amount": "",
-          "due": "Aralık ilk haftası",
-          "due_date": "2026-12-04",
+          "due": "10 Aralık",
+          "due_date": "2026-12-10",
           "owner": "Ahmet",
           "source": "email",
           "id": "1a1ddf4748a11b43",
@@ -4270,9 +4366,18 @@
           "uid": "td_6j66jGMPP6WVmPCh",
           "source": "todoist",
           "plan_date": "2026-12-02"
+        },
+        {
+          "text": "NM Roadmap-Timeline yap",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j43hc733RVgWrXh",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
-      "summary": "Ersun'dan finansallar geldi: Emre Aktan'a ilet (bugün); Claus maili teslim edilemedi",
+      "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
       "notes": [
         {
           "text": "Saf Investment (Ahmet Faik Taç, Chairman) tanıştırma e-postası: Andnewme ve Stratpharma tarafında iş birliği için Ahmet Faruk Fırat'ı Özkan Bey'e tanıtıyor; Özkan Bey'in iletişime geçmesi bekleniyor. (kaynak: E-posta (2 Ara 12:43): Ahmet Faik Taç · Andnewme & Saf Sağlık İş Birliği Hk.)",
@@ -4402,7 +4507,7 @@
       "area": "İdari & Ofis",
       "status": "red",
       "summary": "Netlify kredisi bitti, production deploy durdu; Turkcell ₺7.624,70 (8 Ara)",
-      "updated": "2026-12-03 07:08",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "uid": "vlmdj8",
@@ -4595,6 +4700,24 @@
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
           "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir."
+        },
+        {
+          "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j4RVw2phxqFPWGh",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
+        },
+        {
+          "text": "Toplantıya sembolik katılım evrağı: Burak Şen, Hüseyin vb. al kişiden",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j665Wvc58Wh3J49",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
       "notes": [
@@ -4726,7 +4849,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "EnskAI demo günü bekliyor; şahsi yapılacaklar",
-      "updated": "2026-12-06 00:45",
+      "updated": "2026-12-07 07:11",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -4928,6 +5051,33 @@
           "due_date": "2026-12-15",
           "text": "Etiler konut elektrik faturası BEA2026052718227 (06.11-05.12 dönemi), ödenecek ₺535,00; İş Bankası otomatik ödeme talimatı var.",
           "owner": ""
+        },
+        {
+          "text": "Beşiktaş Belediyesi: imardan sorumlu kişiye soruları sor",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j7fmcGxR3pmF7gh",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
+        },
+        {
+          "text": "Cemre'nin karta ödeme yap (~₺120 bin)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j7fprv78qrm2pv9",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
+        },
+        {
+          "text": "F-F Sports devam et",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j7fq6RXx4mJvM5h",
+          "source": "todoist",
+          "plan_date": "2026-12-07"
         }
       ],
       "notes": [
@@ -4994,7 +5144,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 06:13",
+  "updated": "2026-12-07 07:11",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -9846,7 +9996,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-06",
+  "meetings_date": "2026-12-07",
   "directory": [
     {
       "id": "g5cmcp",
