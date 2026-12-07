@@ -2343,6 +2343,14 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 belge arşivlendi: Make (Celonis Inc.) 2026-12-07 no 2679-1705 → https://drive.google.com/file/d/1s0jXTVZ2Y-ynbyyVCCb4RJ2BgLMLuw4U/view?usp=drivesdk",
+          "at": "2026-12-07 10:48"
+        },
+        {
+          "text": "📎 fatura-gelen arşivlendi: Make (Celonis Inc.) 2026-12-07 no JM8I61UO-0007 → https://drive.google.com/file/d/1BaoU5pzOdHZWoSLkbZe-3zF6Jss9mjsp/view?usp=drivesdk",
+          "at": "2026-12-07 10:48"
+        },
+        {
           "text": "Paraşüt bildirimi (06.12): Garanti hesabından 4,19 TL kesinti ve 5.000 TL çıkış (CEP ŞUBE, Ahmet Faruk Fırat) Paraşüt'e aktarıldı. Paraşüt'te 2 banka işlemi eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (7 Ara 08:24): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-07 08:24"
         },
@@ -2453,14 +2461,6 @@
         {
           "text": "Paraşüt bildirimi (2 Ara, Garanti 73-6292565): 4 banka işlemi Paraşüt'e aktarıldı ama eşleşmemiş. Kalemler: ₺50.000 MOBIL-FAST çıkış, ₺50.500 sermaye girişi (CEP ŞUBE-HVL, Ahmet Faruk Fırat), ₺525 Elektronik Hesap Özeti çıkışı, ₺16,76 kesinti. Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (3 Ara 08:07): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-03 08:08"
-        },
-        {
-          "text": "Paraşüt: 2 Aralık'ta Garanti hesabında 4 banka işlemi eşleşmemiş. Çıkışlar: 50.000 TL MOBIL-FAST havale, 525 TL Özel Sistem ekstre ücreti, 16,76 TL kesinti. Giriş: 50.500 TL CEP ŞUBE sermaye (Ahmet Faruk Fırat). Paraşüt'te eşleştirilecek. (kaynak: E-posta (3 Ara 08:07): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-03 08:08"
-        },
-        {
-          "text": "Paraşüt 2 Aralık İş Bankası hareketleri: 8 işlem eşleşmemiş (Paraşüt'te banka hesabı sayfasından eşleştirilmeli). Girişler: Yeniben Elektronik ₺6.000, Ahmet Faruk Fırat ₺2.310. Çıkışlar: İşCep kredi kartı borç ödemesi ₺499 ve ₺2.310, döviz alış virmanı ₺5.808,71, masraf/vergi ₺11,62 + ₺7 + ₺140,02. (kaynak: E-posta (3 Ara 08:05): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-03 08:06"
         }
       ],
       "drawer": [
@@ -5144,7 +5144,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 08:24",
+  "updated": "2026-12-07 10:48",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5162,7 +5162,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce3c5af3af5ec",
     "1a1ce3c6620f03ed",
     "1a1ce6d40eed1a95",
     "1a1cee80a60036e1",
@@ -5461,7 +5460,8 @@
     "1a24e072228a1edb",
     "1a24e508da7ce6cb",
     "1a24e7d963d6b25a",
-    "1a24ef5e293afea8"
+    "1a24ef5e293afea8",
+    "1a24f79ba7513319"
   ],
   "feed_order": [
     "qt5dom",
