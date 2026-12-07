@@ -3401,6 +3401,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "TÜRSAB İstanbul Şişli BTK: 8 Aralık 2026 Salı 14:00, Havayolu ve IATA üye bilgilendirme toplantısı (hibrit, Zoom linki mailde). Katılım durumu ihtisasbaskanliklari@tursab.org.tr adresine bildirilmeli. (kaynak: E-posta (7 Ara 11:19): TÜRSAB İstanbul Şişli Bölge Temsil Kurul · Havayolu ve IA)",
+          "at": "2026-12-07 11:20"
+        },
+        {
           "text": "Google Analytics bildirimi (2 Ara): 01.02.2027'den itibaren GA'daki IP adresleri Google Ads ölçüm/kişiselleştirme için kullanılacak. AB/İngiltere/İsviçre ziyaretçileri için çerez rızası ve açıklama bağlantısı gerekli (EU User Consent Policy, KVKK ile birlikte incelenmeli). (kaynak: E-posta (2 Ara 07:14): Google Analytics · Use Google Analytics signals for Googl)",
           "at": "2026-12-02 07:14"
         },
@@ -5144,7 +5148,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 10:48",
+  "updated": "2026-12-07 11:20",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5162,7 +5166,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce3c6620f03ed",
     "1a1ce6d40eed1a95",
     "1a1cee80a60036e1",
     "1a1cf01151e7ad11",
@@ -5461,7 +5464,8 @@
     "1a24e508da7ce6cb",
     "1a24e7d963d6b25a",
     "1a24ef5e293afea8",
-    "1a24f79ba7513319"
+    "1a24f79ba7513319",
+    "1a24f9676f3f9dd4"
   ],
   "feed_order": [
     "qt5dom",
