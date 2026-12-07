@@ -4380,7 +4380,9 @@
           "urgency": "gray",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a21d2570bea1fbc"
+          "id": "1a21d2570bea1fbc",
+          "uid": "rxrv0u",
+          "note": "YENİ MAİL 07.12 14:32 (7 Ara 14:32 · Claus Bollrath | JACQUES D. · Re: Yeniben general assembly: address confirma): Claus 7 Ara yanıtı: yatırım danışmanı değerlendirmesi, ek yatırım yapmayacağını yazdı, Aralık sonunda İstanbul'da yüz yüze görüşme önerdi."
         },
         {
           "text": "Yatırımcılarla online meeting organize et (bu hafta)",
@@ -4403,6 +4405,10 @@
       ],
       "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
       "notes": [
+        {
+          "text": "Claus Bollrath (7 Ara): Danışman değerlendirmesi olumlu yönler (aylık gider ~€6.600, AI kanalı ChatGPT'de görünüyor) ve olumsuz yönler (2026 zararı ~€37k, sat�ış düşüşü, 21 iptal, Mart yatırım turu olmadı, vergi/SGK borcu) içeriyor. €50.000 yatırımını yüksek riskli sayıyor, yeni yatırım yapmayacak.  (kaynak: E-posta (7 Ara 14:32): Claus Bollrath | JACQUES D. · Re: Yeniben general assembl)",
+          "at": "2026-12-07 14:32"
+        },
         {
           "text": "Saf Investment (Ahmet Faik Taç, Chairman) tanıştırma e-postası: Andnewme ve Stratpharma tarafında iş birliği için Ahmet Faruk Fırat'ı Özkan Bey'e tanıtıyor; Özkan Bey'in iletişime geçmesi bekleniyor. (kaynak: E-posta (2 Ara 12:43): Ahmet Faik Taç · Andnewme & Saf Sağlık İş Birliği Hk.)",
           "at": "2026-12-02 12:44"
@@ -4518,10 +4524,6 @@
         {
           "text": "Slush 'The Morning After: How AI is Rewriting Healthcare Investment' brunch kaydı onaylandı: 19 Kas, 11:00–13:00, Venue 4. (kaynak: E-posta (11 Kas 20:11): Slush · [Slush 2026] You're in: The Morning After: How A)",
           "at": "2026-11-11 20:12"
-        },
-        {
-          "text": "Slush New Nordics Healthtech Matchmaking başvurusu reddedildi (11 Kas). Sorular için organizatör: aleksandra@terkko.fi (kaynak: E-posta (11 Kas 12:24): Slush · [Slush 2026] Event application declined: New Nor)",
-          "at": "2026-11-11 12:24"
         }
       ]
     },
@@ -5186,7 +5188,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1cf7def6afb73d",
     "1a1cf86f67556d8d",
     "1a1cfd863daa3306",
     "1a1cfed314734449",
@@ -5485,7 +5486,8 @@
     "1a24fe824ba13361",
     "1a24feb48732f46b",
     "1a19b9942825aa0d",
-    "1a1a20e0c9b8f3f6"
+    "1a1a20e0c9b8f3f6",
+    "1a25046a718fc6a2"
   ],
   "feed_order": [
     "qt5dom",
