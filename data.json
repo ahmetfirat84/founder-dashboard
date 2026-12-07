@@ -2343,6 +2343,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (06.12): Garanti hesabından 4,19 TL kesinti ve 5.000 TL çıkış (CEP ŞUBE, Ahmet Faruk Fırat) Paraşüt'e aktarıldı. Paraşüt'te 2 banka işlemi eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (7 Ara 08:24): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-07 08:24"
+        },
+        {
           "text": "Paraşüt haftalık özeti (07.12): hesap bakiyesi -₺1.760.185,02; gecikmiş tahsilat ₺833.748,48 (62 fatura); gecikmiş ödeme ₺1.511.575,28 (478 gider); ödenmemiş gider toplamı ₺2.651.350,44. (kaynak: E-posta (7 Ara 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-07 04:04"
         },
@@ -2456,10 +2460,6 @@
         },
         {
           "text": "Paraşüt 2 Aralık İş Bankası hareketleri: 8 işlem eşleşmemiş (Paraşüt'te banka hesabı sayfasından eşleştirilmeli). Girişler: Yeniben Elektronik ₺6.000, Ahmet Faruk Fırat ₺2.310. Çıkışlar: İşCep kredi kartı borç ödemesi ₺499 ve ₺2.310, döviz alış virmanı ₺5.808,71, masraf/vergi ₺11,62 + ₺7 + ₺140,02. (kaynak: E-posta (3 Ara 08:05): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-03 08:06"
-        },
-        {
-          "text": "Paraşüt: 2 Aralık banka işlemleri (İş Bankası) Paraşüt'e aktarıldı, 8 işlem eşleşmemiş; banka sayfasından eşleştirilmeli. (kaynak: E-posta (3 Ara 08:05): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-03 08:06"
         }
       ],
@@ -5144,7 +5144,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 07:11",
+  "updated": "2026-12-07 08:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5162,7 +5162,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ce380b1ff13e2",
     "1a1ce3c5af3af5ec",
     "1a1ce3c6620f03ed",
     "1a1ce6d40eed1a95",
@@ -5461,7 +5460,8 @@
     "1a24b1512180ab73",
     "1a24e072228a1edb",
     "1a24e508da7ce6cb",
-    "1a24e7d963d6b25a"
+    "1a24e7d963d6b25a",
+    "1a24ef5e293afea8"
   ],
   "feed_order": [
     "qt5dom",
