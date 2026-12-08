@@ -794,7 +794,7 @@
       "amount_try": 2508,
       "urgency": "gray",
       "title": "Allianz Sigorta",
-      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20)."
+      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi."
     },
     {
       "action_type": "Ödeme",
@@ -5191,7 +5191,7 @@
       ]
     }
   ],
-  "updated": "2026-12-07 22:25",
+  "updated": "2026-12-08 07:09",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5209,7 +5209,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d035523e48784",
     "1a1d03559a442c0f",
     "1a1d05c798330a74",
     "1a1d065794904891",
@@ -5508,7 +5507,8 @@
     "1a250f7754a71373",
     "1a2511ceda7e526e",
     "1a251a72f66c134e",
-    "1a251f788ed42436"
+    "1a251f788ed42436",
+    "1a253d78b0c6797c"
   ],
   "feed_order": [
     "qt5dom",
