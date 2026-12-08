@@ -1555,6 +1555,22 @@
       "due_date": "2027-01-05",
       "note": "nasilsoylesem.com 1 yıl otomatik yenileme; istenmiyorsa kapat.",
       "mail_thread": "1a24e7d963d6b25a"
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Fatura",
+      "party": "Turkcell",
+      "amount": "₺642",
+      "due": "07.12.2026 (geçti)",
+      "uid": "8txjvr",
+      "source": "mail-gelen",
+      "origin": "E-posta (8 Ara 12:08): Turkiye Is Bankasi A.S · Ödenemeyen Talimatlı Fatura Bilgisi",
+      "wamid": "1a254e9379428881",
+      "mail_thread": "1a254e9379428881",
+      "amount_try": 642,
+      "due_date": "2026-12-07",
+      "title": "Turkcell",
+      "note": "İş Bankası talimatlı Turkcell faturası (5345932451, ₺642) bakiye yetersizliğinden ödenemedi; son ödeme 07.12.2026."
     }
   ],
   "departments": [
@@ -5264,7 +5280,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 11:56",
+  "updated": "2026-12-08 12:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5298,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d50ba30b18355",
     "1a1d54c9d527fe1c",
     "1a1d5ca35c3f2288",
     "1a1d625418b47b2a",
@@ -5581,7 +5596,8 @@
     "1a254c2ddafdab17",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA",
     "1a254d1dcb1ce2e3",
-    "1a254ddd6cc6bacb"
+    "1a254ddd6cc6bacb",
+    "1a254e9379428881"
   ],
   "feed_order": [
     "qt5dom",
