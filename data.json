@@ -4500,6 +4500,10 @@
       "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
       "notes": [
         {
+          "text": "Arda Aksaray, 10 Aralık 20:30 &NewMe Yatırımcı Toplantısı davetini kabul etti. (kaynak: E-posta (8 Ara 11:42): Arda Aksaray · Accepted: &NewMe Yatırımcı Toplantısı @ Th)",
+          "at": "2026-12-08 11:43"
+        },
+        {
           "text": "Derya Ozyuvali 10 Aralık 20:30 Yatırımcı Toplantısı davetini kabul etti. (kaynak: E-posta (8 Ara 10:40): Derya Ozyuvali · Accepted: &NewMe Yatırımcı Toplantısı @ )",
           "at": "2026-12-08 10:40"
         },
@@ -4614,10 +4618,6 @@
         {
           "text": "Slush: Kevin Kissner (Partner, Blackdor) meeting talebini reddetti. Gerekçe: şirket yatırım odağıyla yeterince uyumlu değil. Yeni talepler gönderilebilir. (kaynak: E-posta (13 Kas 16:14): Slush · Kevin Kissner has declined your meeting request)",
           "at": "2026-11-13 16:15"
-        },
-        {
-          "text": "Slush kaydı onaylandı: Vire Launch Party, 18 Kas 18:00-22:00, ODDSpace (Teollisuuskatu 9D), Helsinki. (kaynak: E-posta (13 Kas 14:02): Slush · [Slush 2026] You're in: Vire Launch Party: Join )",
-          "at": "2026-11-13 14:03"
         }
       ]
     },
@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 11:33",
+  "updated": "2026-12-08 11:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d493108f9fa1b",
     "1a1d495aeed9239f",
     "1a1d50ba30b18355",
     "1a1d54c9d527fe1c",
@@ -5581,7 +5580,8 @@
     "1a2549cf2decc12d",
     "1a254a186e10ee9f",
     "1a254c2ddafdab17",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA",
+    "1a254d1dcb1ce2e3"
   ],
   "feed_order": [
     "qt5dom",
