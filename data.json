@@ -2401,6 +2401,14 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: iyzico 2026-11-30 no IYZ2026000311896 ₺1.321 → https://drive.google.com/file/d/1OEAHegJevbOA37znnblNIWGeZvNw4k-a/view?usp=drivesdk",
+          "at": "2026-12-08 10:20"
+        },
+        {
+          "text": "📎 fatura-gelen arşivlendi: iyzico 2026-11-30 no IYZ2026000311895 ₺3.822 → https://drive.google.com/file/d/1Dk-CnsMJmuphN5yXqhgoEn7BHi84_19m/view?usp=drivesdk",
+          "at": "2026-12-08 10:20"
+        },
+        {
           "text": "GİB Gİ 2026-29 bülteni: vergi borçlarının yıllık %18 tecil faizli taksitlendirilmesi (Seri B Sıra 21, RG 3/12/2026). Başvuru son tarihi 5 Şubat 2027. Rehber: gib.gov.tr (PDF). Vadesi geçmiş vergi borçları için CPA Türk ile değerlendirilmeli. (kaynak: E-posta (8 Ara 09:06): bilgi@info.gelirler.gov.tr · [GIB] Gİ 2026–29 : Vergi Bor)",
           "at": "2026-12-08 10:12"
         },
@@ -2511,14 +2519,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-11-30 no KEC2026000003817 ₺4.357 → https://drive.google.com/file/d/1LOM3ZkQNrYCoKZGgsmBJe6OkQ17WBikF/view?usp=drivesdk",
           "at": "2026-12-03 16:18"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-03 no LT2VPE3D-0013 → https://drive.google.com/file/d/1hgQ-l2crh29bE2fmBnsAA4r_G_Ibpusd/view?usp=drivesdk",
-          "at": "2026-12-03 14:56"
-        },
-        {
-          "text": "Akbank kredi borç bilgilendirmesi artık e-postaya değil Akbank Mobil > Mesajlarım'a düşüyor; Artı Para gecikmesi (r26) için oradan kontrol et. (kaynak: E-posta (3 Ara 12:08): Cemre Yamaner · Fwd: Kredi Borç Bilgileriniz hk.)",
-          "at": "2026-12-03 12:09"
         }
       ],
       "drawer": [
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d15cdb5f80f04",
     "1a1d3639ffd3865f",
     "1a1d363a814bb907",
     "1a1d37ab093bc1ec",
@@ -5581,7 +5580,8 @@
     "1a254688fb1a8a4d",
     "1a2547e7a2bac880",
     "1a2548577e9ba673",
-    "1a254867394bfead"
+    "1a254867394bfead",
+    "1a254866b4dd333e"
   ],
   "feed_order": [
     "qt5dom",
