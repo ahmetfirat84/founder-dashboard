@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 11:26",
+  "updated": "2026-12-08 11:33",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d466021a22220",
     "1a1d493108f9fa1b",
     "1a1d495aeed9239f",
     "1a1d50ba30b18355",
@@ -5581,7 +5580,8 @@
     "1a2549869444770f",
     "1a2549cf2decc12d",
     "1a254a186e10ee9f",
-    "1a254c2ddafdab17"
+    "1a254c2ddafdab17",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA"
   ],
   "feed_order": [
     "qt5dom",
@@ -11383,19 +11383,19 @@
   ],
   "extra_events": [
     {
-      "date": "2026-12-06",
-      "time": "",
-      "title": "Cemre Akbank kredi ödemesi ₺6.800",
-      "note": "Her ayın 6'sında tekrarlanan aylık ödeme. Bu kayıt 6 Aralık için; sonraki aylar ayrıca eklenecek.",
-      "location": "",
-      "calendar": "is"
-    },
-    {
       "date": "2026-12-19",
       "time": "14:00",
       "title": "Aftaçlar ev ziyareti",
       "note": "Cemre'ye davet gönderilecek (davet ekleme bu işlemde yok, manuel yapılmalı)",
       "location": "",
+      "calendar": "sahsi"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "13:15",
+      "title": "Halil Bey - Emlak İstimlak toplantısı",
+      "note": "Beşiktaş Belediyesi emlak istimlak birimi, Halil Bey ile görüşme",
+      "location": "Beşiktaş Belediyesi",
       "calendar": "sahsi"
     }
   ],
