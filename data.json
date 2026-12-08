@@ -4500,6 +4500,10 @@
       "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
       "notes": [
         {
+          "text": "Tan Erten (Taxim Capital) &NewMe yatırımcı toplantısı için tentative davet gönderdi (8 Ara 2026); toplantı tarihi ve saati e-postada belirtilmemiş. (kaynak: E-posta (8 Ara 10:37): Tan Erten · Tentative: &NewMe Yatırımcı Toplantısı)",
+          "at": "2026-12-08 10:37"
+        },
+        {
           "text": "Özlem Petek Hün (o.petekhun@gmail.com) Jotform formu ile &NewMe Yatırımcı Toplantısı'na 10 Aralık Perşembe katılacağını bildirdi. (kaynak: E-posta (7 Ara 22:25): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
           "at": "2026-12-07 22:25"
         },
@@ -4614,10 +4618,6 @@
         {
           "text": "Terkko New Nordics Healthtech Matchmaking: kapasite neredeyse dolu, yatırımcı talebiyle pharma/therapeutics odaklanıyor; yer açılırsa bildirim ve katılım linki gelecek (yanıt bekleme). (kaynak: E-posta (12 Kas 22:02): Aleksandra Dobrego · Re: Re-application for New Nordics )",
           "at": "2026-11-12 22:03"
-        },
-        {
-          "text": "Slush: W11 Ventures'tan Nikolas Mastroyiannopoulos toplantı talebimizi reddetti; yatırım odaklarıyla tam uyuşmadığımızı belirtti (12 Kas). (kaynak: E-posta (12 Kas 18:41): Slush · Nikolas Mastroyiannopoulos has declined your mee)",
-          "at": "2026-11-12 18:42"
         }
       ]
     },
@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 10:20",
+  "updated": "2026-12-08 10:37",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d363a814bb907",
     "1a1d37ab093bc1ec",
     "1a1d37abcdd3ceb4",
     "1a1d3ea742bfbaad",
@@ -5581,7 +5580,8 @@
     "1a2548577e9ba673",
     "1a254867394bfead",
     "1a254866b4dd333e",
-    "1a25485eb3e8bfd8"
+    "1a25485eb3e8bfd8",
+    "1a25495f868a0399"
   ],
   "feed_order": [
     "qt5dom",
