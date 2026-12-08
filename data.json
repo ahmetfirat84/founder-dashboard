@@ -4819,7 +4819,7 @@
           "source": "email",
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
-          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir."
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak."
         },
         {
           "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 08:27",
+  "updated": "2026-12-08 08:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d065794904891",
     "1a1d06bea6250136",
     "1a1d093c2ed2449d",
     "1a1d124660ff767e",
@@ -5581,7 +5580,8 @@
     "1a251f788ed42436",
     "1a253d78b0c6797c",
     "1a2541ede5d30d36",
-    "1a2541eed73538fa"
+    "1a2541eed73538fa",
+    "1a254268b5c4b9c1"
   ],
   "feed_order": [
     "qt5dom",
