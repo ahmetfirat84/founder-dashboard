@@ -4450,7 +4450,7 @@
           "source": "email",
           "id": "1a1ddf4748a11b43",
           "uid": "oxi0p9",
-          "note": "YENİ MAİL 05.12 17:34 (5 Ara 17:33 · emre aktan · Re: Yeniben Genel Kurul – Finansallar): Emre Aktan 10 Aralık'ı uygun buluyor (Yeniben Genel Kurul – Finansallar toplantısı). YENİ MAİL 08.12 09:48 (8 Ara 09:47 · Jotform · Re: &NewMe Yatırımcı Toplantısı): Arda Aksaray (arda.aksaray@gmail.com) Jotform formunda 10 Aralık Perşembe toplantısına katılacağını onayladı. YENİ MAİL 08.12 10:19 (8 Ara 10:19 · Selçuk Bayer · Accepted: &NewMe Yatırımcı Toplantısı @ Thu Dec 10, 2026 20:): Selçuk Bayer davetİ kabul etti (08.12, 10 Ara 20:30 Meet). YENİ MAİL 08.12 10:20 (8 Ara 10:20 · Selçuk Bayer · Tentatively Accepted: &NewMe Yatırımcı Toplantısı @ Thu Dec ): Selçuk Bayer 10 Aralık yatırımcı toplantısı davetine 'Maybe' yanıtı verdi (08.12)."
+          "note": "YENİ MAİL 05.12 17:34 (5 Ara 17:33 · emre aktan · Re: Yeniben Genel Kurul – Finansallar): Emre Aktan 10 Aralık'ı uygun buluyor (Yeniben Genel Kurul – Finansallar toplantısı). YENİ MAİL 08.12 09:48 (8 Ara 09:47 · Jotform · Re: &NewMe Yatırımcı Toplantısı): Arda Aksaray (arda.aksaray@gmail.com) Jotform formunda 10 Aralık Perşembe toplantısına katılacağını onayladı. YENİ MAİL 08.12 10:19 (8 Ara 10:19 · Selçuk Bayer · Accepted: &NewMe Yatırımcı Toplantısı @ Thu Dec 10, 2026 20:): Selçuk Bayer davetİ kabul etti (08.12, 10 Ara 20:30 Meet). YENİ MAİL 08.12 10:20 (8 Ara 10:20 · Selçuk Bayer · Tentatively Accepted: &NewMe Yatırımcı Toplantısı @ Thu Dec ): Selçuk Bayer 10 Aralık yatırımcı toplantısı davetine 'Maybe' yanıtı verdi (08.12). YENİ MAİL 08.12 10:20 (8 Ara 10:19 · Ümit Dönbekci · Belirsiz: &NewMe Yatırımcı Toplantısı): Ümit Dönbekci (Yunteks) yatırımcı toplantısı davetine 'Belirsiz' yanıtı verdi (8 Ara)."
         },
         {
           "text": "Claus'a (cbollrath@jacques-d.com) giden Kasım güncellemesi 27 Kas'ta teslim edilemedi (550 5.4.1, adres reddedildi). Doğru adresi bul ya da başka kanaldan ilet.",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d3639ffd3865f",
     "1a1d363a814bb907",
     "1a1d37ab093bc1ec",
     "1a1d37abcdd3ceb4",
@@ -5581,7 +5580,8 @@
     "1a2547e7a2bac880",
     "1a2548577e9ba673",
     "1a254867394bfead",
-    "1a254866b4dd333e"
+    "1a254866b4dd333e",
+    "1a25485eb3e8bfd8"
   ],
   "feed_order": [
     "qt5dom",
