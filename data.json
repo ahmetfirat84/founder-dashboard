@@ -2401,6 +2401,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (7 Ara): Garanti hesabından 9.000 TL çıkış (Ahmet Faruk Fırat'a, CEP ŞUBE) ve 8,38 TL kesinti aktarıldı; Paraşüt'te 2 işlem eşleştirilmemiş. (kaynak: E-posta (8 Ara 08:27): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-08 08:27"
+        },
+        {
           "text": "📎 belge arşivlendi: Make (Celonis Inc.) 2026-12-07 no 2679-1705 → https://drive.google.com/file/d/1s0jXTVZ2Y-ynbyyVCCb4RJ2BgLMLuw4U/view?usp=drivesdk",
           "at": "2026-12-07 10:48"
         },
@@ -2515,10 +2519,6 @@
         {
           "text": "Paraşüt banka özeti (2 Ara): ₺6.000 MOBIL-FAST transfer çıkışı, ₺8,37 kesinti, ₺67.500 O2 tahsilatı; O2 tahsilatı Paraşüt'te eşleştirilmeli. (kaynak: E-posta (3 Ara 08:39): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-03 08:39"
-        },
-        {
-          "text": "Paraşüt bildirimi (2 Ara, Garanti 73-6292565): 4 banka işlemi Paraşüt'e aktarıldı ama eşleşmemiş. Kalemler: ₺50.000 MOBIL-FAST çıkış, ₺50.500 sermaye girişi (CEP ŞUBE-HVL, Ahmet Faruk Fırat), ₺525 Elektronik Hesap Özeti çıkışı, ₺16,76 kesinti. Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (3 Ara 08:07): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-03 08:08"
         }
       ],
       "drawer": [
@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 07:16",
+  "updated": "2026-12-08 08:27",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d03559a442c0f",
     "1a1d05c798330a74",
     "1a1d065794904891",
     "1a1d06bea6250136",
@@ -5581,7 +5580,8 @@
     "1a2511ceda7e526e",
     "1a251a72f66c134e",
     "1a251f788ed42436",
-    "1a253d78b0c6797c"
+    "1a253d78b0c6797c",
+    "1a2541ede5d30d36"
   ],
   "feed_order": [
     "qt5dom",
