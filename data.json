@@ -4500,6 +4500,10 @@
       "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
       "notes": [
         {
+          "text": "Derya Ozyuvali 10 Aralık 20:30 Yatırımcı Toplantısı davetini kabul etti. (kaynak: E-posta (8 Ara 10:40): Derya Ozyuvali · Accepted: &NewMe Yatırımcı Toplantısı @ )",
+          "at": "2026-12-08 10:40"
+        },
+        {
           "text": "Tan Erten (Taxim Capital) &NewMe yatırımcı toplantısı için tentative davet gönderdi (8 Ara 2026); toplantı tarihi ve saati e-postada belirtilmemiş. (kaynak: E-posta (8 Ara 10:37): Tan Erten · Tentative: &NewMe Yatırımcı Toplantısı)",
           "at": "2026-12-08 10:37"
         },
@@ -4614,10 +4618,6 @@
         {
           "text": "Slush kaydı onaylandı: Vire Launch Party, 18 Kas 18:00-22:00, ODDSpace (Teollisuuskatu 9D), Helsinki. (kaynak: E-posta (13 Kas 14:02): Slush · [Slush 2026] You're in: Vire Launch Party: Join )",
           "at": "2026-11-13 14:03"
-        },
-        {
-          "text": "Terkko New Nordics Healthtech Matchmaking: kapasite neredeyse dolu, yatırımcı talebiyle pharma/therapeutics odaklanıyor; yer açılırsa bildirim ve katılım linki gelecek (yanıt bekleme). (kaynak: E-posta (12 Kas 22:02): Aleksandra Dobrego · Re: Re-application for New Nordics )",
-          "at": "2026-11-12 22:03"
         }
       ]
     },
@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 10:37",
+  "updated": "2026-12-08 10:40",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d37ab093bc1ec",
     "1a1d37abcdd3ceb4",
     "1a1d3ea742bfbaad",
     "1a1d3fc40ca53608",
@@ -5581,7 +5580,8 @@
     "1a254867394bfead",
     "1a254866b4dd333e",
     "1a25485eb3e8bfd8",
-    "1a25495f868a0399"
+    "1a25495f868a0399",
+    "1a2549869444770f"
   ],
   "feed_order": [
     "qt5dom",
