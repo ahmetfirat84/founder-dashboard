@@ -5211,7 +5211,8 @@
           "urgency": "gray",
           "uid": "td_6j7fmcGxR3pmF7gh",
           "source": "todoist",
-          "plan_date": "2026-12-07"
+          "plan_date": "2026-12-07",
+          "note": "YENİ MAİL 08.12 13:14 (8 Ara 13:13 · Google Takvim · Bildirim: Halil Bey - Emlak İstimlak toplantısı, Sal 8 Ara 2): Bugün 13:15-14:15 Halil Bey ile Emlak İstimlak toplantısı (Beşiktaş Belediyesi, Google Takvim'de kayıtlı)."
         },
         {
           "text": "Cemre'nin karta ödeme yap (~₺120 bin)",
@@ -5296,7 +5297,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 12:51",
+  "updated": "2026-12-08 13:14",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5314,7 +5315,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d625418b47b2a",
     "1a1d87d4d4f628e0",
     "1a1d87d595196bd2",
     "1a1da30aa6b8ebc6",
@@ -5613,7 +5613,8 @@
     "1a254ddd6cc6bacb",
     "1a254e9379428881",
     "1a254ec5fcc0e75b",
-    "1a2550fde0d6e437"
+    "1a2550fde0d6e437",
+    "1a2552531061c077"
   ],
   "feed_order": [
     "qt5dom",
