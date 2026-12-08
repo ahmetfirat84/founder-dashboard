@@ -1187,7 +1187,7 @@
       "mail_thread": "1a20713c6c30fde2",
       "urgency": "gray",
       "title": "YourBusinessNumber",
-      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş."
+      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş. YENİ MAİL 08.12 09:24 (8 Ara 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 8 Ara hatırlatması: ödeme hâlâ alınamıyor, ödeme bilgisinin billing.yourbusinessnumber.com üzerinden güncellenmesi gerekiyor."
     },
     {
       "title": "HubSpot hesabı askıda (fatura 864025700)",
@@ -5264,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 08:36",
+  "updated": "2026-12-08 09:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5282,7 +5282,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1d06bea6250136",
     "1a1d093c2ed2449d",
     "1a1d124660ff767e",
     "1a1d131cee2702ce",
@@ -5581,7 +5580,8 @@
     "1a253d78b0c6797c",
     "1a2541ede5d30d36",
     "1a2541eed73538fa",
-    "1a254268b5c4b9c1"
+    "1a254268b5c4b9c1",
+    "1a25452763d83b1b"
   ],
   "feed_order": [
     "qt5dom",
