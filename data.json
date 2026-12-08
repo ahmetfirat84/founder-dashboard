@@ -1068,7 +1068,7 @@
       "amount_try": 4522,
       "due_date": "2026-12-13",
       "title": "GoDaddy",
-      "note": "neome.io alan adı 1 yıl otomatik yenileme (GoDaddy, Müşteri No 122037981). Ödeme kartta otomatik çekilecek; kart limitini kontrol et."
+      "note": "neome.io alan adı 1 yıl otomatik yenileme (GoDaddy, Müşteri No 122037981). Ödeme kartta otomatik çekilecek; kart limitini kontrol et. YENİ MAİL 08.12 19:19 (8 Ara 19:19 · GoDaddy Yenilemeleri · Ahmet Firat, alan adlarınız devam edecek şekilde ayar): GoDaddy: otomatik yenileme ayarlandı, işlem gerekmiyor; fatura 13.12.2026, ₺4.522,11 (1 yıl)."
     },
     {
       "action_type": "Ödeme",
@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 16:53",
+  "updated": "2026-12-08 19:19",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1dce91d662d730",
     "1a1dd60abb0cc28c",
     "1a1dda0c9f743490",
     "1a1ddf4748a11b43",
@@ -5629,7 +5628,8 @@
     "1a2554eac4fafca6",
     "1a255c816e5ec297",
     "1a255c8045107a7a",
-    "1a255edf6e3e8a1c"
+    "1a255edf6e3e8a1c",
+    "1a25673dd7aea61b"
   ],
   "feed_order": [
     "qt5dom",
