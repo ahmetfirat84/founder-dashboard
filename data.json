@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -9,8 +9,18 @@
   "meetings": [
     {
       "time": "12:30",
-      "title": "& New Me_Weekly",
-      "note": "Hülya, Selin, Cemre · Google Meet"
+      "title": "& New Me_Daily",
+      "note": "Selin, Hülya, Cemre · Google Meet"
+    },
+    {
+      "time": "14:00",
+      "title": "Ahmet <> Hülya 1:1",
+      "note": "Google Meet"
+    },
+    {
+      "time": "17:00",
+      "title": "Ahmet <> Selin 1:1",
+      "note": "Google Meet"
     }
   ],
   "cash_alerts": [
@@ -1530,7 +1540,21 @@
         "no": "",
         "date": "2026-12-07",
         "amount_try": 40
-      }
+      },
+      "done": true,
+      "doneAt": "2026-12-08 07:16",
+      "proof": "Uber makbuzu 07.12 12:52: Visa ••0149 ₺740 + Garanti Bonus ••2051 ₺244,25"
+    },
+    {
+      "title": "GoDaddy (nasilsoylesem.com)",
+      "action_type": "Ödeme",
+      "category": "Alan adı",
+      "party": "GoDaddy",
+      "amount": "₺899,99 + vergi",
+      "due": "5 Oca 2027 otomatik yenileme",
+      "due_date": "2027-01-05",
+      "note": "nasilsoylesem.com 1 yıl otomatik yenileme; istenmiyorsa kapat.",
+      "mail_thread": "1a24e7d963d6b25a"
     }
   ],
   "departments": [
@@ -1539,7 +1563,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-07 07:11",
+      "updated": "2026-12-08 07:16",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2359,6 +2383,19 @@
           "uid": "td_6j73w9P45F3G2Vvh",
           "source": "todoist",
           "plan_date": "2026-12-07"
+        },
+        {
+          "text": "SGK tecil faizi %29'dan %18'e indi (SGK Genelge 2026/24): ödenmemiş yeni borçlarla şirket SGK ve vergi borçlarını yeniden yapılandır; şahsi vergi borcu başvurusu onay bekliyor",
+          "action_type": "Başvuru",
+          "category": "Vergi / SGK",
+          "party": "SGK / Vergi Dairesi",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "owner": "",
+          "source": "email",
+          "id": "1a250cafbf211058",
+          "feed": false
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -3544,7 +3581,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-07 07:11",
+      "updated": "2026-12-08 07:16",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3760,6 +3797,18 @@
           "uid": "td_6j6c7Pxv3f75MGg9",
           "source": "todoist",
           "plan_date": "2026-12-07"
+        },
+        {
+          "text": "Vanessa TeAohuri King €50 kapora ödedi (7 Ara, Gastric Sleeve, Dr. Toygar; INV-1044 gitti): sonraki adımları ve tarihi teyit et; teşvik faturası seyahat sonrası",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Vanessa TeAohuri King",
+          "amount": "€50",
+          "due": "",
+          "urgency": "gray",
+          "owner": "",
+          "source": "email",
+          "id": "1a24f96bcee4a026"
         }
       ],
       "summary": "Poko Rongo (hastane/fiyat farkı) ve Vanessa King etiketleri açık; Sonia, William Morris ve Ekim'den gecikmiş işler duruyor",
@@ -3803,7 +3852,7 @@
       "name": "İLKSEN",
       "area": "Marketing",
       "status": "red",
-      "updated": "2026-12-07 07:11",
+      "updated": "2026-12-08 07:16",
       "items": [
         {
           "text": "Yeni reklam leadlerinin tam akışını analiz et/izle (kaçak olmasın, qualified lead oranları)",
@@ -3883,6 +3932,18 @@
           "uid": "td_6j743mgQxqmgcm59",
           "source": "todoist",
           "plan_date": "2026-12-07"
+        },
+        {
+          "text": "Meta, andnewme.com pixel'ini (186432060409473) sağlık kategorisine aldı: bazı event'ler Avrupa'da engelleniyor; Events Manager'da kategoriyi kontrol et, gerekirse inceleme iste",
+          "action_type": "Yanıt",
+          "category": "Reklam",
+          "party": "Meta",
+          "amount": "",
+          "due": "",
+          "urgency": "orange",
+          "owner": "",
+          "source": "email",
+          "id": "1a24bb6873e2beb9"
         }
       ],
       "summary": "HubSpot–Facebook bağlantısı koptu; Ekim'den kalan açık işler gecikmiş görünüyor",
@@ -4171,7 +4232,7 @@
       "name": "ERKİN",
       "area": "Investor Relations",
       "status": "red",
-      "updated": "2026-12-07 07:11",
+      "updated": "2026-12-08 07:16",
       "items": [
         {
           "text": "Slush Helsinki (18-19 Kas) katılım kararı bekliyor; katılım olursa yatırımcı toplantılarını planla",
@@ -4378,10 +4439,10 @@
           "owner": ""
         },
         {
-          "text": "Yatırımcı toplantısı: Emre Aktan 10 Aralık'ı uygun buldu (finansallar 3 Ara'da iletildi); tarihi netleştirip tüm yatırımcılara davet gönder",
+          "text": "Yatırımcı toplantısı 10 Ara Perşembe 20.30 (yedek 17 Ara): davet ve düzeltme maili gitti; sunumu hazırla, WhatsApp grubundan da duyur. Formda 10 Ara: Osman Alp Arlı, Erol Toker, Özlem Petek Hün; Selçuk Bayer 17 Ara",
           "action_type": "Toplantı",
           "category": "Yatırımcı",
-          "party": "Emre Aktan",
+          "party": "Yatırımcılar",
           "amount": "",
           "due": "10 Aralık",
           "due_date": "2026-12-10",
@@ -4422,9 +4483,21 @@
           "uid": "td_6j43hc733RVgWrXh",
           "source": "todoist",
           "plan_date": "2026-12-07"
+        },
+        {
+          "text": "Claus Bollrath'a yanıt ver (7 Ara): danışman değerlendirmesini paylaştı, ek yatırım yapmayacağını yazdı (€50.000 yatırımını yüksek riskli görüyor); bu ay İstanbul'da konuşmayı öneriyor",
+          "action_type": "Yanıt",
+          "category": "Yatırımcı",
+          "party": "Claus Bollrath",
+          "amount": "",
+          "due": "Bu ay",
+          "urgency": "yellow",
+          "owner": "",
+          "source": "email",
+          "id": "1a19b58c18fa8ff8"
         }
       ],
-      "summary": "Emre Aktan 10 Aralık'ı uygun buldu: yatırımcı toplantısını netleştir; Claus maili teslim edilemedi",
+      "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
       "notes": [
         {
           "text": "Özlem Petek Hün (o.petekhun@gmail.com) Jotform formu ile &NewMe Yatırımcı Toplantısı'na 10 Aralık Perşembe katılacağını bildirdi. (kaynak: E-posta (7 Ara 22:25): Jotform · Re: &NewMe Yatırımcı Toplantısı)",
@@ -5191,7 +5264,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 07:09",
+  "updated": "2026-12-08 07:16",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10043,7 +10116,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-07",
+  "meetings_date": "2026-12-08",
   "directory": [
     {
       "id": "g5cmcp",
