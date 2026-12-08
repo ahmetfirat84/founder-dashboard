@@ -2776,7 +2776,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "yellow",
-      "updated": "2026-12-07 17:45",
+      "updated": "2026-12-08 16:53",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3132,6 +3132,21 @@
           "imp": "low",
           "due_date": "2026-12-21",
           "text": "Ticaret Bakanlığı İhracat Süreçleri ve Devlet Destekleri Eğitimi (22-24 Aralık, ücretsiz): kayıt bağlantısı üzerinden başvur; başvuruda kullanılan e-posta 21 Aralık katılım linkinin geleceği adres olmalı.",
+          "owner": ""
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "Fuar",
+          "party": "HİB",
+          "amount": "USD 1.200–1.400/m² (opsiyonel)",
+          "due": "11 Ara 2026 Cuma mesai bitimi",
+          "uid": "1c4gsy",
+          "source": "mail-gelen",
+          "origin": "E-posta (8 Ara 16:51): Hizmet İhracatçıları Birliği Genel Sekre · Kore İthalat Fuarı 2027 Milli Katılım Organizasyonu",
+          "wamid": "1a255edf6e3e8a1c",
+          "mail_thread": "1a255edf6e3e8a1c",
+          "due_date": "2026-12-11",
+          "text": "Kore İthalat Fuarı KIE 2027 (Seul, 30 Haziran–2 Temmuz 2027) Türkiye Milli Katılımı başvurusu. Ekteki başvuru formunu doldurup yasmeyve@iib.org.tr adresine gönder. Bedel: nakliye dahil 1.400 USD/m², hariç 1.200 USD/m².",
           "owner": ""
         }
       ],
@@ -5297,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 16:12",
+  "updated": "2026-12-08 16:53",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5315,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1db18d01697d6f",
     "1a1dce91d662d730",
     "1a1dd60abb0cc28c",
     "1a1dda0c9f743490",
@@ -5614,7 +5628,8 @@
     "1a2553356ecf6b53",
     "1a2554eac4fafca6",
     "1a255c816e5ec297",
-    "1a255c8045107a7a"
+    "1a255c8045107a7a",
+    "1a255edf6e3e8a1c"
   ],
   "feed_order": [
     "qt5dom",
