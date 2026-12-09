@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 12:13",
+  "updated": "2026-12-09 13:34",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e0fd8be575f17",
     "1a1e1e1690bf9b5d",
     "1a1e321233f30141",
     "1a1e32ab01dae627",
@@ -5629,7 +5628,8 @@
     "1a2594c7d6fdf631",
     "1a259ee6a4ea80a6",
     "1a259fe48bc03764",
-    "1a25a1396f6cb06c"
+    "1a25a1396f6cb06c",
+    "1a25a5d8e9908bc8"
   ],
   "feed_order": [
     "qt5dom",
@@ -10277,6 +10277,65 @@
   ],
   "meeting_notes": [
     {
+      "id": "2feqsc",
+      "title": "& New Me_Daily",
+      "date": "2026-12-09",
+      "summary": "Toplantıda bekleyen hasta ödemeleri (İsviçreli hastanın 400 euro depozitosu, Sam Hawk'ın belgeleri) ve sıcak lead'ler gözden geçirildi. Psikolog paketi fiyatı, yıl sonu fiyat artışı kampanyası ve AI lead'lerindeki büyüme görüşüldü. Doktor profillerinin ve 2027 fiyat listelerinin güncellenmesi ihtiyacı vurgulandı.",
+      "thread": "1a258e57c0a28350",
+      "actions": [
+        {
+          "id": "84g3wm",
+          "text": "İsviçreli hastadan kart sorunu nedeniyle geciken 400 euro depozitonun bu hafta, en geç gelecek hafta alınması takip edilecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "due_date": "2026-12-16",
+          "party": "İsviçreli hasta",
+          "status": "proposed"
+        },
+        {
+          "id": "k2t20z",
+          "text": "Sam Hawk'tan kan testi sonuçları ve psikiyatri raporu alınacak.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Sam Hawk",
+          "status": "proposed"
+        },
+        {
+          "id": "7beyhp",
+          "text": "Ocak'ta gelmeye karar veren ve depozitosunu ödemiş hastadan ay içinde tam ödeme alınacak.",
+          "dep": "zeynep",
+          "owner": "",
+          "due_date": "2026-12-31",
+          "party": "Ocak ayında gelecek hasta",
+          "status": "proposed"
+        },
+        {
+          "id": "yrzwrw",
+          "text": "Psikologdan 12.000 liralık üçlü paket için indirim istenecek ve fiyatın 10.000 liraya çekilmesi denenecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Psikolog",
+          "status": "proposed"
+        },
+        {
+          "id": "ibv929",
+          "text": "Doktorlardan 2027 için yazılı, güncel ve kapsamlı fiyat listeleri alınacak.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Doktorlar",
+          "status": "proposed"
+        },
+        {
+          "id": "0n1c3c",
+          "text": "Doktor profil sayfaları kontrol edilip eksik fotoğraflar, hatalı sıralamalar, eski fiyatlar ve güncel olmayan belgeler düzeltilecek.",
+          "dep": "ilksen",
+          "owner": "",
+          "party": "Doktor profilleri",
+          "status": "proposed"
+        }
+      ]
+    },
+    {
       "id": "5rcnfw",
       "title": "& New Me_Daily",
       "date": "2026-12-09",
@@ -11295,55 +11354,6 @@
           "dep": "zeynep",
           "owner": "Selin",
           "due_date": "2026-11-02",
-          "party": "",
-          "status": "proposed"
-        }
-      ]
-    },
-    {
-      "id": "tpv8fq",
-      "title": "& New Me_Daily",
-      "date": "2026-10-28",
-      "summary": "Toplantıda uluslararası hasta adaylarının takibi, doktor ve hastane seçenekleri, fiyatlandırma ve satış hunisi ele alındı. Operasyonel hasta süreçleri ile marketplace gibi yeni pazarlama modelleri de görüşüldü. Reklam harcamasının etkisinin ölçülmesi ve lead aşamalarının güncellenmesi kararlaştırıldı.",
-      "thread": "1a18206eddddec0f",
-      "actions": [
-        {
-          "id": "fpli0x",
-          "text": "800 euro reklam harcamasının kaç nitelikli görüşme, teklif ve satışa dönüştüğü ölçülecek ve fırsatlar sistemde doğru huni aşamasına taşınacak.",
-          "dep": "zeynep",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "6ovbyh",
-          "text": "Portekizli hasta için İstanbul Cerrahi Hastanesi ve Çevre Hastanesi'ndeki uygun doktorlar alternatif olarak incelenecek; Türkiye'de gerekli belge ve yetkileri kontrol edilecek.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "Portekizli hasta",
-          "status": "proposed"
-        },
-        {
-          "id": "459q9a",
-          "text": "Yeni Zelanda bağlantılı aday için 5.450 seviyesindeki teklif yeniden değerlendirilecek ve gerekirse yaklaşık 6.000 seviyesine çıkarılacak.",
-          "dep": "zeynep",
-          "owner": "",
-          "party": "Yeni Zelanda bağlantılı aday",
-          "status": "proposed"
-        },
-        {
-          "id": "cfwoao",
-          "text": "Çocuklu hastaların konaklama koşulları ve olası 800 euro ek ücretleri kontrol edilecek.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "Çocuklu hastalar",
-          "status": "proposed"
-        },
-        {
-          "id": "0zx8ah",
-          "text": "Doktorların fiyat ve hizmetlerini karşılaştıran marketplace modeli 2-3 doktorla küçük bir deneme olarak test edilecek.",
-          "dep": "ilksen",
-          "owner": "",
           "party": "",
           "status": "proposed"
         }
