@@ -4889,6 +4889,10 @@
       ],
       "notes": [
         {
+          "text": "Apps Script 'asistan-mail-to-dashboard' tetikleyicisi 9 Aralık'ta Gmail kota aşımı (premium gmail günlük limit) hatası verdi; 8 Aralık'ta da bir sunucu hatası oldu. Tetikleyici sıklığı azaltılmalı veya kota kontrol edilmeli. (kaynak: E-posta (9 Ara 14:00): noreply-apps-scripts-notifications@googl · Summary of fai)",
+          "at": "2026-12-09 14:00"
+        },
+        {
           "text": "Cloudflare haftalık Web Analytics özeti (29 Kas–5 Ara): toplam 80 ziyaret, 100 sayfa görüntüleme; en çok yenibenhealthtourism.com (40 ziyaret, ↘%20). (kaynak: E-posta (9 Ara 12:12): Cloudflare · Web Analytics weekly summary for Ahmet@yenib)",
           "at": "2026-12-09 12:13"
         },
@@ -5003,10 +5007,6 @@
         {
           "text": "asistan-mail-to-dashboard Apps Script 10-11 Kasım'da hata verdi (Gmail izin hatası ve sunucu hatası). Mail akışını kontrol et. (kaynak: E-posta (11 Kas 23:41): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-11-11 23:42"
-        },
-        {
-          "text": "Natro: deparyapi.com alan adı 09.02.2027'de doluyor (90 gün kaldı), yenileme gerekiyor. (kaynak: E-posta (11 Kas 20:30): Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor.)",
-          "at": "2026-11-11 20:31"
         }
       ]
     },
@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 13:34",
+  "updated": "2026-12-09 14:00",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e1e1690bf9b5d",
     "1a1e321233f30141",
     "1a1e32ab01dae627",
     "1a1e3c9d022c932f",
@@ -5629,7 +5628,8 @@
     "1a259ee6a4ea80a6",
     "1a259fe48bc03764",
     "1a25a1396f6cb06c",
-    "1a25a5d8e9908bc8"
+    "1a25a5d8e9908bc8",
+    "1a25a763a3c7e090"
   ],
   "feed_order": [
     "qt5dom",
