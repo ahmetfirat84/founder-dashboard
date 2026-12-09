@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-08 19:19",
+  "updated": "2026-12-09 06:38",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1dd60abb0cc28c",
     "1a1dda0c9f743490",
     "1a1ddf4748a11b43",
     "1a1de20ec57bfa7f",
@@ -5629,7 +5628,8 @@
     "1a255c816e5ec297",
     "1a255c8045107a7a",
     "1a255edf6e3e8a1c",
-    "1a25673dd7aea61b"
+    "1a25673dd7aea61b",
+    "1a258e149d592ab6"
   ],
   "feed_order": [
     "qt5dom",
@@ -10277,6 +10277,63 @@
   ],
   "meeting_notes": [
     {
+      "id": "ly1eoc",
+      "title": "& New Me_Weekly",
+      "date": "2026-12-09",
+      "summary": "Toplantıda hasta transferleri ve konaklama sorunları, ameliyat sonrası hizmet paketleri (korse, masaj), ürün ve klinik alternatiflerinin eksikliği ile lead, depozito ve tahsilat takibi görüşüldü. Hasta klasörleri, before-after içerikleri ve doktor profil sayfalarının güncellenmesi de ele alındı.",
+      "thread": "1a258e149d592ab6",
+      "actions": [
+        {
+          "id": "37b0gi",
+          "text": "Vital'in belirli bölgelere ve zamanlara güvenilir hasta transferi sağlayıp sağlayamayacağı araştırılacak (Uber kullanımı sürdürülebilir bulunmadı).",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Vital",
+          "status": "proposed"
+        },
+        {
+          "id": "ox1xdx",
+          "text": "Korse ihtiyacı olan hasta için tedarikçiyle iletişime geçilecek, ödeme yöntemi belirlenecek; gerekirse hastanın kartıyla doğrudan ödeme yapılacak.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Korse tedarikçisi",
+          "status": "proposed"
+        },
+        {
+          "id": "665v24",
+          "text": "Masaj hizmeti için Mia üzerinden otelde hizmet veren daha uygun fiyatlı alternatif değerlendirilip çalışılacak sağlayıcı netleştirilecek.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Mia",
+          "status": "proposed"
+        },
+        {
+          "id": "6xtfhs",
+          "text": "Almanya'daki hastanın Ayberk ile görüşmesi sonrası depozito ödemesi takip edilip alınacak.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Almanya'daki hasta / Ayberk",
+          "status": "proposed"
+        },
+        {
+          "id": "jnxgf6",
+          "text": "Yanıt vermeyen veya ödemeyi erteleyen hastalarla yeniden iletişime geçilip en azından depozito alınmaya çalışılacak.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "qjge5n",
+          "text": "Son 2 hastanın klasör bağlantıları Emir'e gönderilecek ve görseller ilgili sunuma eklenecek.",
+          "dep": "ilksen",
+          "owner": "",
+          "party": "Emir",
+          "status": "proposed"
+        }
+      ]
+    },
+    {
       "id": "uwhxg0",
       "title": "& New Me_Daily",
       "date": "2026-12-02",
@@ -11288,64 +11345,6 @@
           "dep": "ilksen",
           "owner": "Zeynep",
           "party": "",
-          "status": "proposed"
-        }
-      ]
-    },
-    {
-      "id": "3iocwb",
-      "title": "& New Me_Daily",
-      "date": "2026-10-23",
-      "summary": "Uluslararası hasta takibi, depozito alma süreçleri, doktor sıralamalarının tutarlılığı ve paket/marketplace modeli konuşuldu. Kısa vadede sonuçlanabilecek adaylar için depozito ve konsültasyon takibi öne çıktı. Eski doktor kayıtlarının temizlenmesi ve yapay zekâ destekli iş akışının kullanımı kararlaştırıldı.",
-      "thread": "1a168344c94ccef4",
-      "actions": [
-        {
-          "id": "qtj8xv",
-          "text": "Hülya Alkan, 4 Kasım'ı hedefleyen meme operasyonu adayından %5 depozitoyu almak için süreci geciktirmeden takip edecek.",
-          "dep": "zeynep",
-          "owner": "Hülya Alkan",
-          "party": "4 Kasım meme operasyonu adayı",
-          "status": "proposed"
-        },
-        {
-          "id": "5i2wn4",
-          "text": "Serpil'in 5 Kasım'daki konsültasyonuna gidilerek hastayla tanışılacak ve ödeme süreci ilerletilecek.",
-          "dep": "zeynep",
-          "owner": "",
-          "due_date": "2026-11-05",
-          "party": "Serpil",
-          "status": "proposed"
-        },
-        {
-          "id": "d28eos",
-          "text": "Hülya Alkan mevcut tedavi sayfalarını inceleyip eski/hatalı doktorları kaldıracak ve uygun adayları yeniden değerlendirecek.",
-          "dep": "ilksen",
-          "owner": "Hülya Alkan",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "o2pwvk",
-          "text": "Selin Sezgin, fiyat nedeniyle sessizleşen adaylara yeniden ulaşıp indirim veya daha uygun seçenekleri değerlendirecek.",
-          "dep": "zeynep",
-          "owner": "Selin Sezgin",
-          "party": "Fiyat nedeniyle sessizleşen adaylar",
-          "status": "proposed"
-        },
-        {
-          "id": "r5fmbc",
-          "text": "Yeni gelen Bulgar hasta için Cem Altındağ'dan alınacak yanıta göre sonraki doktor seçimi yapılacak.",
-          "dep": "zeynep",
-          "owner": "",
-          "party": "Bulgar hasta / Cem Altındağ",
-          "status": "proposed"
-        },
-        {
-          "id": "qv180i",
-          "text": "Taburcu olan hastanın reçetesi teslim edilip imzalı hale getirilerek eksik tamamlanacak.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "Taburcu olan hasta",
           "status": "proposed"
         }
       ]
