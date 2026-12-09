@@ -3416,7 +3416,7 @@
           "due_date": "2027-02-01",
           "text": "Play Console'da trader status beyanı (Hesap detayları > Hakkınızda). Yapılmazsa tüm uygulamalar ve geliştirici hesabı Google Play'den kaldırılır. Trader ise uygulama başına onay ve Hizmet Şartları linki gerekir; telefon ve adres public görünür.",
           "owner": "",
-          "note": "YENİ MAİL 05.11 03:06 (5 Kas 03:06 · Google Play · Declare your trader status to continue distributing apps on ): Google Play mailine göre trader status beyanı 1 Şubat 2027'ye kadar Play Console'dan yapılmalı; yapılmazsa tüm uygulamalar ve geliştirici hesabı global olarak kaldırılır. YENİ MAİL 19.11 23:34 (19 Kas 23:33 · Google Play · Updates to the Play Age Signals API and support for age assu): 19 Kas Google Play e-postası: Ocak 2027'den Kaliforniya ve Brezilya için Age Signals API yaş sinyali paylaşımı zorunlu; uygulama bu bölgelerde kullanılıyorsa etkilenir. YENİ MAİL 04.12 15:25 (4 Ara 15:24 · Google Play · Action required – Declare your trader status by February 1, ): Beyan 1 Şubat 2027'ye kadar yapılmazsa uygulama güncellemeleri engellenir ve geliştirici profili ile tüm uygulamalar Google Play'den global olarak kaldırılır. YENİ MAİL 04.12 16:13 (4 Ara 16:03 · Google Play · Action required – Declare your trader status by February 1, ): Google Play mail 04.12: beyan son tarihi 1 Şubat 2027; yapılmazsa tüm uygulamalar ve geliştirici profili global olarak kaldırılır. YENİ MAİL 04.12 16:49 (4 Ara 16:49 · Google Play Console · Trader status declaration confirmed): 4 Aralık 2026'da Play Console trader status beyanı onaylandı; uygulama bazında App content beyanı kontrol edilmeli."
+          "note": "YENİ MAİL 05.11 03:06 (5 Kas 03:06 · Google Play · Declare your trader status to continue distributing apps on ): Google Play mailine göre trader status beyanı 1 Şubat 2027'ye kadar Play Console'dan yapılmalı; yapılmazsa tüm uygulamalar ve geliştirici hesabı global olarak kaldırılır. YENİ MAİL 19.11 23:34 (19 Kas 23:33 · Google Play · Updates to the Play Age Signals API and support for age assu): 19 Kas Google Play e-postası: Ocak 2027'den Kaliforniya ve Brezilya için Age Signals API yaş sinyali paylaşımı zorunlu; uygulama bu bölgelerde kullanılıyorsa etkilenir. YENİ MAİL 04.12 15:25 (4 Ara 15:24 · Google Play · Action required – Declare your trader status by February 1, ): Beyan 1 Şubat 2027'ye kadar yapılmazsa uygulama güncellemeleri engellenir ve geliştirici profili ile tüm uygulamalar Google Play'den global olarak kaldırılır. YENİ MAİL 04.12 16:13 (4 Ara 16:03 · Google Play · Action required – Declare your trader status by February 1, ): Google Play mail 04.12: beyan son tarihi 1 Şubat 2027; yapılmazsa tüm uygulamalar ve geliştirici profili global olarak kaldırılır. YENİ MAİL 04.12 16:49 (4 Ara 16:49 · Google Play Console · Trader status declaration confirmed): 4 Aralık 2026'da Play Console trader status beyanı onaylandı; uygulama bazında App content beyanı kontrol edilmeli. YENİ MAİL 09.12 22:22 (9 Ara 22:21 · Google Play · Update to Google Play Developer Program): Google Play Developer güncellemesi (9 Ara 2026): 15 Şubat 2027'ye kadar bellek kullanımı (P90) ve DEX optimizasyonu (%25) gereksinimlerine uyum gerekiyor."
         },
         {
           "text": "Copytrack telif iddiası (B4297F): andnewme.com/news/top-10-most-admired-celebritiy-nose-job sayfasındaki görsel (hak sahibi yuriyzhuravov, Almanya). Lisans kanıtı varsa 19.11'e kadar yanıtla; yoksa görseli kaldır ve 18.11'e kadar €450 tazminat veya €588,50 lisans seçeneği",
@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 22:04",
+  "updated": "2026-12-09 22:22",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e3c98f6c47c23",
     "1a1e3cc6bf1b20e1",
     "1a1e3cc6743c27c9",
     "1a1e3d687a96bba1",
@@ -5629,7 +5628,8 @@
     "1a25a763a3c7e090",
     "1a25ad4ffb208ee0",
     "1a25b3009b1d1722",
-    "1a25c31129dd3a5f"
+    "1a25c31129dd3a5f",
+    "1a25c412c590ef01"
   ],
   "feed_order": [
     "qt5dom",
