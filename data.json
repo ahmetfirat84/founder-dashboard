@@ -4889,6 +4889,10 @@
       ],
       "notes": [
         {
+          "text": "Cloudflare haftalık Web Analytics özeti (29 Kas–5 Ara): toplam 80 ziyaret, 100 sayfa görüntüleme; en çok yenibenhealthtourism.com (40 ziyaret, ↘%20). (kaynak: E-posta (9 Ara 12:12): Cloudflare · Web Analytics weekly summary for Ahmet@yenib)",
+          "at": "2026-12-09 12:13"
+        },
+        {
           "text": "GoDaddy: nasilsoylesem.com alan adı otomatik yenilemeye ayarlandı; yenileme 5 Oca 2027, ₺899,99 (KDV/vergi dahil değil). İşlem gerekmiyor. (kaynak: E-posta (7 Ara 06:13): GoDaddy Yenilemeleri · Ahmet Firat, alan adlarınız devam )",
           "at": "2026-12-07 06:13"
         },
@@ -5003,10 +5007,6 @@
         {
           "text": "Natro: deparyapi.com alan adı 09.02.2027'de doluyor (90 gün kaldı), yenileme gerekiyor. (kaynak: E-posta (11 Kas 20:30): Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor.)",
           "at": "2026-11-11 20:31"
-        },
-        {
-          "text": "GBC (Galata Business Center) portalından 11.11.2026 17:22'de 741,12 TL tek çekim ödeme yapıldı (PayTR işlem no P17944068955789308269570255246); ekstrede PAYTR/GALATABUSINESSCENTER görünecek. (kaynak: E-posta (11 Kas 17:22): PayTR · Ödeme Bildirimi (P17944068955789308269570255246))",
-          "at": "2026-11-11 17:23"
         }
       ]
     },
@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 11:49",
+  "updated": "2026-12-09 12:13",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e0716c9b87045",
     "1a1e0fd8be575f17",
     "1a1e1e1690bf9b5d",
     "1a1e321233f30141",
@@ -5629,7 +5628,8 @@
     "1a2592cbe76066bb",
     "1a2594c7d6fdf631",
     "1a259ee6a4ea80a6",
-    "1a259fe48bc03764"
+    "1a259fe48bc03764",
+    "1a25a1396f6cb06c"
   ],
   "feed_order": [
     "qt5dom",
