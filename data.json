@@ -2417,6 +2417,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt API kimlik doğrulama değişikliği: mevcut API istemcileri için DevHub'dan başvuru 10 Aralık 2026 son gün; yapılmazsa bağlantılar 31 Aralık'a kadar kapatılır. Kendi hesabı için DevHub > API Başvuru > Paraşüt Kullanıcısıyım adımı, ticari kullanım için İş Ortağı başvurusu. (kaynak: E-posta (9 Ara 17:23): Paraşüt · [ÖNEMLİ HATIRLATMA] Paraşüt API Kimlik Doğrulam)",
+          "at": "2026-12-09 17:23"
+        },
+        {
           "text": "Paraşüt bildirimi (8 Ara 2026): Garanti hesabından 4,19 TL banka kesintisi ve 130 TL Cep Şube havalesi (Ahmet Faruk Fırat) Paraşüt'e aktarıldı; 2 işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (9 Ara 08:00): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-09 08:01"
         },
@@ -2531,10 +2535,6 @@
         {
           "text": "3 Aralık 2026: Garanti hesabından ₺61.491,63 çıkış (CEP ŞUBE-HVL, alıcı YENİBEN ELEKTRO). Paraşüt'te eşleşmemiş; hangi ödemeye ait olduğu kontrol edilecek. (kaynak: E-posta (4 Ara 08:23): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:24"
-        },
-        {
-          "text": "Paraşüt banka özeti (3 Ara): Tetik Turizm'e ₺32.100 ödeme çıktı (Tetik bakiyesi kontrol edilmeli); Gladius Health'ten ₺111.000 tahsilat; Yeniben Elektronik'ten ₺61.491,63 giriş; Ahmet Faruk Fırat'a ₺80.000 çıkış; ₺6.000 MOBIL-FAST transferi; 5 işlem Paraşüt'te eşleşmemiş. (kaynak: E-posta (4 Ara 08:21): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-04 08:21"
         }
       ],
       "drawer": [
@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 15:44",
+  "updated": "2026-12-09 17:23",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e32ab01dae627",
     "1a1e3c9d022c932f",
     "1a1e3c98f6c47c23",
     "1a1e3cc6bf1b20e1",
@@ -5629,7 +5628,8 @@
     "1a25a1396f6cb06c",
     "1a25a5d8e9908bc8",
     "1a25a763a3c7e090",
-    "1a25ad4ffb208ee0"
+    "1a25ad4ffb208ee0",
+    "1a25b3009b1d1722"
   ],
   "feed_order": [
     "qt5dom",
