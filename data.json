@@ -2417,6 +2417,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (8 Ara): Garanti hesabında 2 işlem eşleşmemiş. ₺4,19 banka kesintisi ve ₺130 CEP ŞUBE transferi (Ahmet Faruk Fırat). Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (9 Ara 08:00): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-09 08:00"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: iyzico 2026-11-30 no IYZ2026000311896 ₺1.321 → https://drive.google.com/file/d/1OEAHegJevbOA37znnblNIWGeZvNw4k-a/view?usp=drivesdk",
           "at": "2026-12-08 10:20"
         },
@@ -2531,10 +2535,6 @@
         {
           "text": "3 Aralık Garanti hesabı (Paraşüt özeti): Tetik Turizm'e ₺32.100 ödeme çıktı (Borçlar'daki Tetik bakiyesiyle eşleşiyor, kapatılmalı); Gladius Health'ten ₺111.000 danışmanlık tahsilatı girdi; Yeniben Elektronik'ten ₺61.491,63 giriş; Ahmet Faruk Fırat'a ₺80.000 transfer (şahsi çekim); 1 adet ₺6.000 MOB (kaynak: E-posta (4 Ara 08:21): Paraşüt · 8 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:21"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Kanyon 2026-11-30 no KEC2026000003817 ₺4.357 → https://drive.google.com/file/d/1LOM3ZkQNrYCoKZGgsmBJe6OkQ17WBikF/view?usp=drivesdk",
-          "at": "2026-12-03 16:18"
         }
       ],
       "drawer": [
@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 07:08",
+  "updated": "2026-12-09 08:00",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1de20ec57bfa7f",
     "1a1de273c3e1fbe2",
     "1a1de292ba3a6b51",
     "1a1deb8c9dcde3dd",
@@ -5629,7 +5628,8 @@
     "1a25673dd7aea61b",
     "1a258e149d592ab6",
     "1a258e57c0a28350",
-    "1a258fcfa77ae723"
+    "1a258fcfa77ae723",
+    "1a2592ca1d6851a5"
   ],
   "feed_order": [
     "qt5dom",
