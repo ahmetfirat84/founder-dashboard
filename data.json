@@ -5312,7 +5312,7 @@
       ]
     }
   ],
-  "updated": "2026-12-09 06:38",
+  "updated": "2026-12-09 06:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5330,7 +5330,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1dda0c9f743490",
     "1a1ddf4748a11b43",
     "1a1de20ec57bfa7f",
     "1a1de273c3e1fbe2",
@@ -5629,7 +5628,8 @@
     "1a255c8045107a7a",
     "1a255edf6e3e8a1c",
     "1a25673dd7aea61b",
-    "1a258e149d592ab6"
+    "1a258e149d592ab6",
+    "1a258e57c0a28350"
   ],
   "feed_order": [
     "qt5dom",
@@ -10277,6 +10277,63 @@
   ],
   "meeting_notes": [
     {
+      "id": "5rcnfw",
+      "title": "& New Me_Daily",
+      "date": "2026-12-09",
+      "summary": "Toplantıda yeni lead'ler (Vanessa dahil), beklenen depozitolar ve ödeme yöntemleri konuşuldu. Marketplace modelinde güvenilir ve ekonomik doktor/provider eksikliği kritik sorun olarak öne çıktı; alternatif doktor araştırılacak. 2 günde tamamlanan başarılı satış örneği paylaşıldı, taksi şikâyeti ve idari evrak konuları ele alındı.",
+      "thread": "1a258e57c0a28350",
+      "actions": [
+        {
+          "id": "ao8buk",
+          "text": "Vanessa (gastric sleeve) için depozito ödemesinde kullanılacak şirket hesabını netleştirip hesap bilgisini hastaya doğrudan iletmek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Vanessa",
+          "status": "proposed"
+        },
+        {
+          "id": "s0dr0k",
+          "text": "Göz kapağı ve burun ameliyatını birlikte isteyen lead için Tuğçe Hoca'dan fiyat almak.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Tuğçe Hoca",
+          "status": "proposed"
+        },
+        {
+          "id": "ij3xvq",
+          "text": "Ebru Şen doğum izninde olduğu için kadın plastik cerrah talebine alternatif sunmak üzere farklı hastane, doktor ve mevcut bağlantıları araştırmak.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Ebru Şen",
+          "status": "proposed"
+        },
+        {
+          "id": "nm3uad",
+          "text": "Seda Asfuroğlu Barutça'yı araştırmak ve uygun bulunursa platforma eklemek.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Seda Asfuroğlu Barutça",
+          "status": "proposed"
+        },
+        {
+          "id": "pjjm83",
+          "text": "Atabey çevresindeki doktorları, daha önce önerilen doktorları ve BHT staff doktorlarını alternatif provider olarak değerlendirip ağa eklemek.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "BHT",
+          "status": "proposed"
+        },
+        {
+          "id": "d8sar5",
+          "text": "Taksiciyle yaşanan iletişim ve ücret sorunu için oluşturulan şikâyeti takip etmek ve başarılı satış hastasının ameliyat sonrası kontrol ve memnuniyetini takip etmek.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "Taksi şirketi",
+          "status": "proposed"
+        }
+      ]
+    },
+    {
       "id": "ly1eoc",
       "title": "& New Me_Weekly",
       "date": "2026-12-09",
@@ -11287,63 +11344,6 @@
           "text": "Doktorların fiyat ve hizmetlerini karşılaştıran marketplace modeli 2-3 doktorla küçük bir deneme olarak test edilecek.",
           "dep": "ilksen",
           "owner": "",
-          "party": "",
-          "status": "proposed"
-        }
-      ]
-    },
-    {
-      "id": "5xz4ba",
-      "title": "& New Me_Weekly",
-      "date": "2026-10-26",
-      "summary": "Toplantıda hasta ve doktor süreçleri, Avustralya-Yeni Zelanda lead takibi, içerik/SEO çalışmaları ve marketplace modeli ele alındı. Yaklaşık 3.000 EUR borç ile bypass hastasının takibi ve seyahat öncesi kontroller öne çıktı. Öncelik, operasyonel sorunları azaltmak ve hasta takibini sistematik hâle getirmektir.",
-      "thread": "1a177d1357adefea",
-      "actions": [
-        {
-          "id": "slozqo",
-          "text": "Safia'nın meme, boyun, çene hattı ve göz işlemleri için Özgür Hoca ve alternatif hastaneler incelenecek; işlemlerin mümkünse aynı hastanede yapılması sağlanacak.",
-          "dep": "zeynep",
-          "owner": "",
-          "party": "Safia",
-          "status": "proposed"
-        },
-        {
-          "id": "f7usdu",
-          "text": "Yaklaşık 3.000 EUR tutarındaki borç için hasta ile yeniden iletişim kurulacak; sonuç alınamazsa kefillik ve hukuki seçenekler değerlendirilecek.",
-          "dep": "batu",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "ey7wsi",
-          "text": "Bypass hastasının hastane süreci, formları, ilaç kullanımı ve doktorun olası tedavi değişikliği yakından takip edilecek.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "Bypass hastası",
-          "status": "proposed"
-        },
-        {
-          "id": "3q2roe",
-          "text": "Seyahat öncesi pasaport süresi, transit vize, dönüş bileti, ilaçlar ve Fit2Fly belgesi otomasyon ve kontrol listeleriyle doğrulanacak.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "dss3rp",
-          "text": "Avustralya'daki ameliyat finansmanı için superannuation seçeneği araştırılacak ve kısa bir bilgilendirici içerik hazırlanacak.",
-          "dep": "ilksen",
-          "owner": "",
-          "party": "Avustralya lead'leri",
-          "status": "proposed"
-        },
-        {
-          "id": "k4rfvq",
-          "text": "Cloud çalışmaları için ödev hazırlanacak ve Zeynep geri bildirim verecek.",
-          "dep": "ilksen",
-          "owner": "Zeynep",
           "party": "",
           "status": "proposed"
         }
