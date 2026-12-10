@@ -4905,6 +4905,10 @@
       ],
       "notes": [
         {
+          "text": "Natro: deparyapi.com alan adı 09.02.2027'de doluyor (60 gün kaldı). Yenileme ücreti ve yenileme yapılıp yapılmadığı belirsiz; müşteri paneli üzerinden teyit edilmeli. (kaynak: E-posta (10 Ara 07:16): Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor.)",
+          "at": "2026-12-10 07:17"
+        },
+        {
           "text": "[e-posta:gelen-kutusu] God of Prompt (beehiiv) bülteni: 2027 planı / AI prompt içeriği, işlem gerekmiyor. (kaynak: E-posta (9 Ara 22:04): God of Prompt · 🔑 Your 2027 plan won't survive this.)",
           "at": "2026-12-09 22:04"
         },
@@ -5019,10 +5023,6 @@
         {
           "text": "Apple iCloud+ (200 GB, aylık) ₺169,99 ödendi (12 Kas 2026, Visa •••• 0149). Yenileme 12 Aralık 2026. (kaynak: E-posta (12 Kas 23:04): Apple · Your receipt from Apple.)",
           "at": "2026-11-12 23:05"
-        },
-        {
-          "text": "Anthropic: New Me Claude Team üyesi ek kullanım (spend limit) talep etti; Claude konsolunda onay gerekebilir. (kaynak: E-posta (12 Kas 09:23): Anthropic · A member of New Me requested more usage)",
-          "at": "2026-11-12 09:24"
         }
       ]
     },
@@ -5328,7 +5328,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 07:15",
+  "updated": "2026-12-10 07:17",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5346,7 +5346,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e3cc6743c27c9",
     "1a1e3d687a96bba1",
     "1a1e3db52142356c",
     "1a1e3dc4210b7432",
@@ -5645,7 +5644,8 @@
     "1a25b3009b1d1722",
     "1a25c31129dd3a5f",
     "1a25c412c590ef01",
-    "1a25e1e7ce2511bc"
+    "1a25e1e7ce2511bc",
+    "1a25e2b2379fe6ff"
   ],
   "feed_order": [
     "qt5dom",
