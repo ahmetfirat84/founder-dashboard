@@ -2415,7 +2415,8 @@
           "urgency": "gray",
           "uid": "td_6j6vGX9Mj3c2G54h",
           "source": "todoist",
-          "plan_date": "2026-12-10"
+          "plan_date": "2026-12-10",
+          "note": "YENİ MAİL 10.12 10:03 (10 Ara 10:03 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (10 Ara): son tarih 31.12; başvuru yapılmazsa 30.11 tecil taksiti ₺17.664,99 ödenmeli."
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -5328,7 +5329,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 08:35",
+  "updated": "2026-12-10 10:03",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5346,7 +5347,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e3db52142356c",
     "1a1e3dc4210b7432",
     "1a1e3e725025b985",
     "1a1e3f2c2f08b272",
@@ -5645,7 +5645,8 @@
     "1a25c412c590ef01",
     "1a25e1e7ce2511bc",
     "1a25e2b2379fe6ff",
-    "1a25e72b18e1e06a"
+    "1a25e72b18e1e06a",
+    "1a25ec371230c992"
   ],
   "feed_order": [
     "qt5dom",
