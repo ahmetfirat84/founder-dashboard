@@ -1597,6 +1597,23 @@
       "due_date": "2026-12-18",
       "title": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
       "note": "Paraşüt'e gelen ticari e-Fatura (693,10 TL): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "Turkcell Satış A.Ş.",
+      "amount": "₺7,80",
+      "due": "26 Ara 2026",
+      "uid": "2dpv82",
+      "source": "mail-gelen",
+      "origin": "E-posta (11 Ara 01:01): Turkcell · Fatura Bilgilendirmeniz",
+      "wamid": "1a261f9d4f8eda06",
+      "mail_thread": "1a261f9d4f8eda06",
+      "imp": "low",
+      "amount_try": 7.8,
+      "due_date": "2026-12-26",
+      "title": "Turkcell Satış A.Ş.",
+      "note": "Gecikme faizi faturası SCI2026000050649 (11.12.2026, 10 gün faiz, KDV dahil ₺7,80); faize konu fatura SCI2026000033576"
     }
   ],
   "departments": [
@@ -2453,6 +2470,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Turkcell Satış A.Ş. 2026-12-11 no SCI2026000050649 ₺8 → https://drive.google.com/file/d/1chmZZs3emhrH8J7IN4gYkoS50YgILaqY/view?usp=drivesdk",
+          "at": "2026-12-11 01:02"
+        },
+        {
           "text": "İstanbul Cerrahi (Ebru Yıldız): 10.10.2026 tarihli hasta enjeksiyon ücreti ₺693,10 için ödeme talebi; Nurcan Hanım daha önce bilgi vermişti. (kaynak: E-posta (10 Ara 14:22): Ebru Yıldız · New Me  bakiye hkk.)",
           "at": "2026-12-10 14:22"
         },
@@ -2566,10 +2587,6 @@
         },
         {
           "text": "Paraşüt banka bildirimi (3 Ara): Yeniben'den 6.000 TL giriş, aynı tutar İşCep kredi kartı borç ödemesine çıkış; 2 eşleşmemiş işlem Paraşüt'te eşleştirilecek. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-04 08:27"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (3 Ara 2026, İş Bankası): 6.000 TL giriş (Yeniben Elektronik FAST) ve 6.000 TL çıkış (İşCep kredi kartı borç ödemesi). Paraşüt'te 2 eşleşmemiş işlem var, eşleştirilmeli. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:27"
         }
       ],
@@ -5360,7 +5377,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 00:42",
+  "updated": "2026-12-11 01:02",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5378,7 +5395,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e8e56f0414532",
     "1a1e90fb21692400",
     "1a1e94b439831874",
     "1a1e97feff570394",
@@ -5677,7 +5693,8 @@
     "1a2606f00a2d8777",
     "1a260bdea260c406",
     "1a26185efcb02539",
-    "1a261e856f292097"
+    "1a261e856f292097",
+    "1a261f9d4f8eda06"
   ],
   "feed_order": [
     "qt5dom",
