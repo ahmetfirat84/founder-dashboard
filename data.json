@@ -4906,6 +4906,10 @@
       ],
       "notes": [
         {
+          "text": "Link cüzdanındaki Mastercard Gold •••• 9016 kartının süresi doldu (10 Ara). Bu kartla kayıtlı bir ödeme/abonelik varsa yeni kartı güncelle. (kaynak: E-posta (10 Ara 13:42): Link · Your saved card has expired)",
+          "at": "2026-12-10 13:43"
+        },
+        {
           "text": "Natro: deparyapi.com alan adı 09.02.2027'de doluyor (60 gün kaldı). Yenileme ücreti ve yenileme yapılıp yapılmadığı belirsiz; müşteri paneli üzerinden teyit edilmeli. (kaynak: E-posta (10 Ara 07:16): Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor.)",
           "at": "2026-12-10 07:17"
         },
@@ -5020,10 +5024,6 @@
         {
           "text": "Microsoft DMARC aggregate raporu (andnewme.com, 13 Kasım 2026, Report-ID 546a202b071b41dc9bca4d4d78364c37): otomatik teknik rapor, aksiyon gerektirmiyor. (kaynak: E-posta (15 Kas 07:04): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
           "at": "2026-11-15 07:04"
-        },
-        {
-          "text": "Apple iCloud+ (200 GB, aylık) ₺169,99 ödendi (12 Kas 2026, Visa •••• 0149). Yenileme 12 Aralık 2026. (kaynak: E-posta (12 Kas 23:04): Apple · Your receipt from Apple.)",
-          "at": "2026-11-12 23:05"
         }
       ]
     },
@@ -5329,7 +5329,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 12:57",
+  "updated": "2026-12-10 13:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5347,7 +5347,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e45fce9d7cf65",
     "1a1e4d5686985d15",
     "1a1e607d178cf102",
     "1a1e733e3459e343",
@@ -5646,7 +5645,8 @@
     "1a25ec371230c992",
     "1a25f29b4d2a94e2",
     "1a25f4b104308d29",
-    "1a25f62747866d7b"
+    "1a25f62747866d7b",
+    "1a25f8c3daaa7333"
   ],
   "feed_order": [
     "qt5dom",
