@@ -1000,7 +1000,7 @@
       "amount_try": 2039,
       "due_date": "2026-11-24",
       "title": "Turkcell (Fıratlar Mobilya Dekorasyon adına)",
-      "note": "Turkcell faturası 2.039,20 TL, son ödeme 24.11.2026. Fatura Fıratlar Mobilya Dekorasyon İnş. San. ve Tic. adına; NewMe dışı firma olabilir, teyit et."
+      "note": "Turkcell faturası 2.039,20 TL, son ödeme 24.11.2026. Fatura Fıratlar Mobilya Dekorasyon İnş. San. ve Tic. adına; NewMe dışı firma olabilir, teyit et. YENİ MAİL 10.12 19:16 (10 Ara 19:16 · Turkcell · Turkcell Fatura Bilgilendirme): Turkcell yeni fatura bildirimi (10.12.2026): ₺1.786,60, son ödeme 22.12.2026, Fıratlar Mobilya Dekorasyon."
     },
     {
       "title": "Copytrack telif tazminatı B4297F",
@@ -5360,7 +5360,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 17:50",
+  "updated": "2026-12-10 19:16",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5378,7 +5378,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e81ace8f191b3",
     "1a1e8cc8c4323ab9",
     "1a1e8dbe0f815447",
     "1a1e8e56f0414532",
@@ -5677,7 +5676,8 @@
     "1a25fb078d3a3b9c",
     "1a25fb36950fd674",
     "1a2602f2db905f89",
-    "1a2606f00a2d8777"
+    "1a2606f00a2d8777",
+    "1a260bdea260c406"
   ],
   "feed_order": [
     "qt5dom",
