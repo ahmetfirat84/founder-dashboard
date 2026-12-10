@@ -1581,6 +1581,22 @@
       "urgency": "orange",
       "title": "İstanbul Cerrahi",
       "note": "İstanbul Cerrahi (Ebru Yıldız) bakiye yazışması: fatura kesilmesi ve bu hafta ödeme planına alınması talep edildi; tutar mailde yok, teyit edilmeli."
+    },
+    {
+      "action_type": "Yanıt",
+      "category": "e-Fatura",
+      "party": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
+      "amount": "693,10 TL",
+      "due": "8 gün içinde kabul/red",
+      "uid": "pb5282",
+      "source": "mail-gelen",
+      "origin": "E-posta (10 Ara 17:50): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a2606f00a2d8777",
+      "mail_thread": "1a2606f00a2d8777",
+      "amount_try": 693.1,
+      "due_date": "2026-12-18",
+      "title": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
+      "note": "Paraşüt'e gelen ticari e-Fatura (693,10 TL): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
     }
   ],
   "departments": [
@@ -5344,7 +5360,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 16:41",
+  "updated": "2026-12-10 17:50",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5362,7 +5378,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e7943623783f1",
     "1a1e81ace8f191b3",
     "1a1e8cc8c4323ab9",
     "1a1e8dbe0f815447",
@@ -5661,7 +5676,8 @@
     "1a25f8c3daaa7333",
     "1a25fb078d3a3b9c",
     "1a25fb36950fd674",
-    "1a2602f2db905f89"
+    "1a2602f2db905f89",
+    "1a2606f00a2d8777"
   ],
   "feed_order": [
     "qt5dom",
