@@ -5329,7 +5329,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 11:55",
+  "updated": "2026-12-10 12:31",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5347,7 +5347,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e3e725025b985",
     "1a1e3f2c2f08b272",
     "1a1e45fce9d7cf65",
     "1a1e4d5686985d15",
@@ -5646,7 +5645,8 @@
     "1a25e2b2379fe6ff",
     "1a25e72b18e1e06a",
     "1a25ec371230c992",
-    "1a25f29b4d2a94e2"
+    "1a25f29b4d2a94e2",
+    "1a25f4b104308d29"
   ],
   "feed_order": [
     "qt5dom",
