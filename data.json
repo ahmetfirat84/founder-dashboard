@@ -4866,7 +4866,7 @@
           "source": "email",
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
-          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak."
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli."
         },
         {
           "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
@@ -5328,7 +5328,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 07:17",
+  "updated": "2026-12-10 08:35",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5346,7 +5346,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e3d687a96bba1",
     "1a1e3db52142356c",
     "1a1e3dc4210b7432",
     "1a1e3e725025b985",
@@ -5645,7 +5644,8 @@
     "1a25c31129dd3a5f",
     "1a25c412c590ef01",
     "1a25e1e7ce2511bc",
-    "1a25e2b2379fe6ff"
+    "1a25e2b2379fe6ff",
+    "1a25e72b18e1e06a"
   ],
   "feed_order": [
     "qt5dom",
