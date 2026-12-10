@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -13,14 +13,9 @@
       "note": "Selin, Hülya, Cemre · Google Meet"
     },
     {
-      "time": "13:00",
-      "title": "Ata ile görüşme",
-      "note": "Le Pain Quotidien, Kanyon AVM"
-    },
-    {
-      "time": "23:00",
-      "title": "⚽ LASK Linz - Fenerbahçe [CL]",
-      "note": "Raiffeisen Arena (Linz)"
+      "time": "20:30",
+      "title": "&NewMe Yatırımcı Toplantısı",
+      "note": "Yatırımcılar · Google Meet, ~45 dk"
     }
   ],
   "cash_alerts": [
@@ -1579,7 +1574,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-08 07:16",
+      "updated": "2026-12-10 07:15",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2412,6 +2407,15 @@
           "source": "email",
           "id": "1a250cafbf211058",
           "feed": false
+        },
+        {
+          "text": "B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi? (son tarih 31.12)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j6vGX9Mj3c2G54h",
+          "source": "todoist",
+          "plan_date": "2026-12-10"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -3612,7 +3616,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-08 07:16",
+      "updated": "2026-12-10 07:15",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -3840,6 +3844,18 @@
           "owner": "",
           "source": "email",
           "id": "1a24f96bcee4a026"
+        },
+        {
+          "text": "Hülya, Berxwedan Bayram (Rhinoplasty, Dr. Ayberk Akçay) konuşmasında seni etiketledi; aynı gün €50 kapora ödemesi geldi: HubSpot'ta mention'a bak, yanıtla",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Berxwedan Bayram / Hülya",
+          "amount": "€50",
+          "due": "10 Ara",
+          "due_date": "2026-12-10",
+          "owner": "Ahmet",
+          "source": "email",
+          "id": "1a25b8319d59bb65"
         }
       ],
       "summary": "Poko Rongo (hastane/fiyat farkı) ve Vanessa King etiketleri açık; Sonia, William Morris ve Ekim'den gecikmiş işler duruyor",
@@ -5312,7 +5328,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 07:03",
+  "updated": "2026-12-10 07:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10164,7 +10180,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-09",
+  "meetings_date": "2026-12-10",
   "directory": [
     {
       "id": "g5cmcp",
