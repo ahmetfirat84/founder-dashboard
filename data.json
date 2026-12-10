@@ -2422,6 +2422,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "İstanbul Cerrahi (Ebru Yıldız): 10.10.2026 tarihli hasta enjeksiyon ücreti ₺693,10 için ödeme talebi; Nurcan Hanım daha önce bilgi vermişti. (kaynak: E-posta (10 Ara 14:22): Ebru Yıldız · New Me  bakiye hkk.)",
+          "at": "2026-12-10 14:22"
+        },
+        {
           "text": "İş Bankası kredi kartı: gecikmedeki borç 60 aya kadar yapılandırılabilir (İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma veya 0 850 724 04 04); yasal takip riski için yapılandırma değerlendirilmeli. (kaynak: E-posta (10 Ara 11:54): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
           "at": "2026-12-10 11:55"
         },
@@ -2536,10 +2540,6 @@
         {
           "text": "Paraşüt banka bildirimi (3 Ara 2026, İş Bankası): 6.000 TL giriş (Yeniben Elektronik FAST) ve 6.000 TL çıkış (İşCep kredi kartı borç ödemesi). Paraşüt'te 2 eşleşmemiş işlem var, eşleştirilmeli. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:27"
-        },
-        {
-          "text": "3 Aralık 2026 Garanti hesabından Yeniben Elektronik'e ₺61.491,63 banka çıkışı Paraşüt'e aktarıldı; Paraşüt'te 1 işlem eşleşmemiş, eşleştirme gerekiyor. (kaynak: E-posta (4 Ara 08:23): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-04 08:24"
         }
       ],
       "drawer": [
@@ -5329,7 +5329,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 13:43",
+  "updated": "2026-12-10 14:22",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5347,7 +5347,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e4d5686985d15",
     "1a1e607d178cf102",
     "1a1e733e3459e343",
     "1a1e7943623783f1",
@@ -5646,7 +5645,8 @@
     "1a25f29b4d2a94e2",
     "1a25f4b104308d29",
     "1a25f62747866d7b",
-    "1a25f8c3daaa7333"
+    "1a25f8c3daaa7333",
+    "1a25fb078d3a3b9c"
   ],
   "feed_order": [
     "qt5dom",
