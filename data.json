@@ -2422,6 +2422,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "İş Bankası kredi kartı: gecikmedeki borç 60 aya kadar yapılandırılabilir (İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma veya 0 850 724 04 04); yasal takip riski için yapılandırma değerlendirilmeli. (kaynak: E-posta (10 Ara 11:54): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
+          "at": "2026-12-10 11:55"
+        },
+        {
           "text": "Paraşüt API kimlik doğrulama değişikliği: mevcut API istemcileri için DevHub'dan başvuru 10 Aralık 2026 son gün; yapılmazsa bağlantılar 31 Aralık'a kadar kapatılır. Kendi hesabı için DevHub > API Başvuru > Paraşüt Kullanıcısıyım adımı, ticari kullanım için İş Ortağı başvurusu. (kaynak: E-posta (9 Ara 17:23): Paraşüt · [ÖNEMLİ HATIRLATMA] Paraşüt API Kimlik Doğrulam)",
           "at": "2026-12-09 17:23"
         },
@@ -2535,10 +2539,6 @@
         },
         {
           "text": "3 Aralık 2026 Garanti hesabından Yeniben Elektronik'e ₺61.491,63 banka çıkışı Paraşüt'e aktarıldı; Paraşüt'te 1 işlem eşleşmemiş, eşleştirme gerekiyor. (kaynak: E-posta (4 Ara 08:23): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-04 08:24"
-        },
-        {
-          "text": "3 Aralık 2026: Garanti hesabından ₺61.491,63 çıkış (CEP ŞUBE-HVL, alıcı YENİBEN ELEKTRO). Paraşüt'te eşleşmemiş; hangi ödemeye ait olduğu kontrol edilecek. (kaynak: E-posta (4 Ara 08:23): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-04 08:24"
         }
       ],
@@ -5329,7 +5329,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 10:03",
+  "updated": "2026-12-10 11:55",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5347,7 +5347,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e3dc4210b7432",
     "1a1e3e725025b985",
     "1a1e3f2c2f08b272",
     "1a1e45fce9d7cf65",
@@ -5646,7 +5645,8 @@
     "1a25e1e7ce2511bc",
     "1a25e2b2379fe6ff",
     "1a25e72b18e1e06a",
-    "1a25ec371230c992"
+    "1a25ec371230c992",
+    "1a25f29b4d2a94e2"
   ],
   "feed_order": [
     "qt5dom",
