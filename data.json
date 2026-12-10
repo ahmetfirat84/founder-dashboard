@@ -1566,6 +1566,21 @@
       "due_date": "2026-12-07",
       "title": "Turkcell",
       "note": "İş Bankası talimatlı Turkcell faturası (5345932451, ₺642) bakiye yetersizliğinden ödenemedi; son ödeme 07.12.2026."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "",
+      "party": "İstanbul Cerrahi",
+      "amount": "",
+      "due": "bu hafta",
+      "uid": "u4zddj",
+      "source": "mail-gelen",
+      "origin": "E-posta (10 Ara 14:25): Finance New Me · Re: New Me bakiye hkk.",
+      "wamid": "1a25fb36950fd674",
+      "mail_thread": "1a25fb078d3a3b9c",
+      "urgency": "orange",
+      "title": "İstanbul Cerrahi",
+      "note": "İstanbul Cerrahi (Ebru Yıldız) bakiye yazışması: fatura kesilmesi ve bu hafta ödeme planına alınması talep edildi; tutar mailde yok, teyit edilmeli."
     }
   ],
   "departments": [
@@ -5329,7 +5344,7 @@
       ]
     }
   ],
-  "updated": "2026-12-10 14:22",
+  "updated": "2026-12-10 14:25",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5347,7 +5362,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1e607d178cf102",
     "1a1e733e3459e343",
     "1a1e7943623783f1",
     "1a1e81ace8f191b3",
@@ -5646,7 +5660,8 @@
     "1a25f4b104308d29",
     "1a25f62747866d7b",
     "1a25f8c3daaa7333",
-    "1a25fb078d3a3b9c"
+    "1a25fb078d3a3b9c",
+    "1a25fb36950fd674"
   ],
   "feed_order": [
     "qt5dom",
