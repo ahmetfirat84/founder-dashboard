@@ -3939,7 +3939,9 @@
           "due_date": "2026-12-10",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a25b8319d59bb65"
+          "id": "1a25b8319d59bb65",
+          "uid": "4ig1h4",
+          "note": "YENİ MAİL 11.12 21:37 (11 Ara 21:37 · Hülya Alkan · Invitation: Berxwedan Bayram_Geliş_AJet VF34_Sabiha Gökçen →): 17 Ara 19:05 AJet VF34 iniş, Sabiha Gökçen → İstanbul Cerrahi transferi; 18 Ara rinoplasti (Dr. Ayberk Akçay)."
         },
         {
           "text": "Hülya'nın 2. mention'ı (Berxwedan Bayram, Rhinoplasty): kapora sonrası giden otomatik mail ayrıntılı medikal formu (Gastric Sleeve formu) istiyor gibi; rinoplasti için doğru form/WF'yi kontrol et, Hülya'ya dön",
@@ -4219,7 +4221,7 @@
       "name": "ECEM",
       "area": "Operasyon & HR",
       "status": "red",
-      "updated": "2026-12-07 07:11",
+      "updated": "2026-12-11 21:37",
       "items": [
         {
           "text": "Payten e-ticaret sanal POS başvurusu (OP-432968) yazışması: son yanıt Payten'den, cevap bekliyor",
@@ -4313,6 +4315,22 @@
           "uid": "td_6j7fmqVvC4X94349",
           "source": "todoist",
           "plan_date": "2026-12-07"
+        },
+        {
+          "action_type": "Toplantı",
+          "category": "Hasta transfer",
+          "party": "Berxwedan Bayram",
+          "amount": "",
+          "due": "17 Ara 19:05",
+          "uid": "qpqlri",
+          "source": "mail-gelen",
+          "origin": "E-posta (11 Ara 21:37): Hülya Alkan · Invitation: Berxwedan Bayram_Geliş_AJet VF34_Sabiha Gökçen →",
+          "wamid": "1a266653de326421",
+          "mail_thread": "1a266653de326421",
+          "plan_date": "2026-12-17",
+          "due_date": "2026-12-17",
+          "text": "Berxwedan Bayram transfer: SAW 19:05 iniş (AJet VF34) → İstanbul Cerrahi, direkt yatış; 18 Ara rinoplasti. Organizatör Hülya Alkan.",
+          "owner": ""
         }
       ],
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
@@ -5442,7 +5460,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 18:31",
+  "updated": "2026-12-11 21:37",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5460,7 +5478,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ebf27ef8b0a31",
     "1a1ed572ffc13e16",
     "1a1edb304426bed6",
     "1a1ee0a2d28dfaec",
@@ -5759,7 +5776,8 @@
     "1a264d9e02037ee9",
     "1a264fac82edbb6e",
     "1a2656ea4cbfbd40",
-    "1a265bae4943b26e"
+    "1a265bae4943b26e",
+    "1a266653de326421"
   ],
   "feed_order": [
     "qt5dom",
