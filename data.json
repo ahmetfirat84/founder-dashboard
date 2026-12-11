@@ -3222,6 +3222,10 @@
       "summary": "HİB aidatı ₺74.912,04 (Ekim sonu), IC Hospital imzası, periyodik DYS/Paraşüt işleri",
       "notes": [
         {
+          "text": "HİB e-postası (11 Ara): Uluslararası Sağlık Turisti Ulaşım Desteği başvurularında pasaport kimlik/giriş damgası sayfaları veya pasaport no-ad-soyad ile otel kaydı eksiksiz eklenmeli. Gönderen alan adı hibhaber.org, resmi HİB adresi hib.org.tr: teyit edilmeli. (kaynak: E-posta (11 Ara 17:07): Hizmet İhracatçıları Birliği Genel Sekre · Uluslararası )",
+          "at": "2026-12-11 17:08"
+        },
+        {
           "text": "HİB bilgilendirmesi (20 Kas): sosyal medya tanıtım filmleri (Reels vb.) takvim yılında en fazla 10 adet, video başına 20.000 TL'lik kısmı destek kapsamında. Gönderen domain (hibhaber.org) ile imza (hib.org.tr) farklı, teyit edilmeli. (kaynak: E-posta (20 Kas 16:02): Hizmet İhracatçıları Birliği Genel Sekre · Tanıtım Filmi)",
           "at": "2026-11-20 16:05"
         },
@@ -5421,7 +5425,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 15:01",
+  "updated": "2026-12-11 17:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5439,7 +5443,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ebb33ee5f59c0",
     "1a1ebbb4fef0e9c2",
     "1a1ebf27ef8b0a31",
     "1a1ed572ffc13e16",
@@ -5738,7 +5741,8 @@
     "1a264a4aa2bed7b3",
     "1a264c1d5122c62b",
     "1a264d9e02037ee9",
-    "1a264fac82edbb6e"
+    "1a264fac82edbb6e",
+    "1a2656ea4cbfbd40"
   ],
   "feed_order": [
     "qt5dom",
