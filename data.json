@@ -5129,7 +5129,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "EnskAI demo günü bekliyor; şahsi yapılacaklar",
-      "updated": "2026-12-07 07:11",
+      "updated": "2026-12-11 18:31",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -5359,6 +5359,23 @@
           "uid": "td_6j7fq6RXx4mJvM5h",
           "source": "todoist",
           "plan_date": "2026-12-07"
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "Güvenlik",
+          "party": "Facebook",
+          "amount": "",
+          "due": "hemen kontrol",
+          "uid": "am6n3v",
+          "source": "mail-gelen",
+          "origin": "E-posta (11 Ara 18:31): Facebook · Did you just log in near Istanbul on a new device?",
+          "wamid": "1a265bae4943b26e",
+          "mail_thread": "1a265bae4943b26e",
+          "imp": "high",
+          "plan_date": "2026-12-11",
+          "urgency": "orange",
+          "text": "Facebook güvenlik uyarısı: İstanbul yakınından yeni cihazdan (Chrome/macOS) giriş. 'Bu ben değildim' ise şifreyi değiştir ve oturumları kapat.",
+          "owner": ""
         }
       ],
       "notes": [
@@ -5425,7 +5442,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 17:08",
+  "updated": "2026-12-11 18:31",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5443,7 +5460,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ebbb4fef0e9c2",
     "1a1ebf27ef8b0a31",
     "1a1ed572ffc13e16",
     "1a1edb304426bed6",
@@ -5742,7 +5758,8 @@
     "1a264c1d5122c62b",
     "1a264d9e02037ee9",
     "1a264fac82edbb6e",
-    "1a2656ea4cbfbd40"
+    "1a2656ea4cbfbd40",
+    "1a265bae4943b26e"
   ],
   "feed_order": [
     "qt5dom",
