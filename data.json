@@ -4337,6 +4337,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "Jealana Heather-Lotomau (Gastric Sleeve, Prof. Dr. Toygar Toydemir): 21 Ara Orya (1 gece), 22 Ara 07:00-13:00 ameliyat (İstanbul Cerrahi), 3 gece hastane, 25-27 Ara Orya (2 ekstra gece, €150 hastanın kendi ödemesi), 27 Ara 16:05 dönüş (EK0124). Ödeme tamam, nakit alınacak yok. (kaynak: E-posta (12 Ara 00:37): Hülya Alkan · Invitation: Jealana Heather-Lotomau_Gastri)",
+          "at": "2026-12-12 00:37"
+        },
+        {
           "text": "Selin Sezgin '& New Me_Weekly' (7 Ara 2026, 12:45-13:45) davetini kabul etti. (kaynak: E-posta (7 Ara 12:20): Selin Sezgin · Accepted: & New Me_Weekly @ Mon Dec 7, 202)",
           "at": "2026-12-07 12:21"
         },
@@ -5461,7 +5465,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 21:44",
+  "updated": "2026-12-12 00:37",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5479,7 +5483,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ee0a2d28dfaec",
     "1a1ee4092a3afb00",
     "1a1ee5b1c6ffa909",
     "1a1ee71044c11c94",
@@ -5778,7 +5781,8 @@
     "1a265bae4943b26e",
     "1a266653de326421",
     "1a26664b62f83a1c",
-    "1a2666bb0a5663c4"
+    "1a2666bb0a5663c4",
+    "1a26709f53b3d66b"
   ],
   "feed_order": [
     "qt5dom",
