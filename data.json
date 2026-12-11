@@ -5421,7 +5421,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 13:27",
+  "updated": "2026-12-11 13:59",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5439,7 +5439,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ea2d3a064681c",
     "1a1ea3ce55670301",
     "1a1ea62f945637f0",
     "1a1ebb33ee5f59c0",
@@ -5738,7 +5737,8 @@
     "1a26399455c042e3",
     "1a263fbad33b5429",
     "1a2645cd19f61328",
-    "1a264a4aa2bed7b3"
+    "1a264a4aa2bed7b3",
+    "1a264c1d5122c62b"
   ],
   "feed_order": [
     "qt5dom",
@@ -10386,6 +10386,63 @@
   ],
   "meeting_notes": [
     {
+      "id": "np74mn",
+      "title": "& New Me_Daily",
+      "date": "2026-12-11",
+      "summary": "Toplantıda hasta operasyonlarının hızlandırılması, yakın satışların kapatılması ve fiyat/komisyon belirsizlikleri ele alındı. Uzun vadede doktor, hasta ve tedavi seçeneklerini buluşturan bir marketplace modeli hedefleniyor. Tayland ve Meksika başta olmak üzere yeni pazarlara açılma ve yatırımcılara net bir iş modeli sunma öncelikli.",
+      "thread": "1a264c1d5122c62b",
+      "actions": [
+        {
+          "id": "ibpaf1",
+          "text": "Lucia dahil yaklaşan hastalara ulaşılacak, depozitolar kategorize edilecek ve hazırlıkları tamamlanacak.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Lucia",
+          "status": "proposed"
+        },
+        {
+          "id": "eidorc",
+          "text": "Önceki hastalara ulaşılarak ameliyat olup olmadıkları ve tercih ettikleri doktor öğrenilecek, bilgiler sisteme kaydedilecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "7hod2v",
+          "text": "BHT fiyatının yaklaşık %20 hastane komisyonunu içerip içermediği hastaneyle teyit edilecek.",
+          "dep": "zeynep",
+          "owner": "",
+          "party": "Hastane",
+          "status": "proposed"
+        },
+        {
+          "id": "efv5wn",
+          "text": "Tarihi kesinleşen ameliyat, konsültasyon ve hasta gelişleri takvimlere işlenecek; otel, transfer, sözleşme ve Almanca belgeler eksiksiz hazırlanacak.",
+          "dep": "ecem",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "00nrs2",
+          "text": "Web sitelerinde SSS alanları akordeon yapısına çevrilecek, yönlendirme işaretleri görünür yapılacak, fotoğraflar yenilenecek, fiyat ve doktor bilgileri güncellenecek.",
+          "dep": "ilksen",
+          "owner": "",
+          "party": "",
+          "status": "proposed"
+        },
+        {
+          "id": "kpn99n",
+          "text": "Yatırımcı sunumu güncel verilerle yenilenecek ve iş modeli daha net aktarılacak.",
+          "dep": "erkin",
+          "owner": "",
+          "party": "Yatırımcılar",
+          "status": "proposed"
+        }
+      ]
+    },
+    {
       "id": "pd87yz",
       "title": "&NewMe Yatırımcı Toplantısı",
       "date": "2026-12-10",
@@ -11405,63 +11462,6 @@
           "dep": "erkin",
           "owner": "",
           "party": "Yatırımcılar",
-          "status": "proposed"
-        }
-      ]
-    },
-    {
-      "id": "fu7hq3",
-      "title": "Ahmet <> Selin 1:1",
-      "date": "2026-10-30",
-      "summary": "Hasta ilaç ve oda koordinasyonundaki teslimat sorunları, yaklaşan ödemeler, AI ve marketplace leadlerinin yönetimi ile operasyonların dijitalleştirilmesi konuşuldu. Yeni yıl öncesi fiyat artışına karşı depozito veya parçalı ödeme seçeneğinin adaylara anlatılması planlandı. Ajanta ve marketplace modellerinin ayrıştırılması ile sayfaların düzeltilmesi hedefleniyor.",
-      "thread": "1a18cdc1be31cf17",
-      "actions": [
-        {
-          "id": "gzkm7m",
-          "text": "Yeni yıl öncesi fiyat artışı için depozito veya parçalı ödeme ile mevcut fiyatın korunabileceği seçeneğini adaylara anlatmak.",
-          "dep": "zeynep",
-          "owner": "Selin",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "ua66w6",
-          "text": "Antikoagülan enjeksiyon kutusunu iki hastaya ayırıp ayrı poşetletmek ve bu uygulamayı eczaneden talep etmek.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "Eczane",
-          "status": "proposed"
-        },
-        {
-          "id": "ihjsp0",
-          "text": "İlaç tesliminden önce hastanın güncel odasını yeniden doğrulayan bir adımı sürece eklemek.",
-          "dep": "ecem",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "z04oky",
-          "text": "Ajanta ve marketplace iş modellerini platformda, marka görünümünde ve reklam mesajlarında ayrıştırmak.",
-          "dep": "ilksen",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "652t7t",
-          "text": "Diğer sayfaları ve sosyal medya profillerini müşteri gözüyle inceleyip eksik görselleri ve güncelliğini yitirmiş içerikleri düzeltmek.",
-          "dep": "ilksen",
-          "owner": "",
-          "party": "",
-          "status": "proposed"
-        },
-        {
-          "id": "9s8yg4",
-          "text": "Yanıt vermeyen ücretsiz reklam leadlerini e-posta sonrasında telefon aramasıyla takip etmek.",
-          "dep": "zeynep",
-          "owner": "Selin",
-          "party": "",
           "status": "proposed"
         }
       ]
