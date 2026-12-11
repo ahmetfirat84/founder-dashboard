@@ -3304,7 +3304,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-05 04:18",
+      "updated": "2026-12-11 13:27",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3569,6 +3569,21 @@
           "imp": "low",
           "due_date": "2026-12-16",
           "text": "Manychat ToS, DPA ve Gizlilik güncellemesi 16 Aralık'ta yürürlüğe giriyor; kullanmaya devam etmek kabul sayılır. AI özellikleri verisinin OpenAI/Azure ile paylaşımı dahil gözden geçirilmeli.",
+          "owner": ""
+        },
+        {
+          "action_type": "Belge",
+          "category": "Veri gizliliği",
+          "party": "Google Workspace",
+          "amount": "",
+          "due": "12 Oca 2027",
+          "uid": "xodsl3",
+          "source": "mail-gelen",
+          "origin": "E-posta (11 Ara 13:27): The Google Workspace Team · [Action Advised] Update privacy setting for Google Search se",
+          "wamid": "1a264a4aa2bed7b3",
+          "mail_thread": "1a264a4aa2bed7b3",
+          "due_date": "2027-01-12",
+          "text": "Google Admin > Additional Services > Search & Assistant: Search services generative AI model training ayarını OFF/ON olarak karar verip kaydet (12 Oca 2027'den önce).",
           "owner": ""
         }
       ],
@@ -5406,7 +5421,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 12:09",
+  "updated": "2026-12-11 13:27",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5424,7 +5439,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ea2be259267fa",
     "1a1ea2d3a064681c",
     "1a1ea3ce55670301",
     "1a1ea62f945637f0",
@@ -5723,7 +5737,8 @@
     "1a261f9d4f8eda06",
     "1a26399455c042e3",
     "1a263fbad33b5429",
-    "1a2645cd19f61328"
+    "1a2645cd19f61328",
+    "1a264a4aa2bed7b3"
   ],
   "feed_order": [
     "qt5dom",
