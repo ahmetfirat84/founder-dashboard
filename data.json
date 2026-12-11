@@ -4998,6 +4998,10 @@
       ],
       "notes": [
         {
+          "text": "Seznam.cz DMARC raporu (andnewme.com, 11 Ara 2026): otomatik teknik bildirim, aksiyon gerekmez. (kaynak: E-posta (11 Ara 15:01): Seznam.cz · Report Domain: andnewme.com Submitter: sezna)",
+          "at": "2026-12-11 15:01"
+        },
+        {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' 10 Ara 13:53 – 11 Ara 13:10 arasında 10 kez 'sunucu hatası' verdi; mail-to-dashboard otomasyonu bu süre boyunca çalışmamış olabilir, script'i kontrol et ve tetikleyiciyi yeniden çalıştır. (kaynak: E-posta (11 Ara 14:25): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-12-11 14:26"
         },
@@ -5112,10 +5116,6 @@
         {
           "text": "Zümrüt Parfümeri siparişi TS16117717 kargoya verildi (Yurtiçi, kargo no henüz yok), toplam ₺7.437, fatura Yeniben Elektronik adına kesilecek. (kaynak: E-posta (16 Kas 13:10): zumrutparfumeri · Siparişiniz kargoya verilmiştir. Fatur)",
           "at": "2026-11-16 13:11"
-        },
-        {
-          "text": "YourBusinessNumber'dan İngiltere WhatsApp Business numarası satın alındı (+447418633214). Mailde tutar ve yenileme tarihi yok; ücret ve abonelik durumu kontrol edilmeli. (kaynak: E-posta (15 Kas 21:21): hello@yourbusinessnumber.com · YourBusinessNumber Order )",
-          "at": "2026-11-15 21:22"
         }
       ]
     },
@@ -5421,7 +5421,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 14:26",
+  "updated": "2026-12-11 15:01",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5439,7 +5439,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ea62f945637f0",
     "1a1ebb33ee5f59c0",
     "1a1ebbb4fef0e9c2",
     "1a1ebf27ef8b0a31",
@@ -5738,7 +5737,8 @@
     "1a2645cd19f61328",
     "1a264a4aa2bed7b3",
     "1a264c1d5122c62b",
-    "1a264d9e02037ee9"
+    "1a264d9e02037ee9",
+    "1a264fac82edbb6e"
   ],
   "feed_order": [
     "qt5dom",
