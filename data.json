@@ -4331,7 +4331,7 @@
           "due_date": "2026-12-17",
           "text": "Berxwedan Bayram transfer: SAW 19:05 iniş (AJet VF34) → İstanbul Cerrahi, direkt yatış; 18 Ara rinoplasti. Organizatör Hülya Alkan.",
           "owner": "",
-          "note": "YENİ MAİL 11.12 21:37 (11 Ara 21:36 · Hülya Alkan · Invitation: Berxwedan Bayram_Dr. Ayberk Akçay_Rhinoplasty_Is): Takvim daveti: rinoplasti 18 Ara 07:00–13:00 (Dr. Ayberk Akçay, İstanbul Cerrahi); 19–24 Ara Orya Hotel; 24 Ara atel çıkışı + transfer; kalan €3.045 varışta nakit."
+          "note": "YENİ MAİL 11.12 21:37 (11 Ara 21:36 · Hülya Alkan · Invitation: Berxwedan Bayram_Dr. Ayberk Akçay_Rhinoplasty_Is): Takvim daveti: rinoplasti 18 Ara 07:00–13:00 (Dr. Ayberk Akçay, İstanbul Cerrahi); 19–24 Ara Orya Hotel; 24 Ara atel çıkışı + transfer; kalan €3.045 varışta nakit. YENİ MAİL 11.12 21:44 (11 Ara 21:44 · Hülya Alkan · Canceled event: Berxwedan Bayram_Geliş_AJet VF34_Sabiha Gökç): Hülya 11 Ara'da 17 Ara 19:05 SAW → İstanbul Cerrahi transfer etkinliğini iptal etti (takvimden kaldırıldı)."
         }
       ],
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
@@ -5461,7 +5461,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 21:37",
+  "updated": "2026-12-11 21:44",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5479,7 +5479,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1edb304426bed6",
     "1a1ee0a2d28dfaec",
     "1a1ee4092a3afb00",
     "1a1ee5b1c6ffa909",
@@ -5778,7 +5777,8 @@
     "1a2656ea4cbfbd40",
     "1a265bae4943b26e",
     "1a266653de326421",
-    "1a26664b62f83a1c"
+    "1a26664b62f83a1c",
+    "1a2666bb0a5663c4"
   ],
   "feed_order": [
     "qt5dom",
