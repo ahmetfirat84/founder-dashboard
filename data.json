@@ -4998,6 +4998,10 @@
       ],
       "notes": [
         {
+          "text": "Google Apps Script 'asistan-mail-to-dashboard' 10 Ara 13:53 – 11 Ara 13:10 arasında 10 kez 'sunucu hatası' verdi; mail-to-dashboard otomasyonu bu süre boyunca çalışmamış olabilir, script'i kontrol et ve tetikleyiciyi yeniden çalıştır. (kaynak: E-posta (11 Ara 14:25): noreply-apps-scripts-notifications@googl · Summary of fa)",
+          "at": "2026-12-11 14:26"
+        },
+        {
           "text": "Link cüzdanındaki Mastercard Gold •••• 9016 kartının süresi doldu (10 Ara). Bu kartla kayıtlı bir ödeme/abonelik varsa yeni kartı güncelle. (kaynak: E-posta (10 Ara 13:42): Link · Your saved card has expired)",
           "at": "2026-12-10 13:43"
         },
@@ -5112,10 +5116,6 @@
         {
           "text": "YourBusinessNumber'dan İngiltere WhatsApp Business numarası satın alındı (+447418633214). Mailde tutar ve yenileme tarihi yok; ücret ve abonelik durumu kontrol edilmeli. (kaynak: E-posta (15 Kas 21:21): hello@yourbusinessnumber.com · YourBusinessNumber Order )",
           "at": "2026-11-15 21:22"
-        },
-        {
-          "text": "Microsoft DMARC aggregate raporu (andnewme.com, 13 Kasım 2026, Report-ID 546a202b071b41dc9bca4d4d78364c37): otomatik teknik rapor, aksiyon gerektirmiyor. (kaynak: E-posta (15 Kas 07:04): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
-          "at": "2026-11-15 07:04"
         }
       ]
     },
@@ -5421,7 +5421,7 @@
       ]
     }
   ],
-  "updated": "2026-12-11 13:59",
+  "updated": "2026-12-11 14:26",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5439,7 +5439,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ea3ce55670301",
     "1a1ea62f945637f0",
     "1a1ebb33ee5f59c0",
     "1a1ebbb4fef0e9c2",
@@ -5738,7 +5737,8 @@
     "1a263fbad33b5429",
     "1a2645cd19f61328",
     "1a264a4aa2bed7b3",
-    "1a264c1d5122c62b"
+    "1a264c1d5122c62b",
+    "1a264d9e02037ee9"
   ],
   "feed_order": [
     "qt5dom",
