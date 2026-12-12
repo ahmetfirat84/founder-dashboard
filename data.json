@@ -1282,7 +1282,7 @@
       "amount_try": 199.99,
       "due_date": "2026-12-27",
       "title": "Apple",
-      "note": "Apple App Store aylık abonelik (buluvahide), 27 Kas faturası ₺199,99 (KDV dahil). Yenileme 27 Aralık; istemiyorsan iptal et."
+      "note": "Apple App Store aylık abonelik (buluvahide), 27 Kas faturası ₺199,99 (KDV dahil). Yenileme 27 Aralık; istemiyorsan iptal et. YENİ MAİL 12.12 06:15 (12 Ara 06:14 · Apple · Aboneliğinizin süresi doluyor): Apple bildirimi (12 Ara): abonelik 27 Aralık 2026'da sona eriyor, ₺199,99."
     },
     {
       "action_type": "Ödeme",
@@ -5465,7 +5465,7 @@
       ]
     }
   ],
-  "updated": "2026-12-12 00:37",
+  "updated": "2026-12-12 06:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5483,7 +5483,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ee4092a3afb00",
     "1a1ee5b1c6ffa909",
     "1a1ee71044c11c94",
     "1a1ee86df3a3948d",
@@ -5782,7 +5781,8 @@
     "1a266653de326421",
     "1a26664b62f83a1c",
     "1a2666bb0a5663c4",
-    "1a26709f53b3d66b"
+    "1a26709f53b3d66b",
+    "1a2683f484c9d1dc"
   ],
   "feed_order": [
     "qt5dom",
