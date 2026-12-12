@@ -5141,7 +5141,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "EnskAI demo günü bekliyor; şahsi yapılacaklar",
-      "updated": "2026-12-11 18:31",
+      "updated": "2026-12-12 12:25",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -5388,6 +5388,21 @@
           "urgency": "orange",
           "text": "Facebook güvenlik uyarısı: İstanbul yakınından yeni cihazdan (Chrome/macOS) giriş. 'Bu ben değildim' ise şifreyi değiştir ve oturumları kapat.",
           "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "Seyahat",
+          "party": "Airbnb (Athens Heart Suites, 13-16 Ara)",
+          "amount": "",
+          "due": "13 Ara check-in öncesi",
+          "uid": "a69wyc",
+          "source": "mail-gelen",
+          "origin": "E-posta (12 Ara 12:24): Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi",
+          "wamid": "1a269917668fab2b",
+          "mail_thread": "1a269917668fab2b",
+          "due_date": "2026-12-13",
+          "text": "Athens Heart Suites host'u pasaport/kimlik bilgisini Airbnb mesajı üzerinden istiyor (Yunanistan kanunu); check-in öncesi gönderilmeli, ayrıca varış saati bildirilmeli.",
+          "owner": ""
         }
       ],
       "notes": [
@@ -5458,7 +5473,7 @@
       ]
     }
   ],
-  "updated": "2026-12-12 12:21",
+  "updated": "2026-12-12 12:25",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5476,7 +5491,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ee86df3a3948d",
     "1a1eeb9d57745c47",
     "1a1eee3087a5fd18",
     "1a1ef003ec542ff9",
@@ -5775,7 +5789,8 @@
     "1a26709f53b3d66b",
     "1a2683f484c9d1dc",
     "1a268bfaee2b784c",
-    "1a2698e44941ca7d"
+    "1a2698e44941ca7d",
+    "1a269917668fab2b"
   ],
   "feed_order": [
     "qt5dom",
