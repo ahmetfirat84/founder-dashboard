@@ -5392,6 +5392,10 @@
       ],
       "notes": [
         {
+          "text": "Athens Airbnb rezervasyonu (HMQQFSQD43): 13-16 Aralık 2026, 2 kişi, Pl. Eleftherias 7, check-in 15:00 sonrası. ₺6.541,50 ödendi (Visa 0333). (kaynak: E-posta (12 Ara 12:20): Airbnb · Confirmed: Your December 13 – 16 trip, here’s y)",
+          "at": "2026-12-12 12:21"
+        },
+        {
           "text": "Apple Hesabı (ahmet@yeniben.com) adı 6 Ara 13:23'te 'Ahmet Fırat'tan 'AHMET FARUK FIRAT'a değişti. Siz yapmadıysanız account.apple.com üzerinden parolayı değiştirin. (kaynak: E-posta (6 Ara 13:23): Apple · Apple Hesabı bilgileriniz güncellendi.)",
           "at": "2026-12-06 13:24"
         },
@@ -5454,7 +5458,7 @@
       ]
     }
   ],
-  "updated": "2026-12-12 08:35",
+  "updated": "2026-12-12 12:21",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5472,7 +5476,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ee71044c11c94",
     "1a1ee86df3a3948d",
     "1a1eeb9d57745c47",
     "1a1eee3087a5fd18",
@@ -5771,7 +5774,8 @@
     "1a2666bb0a5663c4",
     "1a26709f53b3d66b",
     "1a2683f484c9d1dc",
-    "1a268bfaee2b784c"
+    "1a268bfaee2b784c",
+    "1a2698e44941ca7d"
   ],
   "feed_order": [
     "qt5dom",
