@@ -2475,6 +2475,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Doğuş Spor e-faturası ₺14.437,50 (12.12): ablanın şahsi gideri, KDV için şirkete kesiliyor; ücretini kendisi öder, şirket borcu değil, Paraşüt'te şahsi/şirket dışı gider olarak izlenecek. (kaynak: E-posta (12 Ara 17:38): Paraşüt · Yeni bir e-Faturanız var)",
+          "at": "2026-12-12 17:38"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Turkcell Satış A.Ş. 2026-12-11 no SCI2026000050649 ₺8 → https://drive.google.com/file/d/1chmZZs3emhrH8J7IN4gYkoS50YgILaqY/view?usp=drivesdk",
           "at": "2026-12-11 01:02"
         },
@@ -2589,10 +2593,6 @@
         {
           "text": "CPA Türk (Yasemin Hızarcı) Kasım 2026 ücret bordrosunu gönderdi (ekte); kontrol edilecek. (kaynak: E-posta (4 Ara 17:35): Yasemin Hizarci · 2026 KASIM DÖNEMİ ÜCRET BORDROSU)",
           "at": "2026-12-04 17:36"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (3 Ara): Yeniben'den 6.000 TL giriş, aynı tutar İşCep kredi kartı borç ödemesine çıkış; 2 eşleşmemiş işlem Paraşüt'te eşleştirilecek. (kaynak: E-posta (4 Ara 08:26): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-04 08:27"
         }
       ],
       "drawer": [
@@ -5473,7 +5473,7 @@
       ]
     }
   ],
-  "updated": "2026-12-12 14:36",
+  "updated": "2026-12-12 17:38",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5491,7 +5491,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1eee3087a5fd18",
     "1a1ef003ec542ff9",
     "1a1ef01e5d04e70b",
     "1a1ef2e375e53ced",
@@ -5790,7 +5789,8 @@
     "1a268bfaee2b784c",
     "1a2698e44941ca7d",
     "1a269917668fab2b",
-    "1a26a0a4f08558d1"
+    "1a26a0a4f08558d1",
+    "1a26ab0927f71852"
   ],
   "feed_order": [
     "qt5dom",
