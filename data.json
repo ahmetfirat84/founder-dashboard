@@ -4975,7 +4975,7 @@
           "source": "email",
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
-          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli."
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli."
         },
         {
           "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
@@ -5454,7 +5454,7 @@
       ]
     }
   ],
-  "updated": "2026-12-12 07:07",
+  "updated": "2026-12-12 08:35",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5472,7 +5472,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ee5b1c6ffa909",
     "1a1ee71044c11c94",
     "1a1ee86df3a3948d",
     "1a1eeb9d57745c47",
@@ -5771,7 +5770,8 @@
     "1a26664b62f83a1c",
     "1a2666bb0a5663c4",
     "1a26709f53b3d66b",
-    "1a2683f484c9d1dc"
+    "1a2683f484c9d1dc",
+    "1a268bfaee2b784c"
   ],
   "feed_order": [
     "qt5dom",
