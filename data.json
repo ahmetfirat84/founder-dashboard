@@ -5014,6 +5014,10 @@
       ],
       "notes": [
         {
+          "text": "Google Apps Script 'asistan-mail-to-dashboard' betiği 11-12 Aralık arasında tekrar tekrar 'sunucu hatası' verdi; e-posta işleme aksamış olabilir, kontrol edilmeli. (kaynak: E-posta (12 Ara 14:36): noreply-apps-scripts-notifications@googl · Summary of fa)",
+          "at": "2026-12-12 14:36"
+        },
+        {
           "text": "Seznam.cz DMARC raporu (andnewme.com, 11 Ara 2026): otomatik teknik bildirim, aksiyon gerekmez. (kaynak: E-posta (11 Ara 15:01): Seznam.cz · Report Domain: andnewme.com Submitter: sezna)",
           "at": "2026-12-11 15:01"
         },
@@ -5128,10 +5132,6 @@
         {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' tetikleyicisi 16-17 Kasım gecesi hata verdi (Gmail işlem izni + sunucu hataları); mail-to-dashboard akışı kontrol edilmeli. (kaynak: E-posta (17 Kas 04:51): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-11-17 04:52"
-        },
-        {
-          "text": "Zümrüt Parfümeri siparişi TS16117717 kargoya verildi (Yurtiçi, kargo no henüz yok), toplam ₺7.437, fatura Yeniben Elektronik adına kesilecek. (kaynak: E-posta (16 Kas 13:10): zumrutparfumeri · Siparişiniz kargoya verilmiştir. Fatur)",
-          "at": "2026-11-16 13:11"
         }
       ]
     },
@@ -5473,7 +5473,7 @@
       ]
     }
   ],
-  "updated": "2026-12-12 12:25",
+  "updated": "2026-12-12 14:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5491,7 +5491,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1eeb9d57745c47",
     "1a1eee3087a5fd18",
     "1a1ef003ec542ff9",
     "1a1ef01e5d04e70b",
@@ -5790,7 +5789,8 @@
     "1a2683f484c9d1dc",
     "1a268bfaee2b784c",
     "1a2698e44941ca7d",
-    "1a269917668fab2b"
+    "1a269917668fab2b",
+    "1a26a0a4f08558d1"
   ],
   "feed_order": [
     "qt5dom",
