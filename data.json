@@ -5414,7 +5414,7 @@
           "due_date": "2026-12-13",
           "text": "Athens Heart Suites host'u pasaport/kimlik bilgisini Airbnb mesajı üzerinden istiyor (Yunanistan kanunu); check-in öncesi gönderilmeli, ayrıca varış saati bildirilmeli.",
           "owner": "",
-          "note": "YENİ MAİL 13.12 09:05 (13 Ara 09:05 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Check-in 13 Ara 15:00, check-out 16 Ara 11:00; adres Plateia Eleftherias 7 (Psirri), kart ve anahtar resepsiyondan alınıp çıkışta teslim edilecek. YENİ MAİL 13.12 09:50 (13 Ara 09:50 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Airbnb co-host (13 Ara 06:50): oda hazır olunca bildirecekler; check-in 13 Ara 15:00, checkout 16 Ara 11:00. YENİ MAİL 13.12 15:00 (13 Ara 15:00 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Ev sahibi (Aimilios) 13 Ara'da check-in için odanın hazır olduğunu bildirdi; check-in 15:00."
+          "note": "YENİ MAİL 13.12 09:05 (13 Ara 09:05 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Check-in 13 Ara 15:00, check-out 16 Ara 11:00; adres Plateia Eleftherias 7 (Psirri), kart ve anahtar resepsiyondan alınıp çıkışta teslim edilecek. YENİ MAİL 13.12 09:50 (13 Ara 09:50 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Airbnb co-host (13 Ara 06:50): oda hazır olunca bildirecekler; check-in 13 Ara 15:00, checkout 16 Ara 11:00. YENİ MAİL 13.12 15:00 (13 Ara 15:00 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Ev sahibi (Aimilios) 13 Ara'da check-in için odanın hazır olduğunu bildirdi; check-in 15:00. YENİ MAİL 13.12 15:35 (13 Ara 15:34 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Airbnb bildirimi (13 Ara): ev sahibi yardımcısı Aimilios 'We are on our way, thanks' mesajına tepki verdi; rezervasyon 13-16 Ara, check-in 15:00."
         }
       ],
       "notes": [
@@ -5485,7 +5485,7 @@
       ]
     }
   ],
-  "updated": "2026-12-13 15:00",
+  "updated": "2026-12-13 15:35",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5503,7 +5503,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2328cc4008dd",
     "1a1f23299fa964db",
     "1a1f2a9fc4929092",
     "1a1f2b7bc0beb86c",
@@ -5802,7 +5801,8 @@
     "1a26e014f9414cbb",
     "1a26e2a6ce599261",
     "1a26f36288247568",
-    "1a26f4644f8c0da3"
+    "1a26f4644f8c0da3",
+    "1a26f6638df1309e"
   ],
   "feed_order": [
     "qt5dom",
