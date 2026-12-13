@@ -913,7 +913,7 @@
       "amount_try": 249.99,
       "due_date": "2026-11-12",
       "title": "Apple (RaqunAI Premium)",
-      "note": "RaqunAI Premium aboneliği (Apple): 1 hafta deneme 6 Kas, ₺249,99/ay 13 Kas'ta yenileniyor. Karar ver: iptal et veya devam et (12 Kas'a kadar iptal). YENİ MAİL 13.11 10:59 (13 Kas 10:58 · Raqun-AI · Your Raqun-AI free trial ends soon): Deneme 14 Kas 2026'da bitiyor; iptal edilmezse otomatik yenilenip ücret çekilecek."
+      "note": "RaqunAI Premium aboneliği (Apple): 1 hafta deneme 6 Kas, ₺249,99/ay 13 Kas'ta yenileniyor. Karar ver: iptal et veya devam et (12 Kas'a kadar iptal). YENİ MAİL 13.11 10:59 (13 Kas 10:58 · Raqun-AI · Your Raqun-AI free trial ends soon): Deneme 14 Kas 2026'da bitiyor; iptal edilmezse otomatik yenilenip ücret çekilecek. YENİ MAİL 14.12 02:17 (14 Ara 02:16 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 13 Ara 2026: VakıfBank ••3399 kartında limit yetersiz, 249,99 TL Apple işlemi çekilemedi (VakıfBank bildirimi)."
     },
     {
       "action_type": "Ödeme",
@@ -5485,7 +5485,7 @@
       ]
     }
   ],
-  "updated": "2026-12-13 15:35",
+  "updated": "2026-12-14 02:17",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5503,7 +5503,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f23299fa964db",
     "1a1f2a9fc4929092",
     "1a1f2b7bc0beb86c",
     "1a1f2bc037729d71",
@@ -5802,7 +5801,8 @@
     "1a26e2a6ce599261",
     "1a26f36288247568",
     "1a26f4644f8c0da3",
-    "1a26f6638df1309e"
+    "1a26f6638df1309e",
+    "1a271b12585cbf51"
   ],
   "feed_order": [
     "qt5dom",
