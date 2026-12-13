@@ -5402,7 +5402,8 @@
           "mail_thread": "1a269917668fab2b",
           "due_date": "2026-12-13",
           "text": "Athens Heart Suites host'u pasaport/kimlik bilgisini Airbnb mesajı üzerinden istiyor (Yunanistan kanunu); check-in öncesi gönderilmeli, ayrıca varış saati bildirilmeli.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 13.12 09:05 (13 Ara 09:05 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Check-in 13 Ara 15:00, check-out 16 Ara 11:00; adres Plateia Eleftherias 7 (Psirri), kart ve anahtar resepsiyondan alınıp çıkışta teslim edilecek."
         }
       ],
       "notes": [
@@ -5473,7 +5474,7 @@
       ]
     }
   ],
-  "updated": "2026-12-13 08:35",
+  "updated": "2026-12-13 09:05",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5491,7 +5492,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1ef01e5d04e70b",
     "1a1ef2e375e53ced",
     "1a1efa7b0d078a2b",
     "1a1f08c597f08fc5",
@@ -5790,7 +5790,8 @@
     "1a269917668fab2b",
     "1a26a0a4f08558d1",
     "1a26ab0927f71852",
-    "1a26de61a1414f73"
+    "1a26de61a1414f73",
+    "1a26e014f9414cbb"
   ],
   "feed_order": [
     "qt5dom",
