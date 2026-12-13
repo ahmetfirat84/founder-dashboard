@@ -5025,6 +5025,10 @@
       ],
       "notes": [
         {
+          "text": "asistan-mail-to-dashboard Apps Script 12-13 Aralık arasında 9 kez sunucu hatasıyla başarısız oldu; e-posta takibi aksamış olabilir. (kaynak: E-posta (13 Ara 14:42): noreply-apps-scripts-notifications@googl · Summary of fa)",
+          "at": "2026-12-13 14:43"
+        },
+        {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' betiği 11-12 Aralık arasında tekrar tekrar 'sunucu hatası' verdi; e-posta işleme aksamış olabilir, kontrol edilmeli. (kaynak: E-posta (12 Ara 14:36): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-12-12 14:36"
         },
@@ -5139,10 +5143,6 @@
         {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' 18-19 Kasım'da 5 kez sunucu hatasıyla başarısız oldu; e-posta aktarımı etkilenmiş olabilir, kontrol edilmeli. (kaynak: E-posta (19 Kas 10:31): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-11-19 10:32"
-        },
-        {
-          "text": "Google Apps Script 'asistan-mail-to-dashboard' tetikleyicisi 16-17 Kasım gecesi hata verdi (Gmail işlem izni + sunucu hataları); mail-to-dashboard akışı kontrol edilmeli. (kaynak: E-posta (17 Kas 04:51): noreply-apps-scripts-notifications@googl · Summary of fa)",
-          "at": "2026-11-17 04:52"
         }
       ]
     },
@@ -5485,7 +5485,7 @@
       ]
     }
   ],
-  "updated": "2026-12-13 13:05",
+  "updated": "2026-12-13 14:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5503,7 +5503,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1efa7b0d078a2b",
     "1a1f08c597f08fc5",
     "1a1f2328cc4008dd",
     "1a1f23299fa964db",
@@ -5802,7 +5801,8 @@
     "1a26ab0927f71852",
     "1a26de61a1414f73",
     "1a26e014f9414cbb",
-    "1a26e2a6ce599261"
+    "1a26e2a6ce599261",
+    "1a26f36288247568"
   ],
   "feed_order": [
     "qt5dom",
