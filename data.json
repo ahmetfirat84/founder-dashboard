@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,14 +8,9 @@
   ],
   "meetings": [
     {
-      "time": "08:00",
-      "title": "Atina",
-      "note": "Cemre Yamaner · Google Meet; 16.12'ye kadar Atina seyahati"
-    },
-    {
-      "time": "19:00",
-      "title": "⚽ Fenerbahçe - Trabzonspor",
-      "note": "Maç"
+      "time": "12:30",
+      "title": "& New Me_Weekly",
+      "note": "Hülya, Selin, Cemre · Google Meet"
     }
   ],
   "cash_alerts": [
@@ -5485,7 +5480,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 08:36",
+  "updated": "2026-12-14 07:40",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10337,7 +10332,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-13",
+  "meetings_date": "2026-12-14",
   "directory": [
     {
       "id": "g5cmcp",
