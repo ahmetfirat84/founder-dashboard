@@ -5048,6 +5048,10 @@
       ],
       "notes": [
         {
+          "text": "Apple: YouTube Premium (aylık) ₺159,99 ödeme yönteminde sorun var, güncellenmezse abonelik durabilir (14 Ara 2026 bildirimi). (kaynak: E-posta (15 Ara 02:14): Apple · Abonelik Faturalandırma Sorunu)",
+          "at": "2026-12-15 02:15"
+        },
+        {
           "text": "Cloudflare (ahmet@yeniben.com): 14 Ara 16:14 UTC, Atina yakınından yeni IP ile giriş bildirimi (Mac/Chrome). Hesap güvenliği kontrolü için not. (kaynak: E-posta (14 Ara 19:14): Cloudflare · [Alert] New login from a different IP addre)",
           "at": "2026-12-14 19:15"
         },
@@ -5162,10 +5166,6 @@
         {
           "text": "DMARC aggregate raporu (andnewme.com, 20-21 Kas 2026, Microsoft): rutin teknik rapor, aksiyon gerekmiyor. (kaynak: E-posta (22 Kas 07:04): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
           "at": "2026-11-22 07:05"
-        },
-        {
-          "text": "Microsoft DMARC aggregate raporu (yeniben.com, 18-19 Kas 2026 e-postaları); teknik izleme bilgisi, aksiyon gerektirmiyor. (kaynak: E-posta (20 Kas 14:38): DMARC Aggregate Report · Report Domain: yeniben.com Subm)",
-          "at": "2026-11-20 14:39"
         }
       ]
     },
@@ -5508,7 +5508,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 19:15",
+  "updated": "2026-12-15 02:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5526,7 +5526,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f40e028699b8f",
     "1a1f43db6d9d4c63",
     "1a1f444d150476dc",
     "1a1f4451603bde13",
@@ -5825,7 +5824,8 @@
     "1a2742b783910104",
     "1a274bf65195cd93",
     "1a27509493cf63a9",
-    "1a27555e511c861e"
+    "1a27555e511c861e",
+    "1a276d657ddbcfbb"
   ],
   "feed_order": [
     "qt5dom",
