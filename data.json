@@ -4348,6 +4348,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "Sam Hawke gastric sleeve: 11 Oca 2027 07:00-13:00 (İstanbul Cerrahi, Prof. Dr. Toygar Toydemir). Plan: 10 Oca Orya (1 gece), 11 Oca ameliyat, 3 gece hastane, sonrası otel 7-9 gün. Yalnız geliyor, refakatçi yok; Londra'dan bilet bekleniyor. İlaçlar (quetiapine + paroxetine) için doktor yazısı bekleni (kaynak: E-posta (14 Ara 13:48): Hülya Alkan · Invitation: Sam Hawke_Gastric Sleeve_İstan)",
+          "at": "2026-12-14 13:49"
+        },
+        {
           "text": "16 Ara 08:00-10:15 Nassima El Jattari Rhino (Dr Ayberk) randevusunun yeri İstanbul Cerrahi Hastanesi olarak güncellendi (Selin Sezgin). (kaynak: E-posta (14 Ara 10:35): Selin Sezgin · Updated invitation: Nassima El Jattari - )",
           "at": "2026-12-14 10:36"
         },
@@ -5500,7 +5504,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 13:43",
+  "updated": "2026-12-14 13:49",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5518,7 +5522,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2e47dffae0ff",
     "1a1f2eb2413f8e68",
     "1a1f35a6ede176b9",
     "1a1f3931e3eb6f73",
@@ -5817,7 +5820,8 @@
     "1a272b354471b82b",
     "1a2730cd553c5bfc",
     "1a2737ad7dc2de30",
-    "1a27425f1ab64d84"
+    "1a27425f1ab64d84",
+    "1a2742b783910104"
   ],
   "feed_order": [
     "qt5dom",
