@@ -799,7 +799,7 @@
       "amount_try": 2508,
       "urgency": "gray",
       "title": "Allianz Sigorta",
-      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz)."
+      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi."
     },
     {
       "action_type": "Ödeme",
@@ -5485,7 +5485,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 04:04",
+  "updated": "2026-12-14 06:58",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5503,7 +5503,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2b7bc0beb86c",
     "1a1f2bc037729d71",
     "1a1f2d02f4ee350e",
     "1a1f2d08974fdaa4",
@@ -5802,7 +5801,8 @@
     "1a26f4644f8c0da3",
     "1a26f6638df1309e",
     "1a271b12585cbf51",
-    "1a27213aa18b2a69"
+    "1a27213aa18b2a69",
+    "1a272b354471b82b"
   ],
   "feed_order": [
     "qt5dom",
