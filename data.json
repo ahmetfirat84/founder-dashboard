@@ -4986,7 +4986,7 @@
           "source": "email",
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
-          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli. YENİ MAİL 13.12 08:35 (13 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 13 Ara e-postası: fatura dönemi bitti, kart girilmezse 16 gün içinde projeler askıya alınacak (team ahmet-zdguy2u)."
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli. YENİ MAİL 13.12 08:35 (13 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 13 Ara e-postası: fatura dönemi bitti, kart girilmezse 16 gün içinde projeler askıya alınacak (team ahmet-zdguy2u). YENİ MAİL 14.12 08:36 (14 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 14 Ara e-postası: fatura dönemi bitti, kart bilgisi girilmezse projeler 15 gün içinde askıya alınacak."
         },
         {
           "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
@@ -5485,7 +5485,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 06:58",
+  "updated": "2026-12-14 08:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5503,7 +5503,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2bc037729d71",
     "1a1f2d02f4ee350e",
     "1a1f2d08974fdaa4",
     "1a1f2e47dffae0ff",
@@ -5802,7 +5801,8 @@
     "1a26f6638df1309e",
     "1a271b12585cbf51",
     "1a27213aa18b2a69",
-    "1a272b354471b82b"
+    "1a272b354471b82b",
+    "1a2730cd553c5bfc"
   ],
   "feed_order": [
     "qt5dom",
