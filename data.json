@@ -2486,6 +2486,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt haftalık özet (14 Ara): hesap bakiyesi -₺1.762.265,25; gecikmiş tahsilat 62 fatura ₺835.721,85; gecikmiş ödeme 478 gider ₺1.512.537,15; tüm ödenmemiş gider ₺2.652.538,35. (kaynak: E-posta (14 Ara 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
+          "at": "2026-12-14 04:04"
+        },
+        {
           "text": "Doğuş Spor e-faturası ₺14.437,50 (12.12): ablanın şahsi gideri, KDV için şirkete kesiliyor; ücretini kendisi öder, şirket borcu değil, Paraşüt'te şahsi/şirket dışı gider olarak izlenecek. (kaynak: E-posta (12 Ara 17:38): Paraşüt · Yeni bir e-Faturanız var)",
           "at": "2026-12-12 17:38"
         },
@@ -2600,10 +2604,6 @@
         {
           "text": "Paraşüt hatırlatması (5 Ara 2026): bugün vadeli giderler var, tutar ve kalemler e-postada yok; Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
           "at": "2026-12-05 04:02"
-        },
-        {
-          "text": "CPA Türk (Yasemin Hızarcı) Kasım 2026 ücret bordrosunu gönderdi (ekte); kontrol edilecek. (kaynak: E-posta (4 Ara 17:35): Yasemin Hizarci · 2026 KASIM DÖNEMİ ÜCRET BORDROSU)",
-          "at": "2026-12-04 17:36"
         }
       ],
       "drawer": [
@@ -5485,7 +5485,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 02:17",
+  "updated": "2026-12-14 04:04",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5503,7 +5503,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2a9fc4929092",
     "1a1f2b7bc0beb86c",
     "1a1f2bc037729d71",
     "1a1f2d02f4ee350e",
@@ -5802,7 +5801,8 @@
     "1a26f36288247568",
     "1a26f4644f8c0da3",
     "1a26f6638df1309e",
-    "1a271b12585cbf51"
+    "1a271b12585cbf51",
+    "1a27213aa18b2a69"
   ],
   "feed_order": [
     "qt5dom",
