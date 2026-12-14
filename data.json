@@ -5048,6 +5048,10 @@
       ],
       "notes": [
         {
+          "text": "Cloudflare (ahmet@yeniben.com): 14 Ara 16:14 UTC, Atina yakınından yeni IP ile giriş bildirimi (Mac/Chrome). Hesap güvenliği kontrolü için not. (kaynak: E-posta (14 Ara 19:14): Cloudflare · [Alert] New login from a different IP addre)",
+          "at": "2026-12-14 19:15"
+        },
+        {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' 12 Aralık–14 Aralık arasında 12 kez sunucu hatasıyla çalışamadı; mail-to-dashboard akışını kontrol et (tetikleyici, kota, script yetkileri). (kaynak: E-posta (14 Ara 16:30): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-12-14 16:31"
         },
@@ -5162,10 +5166,6 @@
         {
           "text": "Microsoft DMARC aggregate raporu (yeniben.com, 18-19 Kas 2026 e-postaları); teknik izleme bilgisi, aksiyon gerektirmiyor. (kaynak: E-posta (20 Kas 14:38): DMARC Aggregate Report · Report Domain: yeniben.com Subm)",
           "at": "2026-11-20 14:39"
-        },
-        {
-          "text": "Cloudflare: 1 Aralık 2026'dan itibaren Observability log/trace kullanımı GB bazlı ücretlenecek (Workers Paid'de 50 GB dahil, sonrası $0,25/GB); kullanımı kontrol et. (kaynak: E-posta (19 Kas 23:50): Cloudflare · [Notice] Cloudflare Observability pricing c)",
-          "at": "2026-11-19 23:51"
         }
       ]
     },
@@ -5508,7 +5508,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 17:51",
+  "updated": "2026-12-14 19:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5526,7 +5526,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f3931e3eb6f73",
     "1a1f40e028699b8f",
     "1a1f43db6d9d4c63",
     "1a1f444d150476dc",
@@ -5825,7 +5824,8 @@
     "1a27425f1ab64d84",
     "1a2742b783910104",
     "1a274bf65195cd93",
-    "1a27509493cf63a9"
+    "1a27509493cf63a9",
+    "1a27555e511c861e"
   ],
   "feed_order": [
     "qt5dom",
