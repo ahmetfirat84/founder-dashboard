@@ -5044,6 +5044,10 @@
       ],
       "notes": [
         {
+          "text": "Google Apps Script 'asistan-mail-to-dashboard' 12 Aralık–14 Aralık arasında 12 kez sunucu hatasıyla çalışamadı; mail-to-dashboard akışını kontrol et (tetikleyici, kota, script yetkileri). (kaynak: E-posta (14 Ara 16:30): noreply-apps-scripts-notifications@googl · Summary of fa)",
+          "at": "2026-12-14 16:31"
+        },
+        {
           "text": "asistan-mail-to-dashboard Apps Script 12-13 Aralık arasında 9 kez sunucu hatasıyla başarısız oldu; e-posta takibi aksamış olabilir. (kaynak: E-posta (13 Ara 14:42): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-12-13 14:43"
         },
@@ -5158,10 +5162,6 @@
         {
           "text": "Cloudflare: 1 Aralık 2026'dan itibaren Observability log/trace kullanımı GB bazlı ücretlenecek (Workers Paid'de 50 GB dahil, sonrası $0,25/GB); kullanımı kontrol et. (kaynak: E-posta (19 Kas 23:50): Cloudflare · [Notice] Cloudflare Observability pricing c)",
           "at": "2026-11-19 23:51"
-        },
-        {
-          "text": "Google Apps Script 'asistan-mail-to-dashboard' 18-19 Kasım'da 5 kez sunucu hatasıyla başarısız oldu; e-posta aktarımı etkilenmiş olabilir, kontrol edilmeli. (kaynak: E-posta (19 Kas 10:31): noreply-apps-scripts-notifications@googl · Summary of fa)",
-          "at": "2026-11-19 10:32"
         }
       ]
     },
@@ -5504,7 +5504,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 13:49",
+  "updated": "2026-12-14 16:31",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5522,7 +5522,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2eb2413f8e68",
     "1a1f35a6ede176b9",
     "1a1f3931e3eb6f73",
     "1a1f40e028699b8f",
@@ -5821,7 +5820,8 @@
     "1a2730cd553c5bfc",
     "1a2737ad7dc2de30",
     "1a27425f1ab64d84",
-    "1a2742b783910104"
+    "1a2742b783910104",
+    "1a274bf65195cd93"
   ],
   "feed_order": [
     "qt5dom",
