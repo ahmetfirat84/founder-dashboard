@@ -4332,6 +4332,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "16 Ara 08:00-10:15 Nassima El Jattari Rhino (Dr Ayberk) randevusunun yeri İstanbul Cerrahi Hastanesi olarak güncellendi (Selin Sezgin). (kaynak: E-posta (14 Ara 10:35): Selin Sezgin · Updated invitation: Nassima El Jattari - )",
+          "at": "2026-12-14 10:36"
+        },
+        {
           "text": "Jealana Heather-Lotomau (Gastric Sleeve, Prof. Dr. Toygar Toydemir): 21 Ara Orya (1 gece), 22 Ara 07:00-13:00 ameliyat (İstanbul Cerrahi), 3 gece hastane, 25-27 Ara Orya (2 ekstra gece, €150 hastanın kendi ödemesi), 27 Ara 16:05 dönüş (EK0124). Ödeme tamam, nakit alınacak yok. (kaynak: E-posta (12 Ara 00:37): Hülya Alkan · Invitation: Jealana Heather-Lotomau_Gastri)",
           "at": "2026-12-12 00:37"
         },
@@ -5480,7 +5484,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 07:40",
+  "updated": "2026-12-14 10:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5498,7 +5502,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2d02f4ee350e",
     "1a1f2d08974fdaa4",
     "1a1f2e47dffae0ff",
     "1a1f2eb2413f8e68",
@@ -5797,7 +5800,8 @@
     "1a271b12585cbf51",
     "1a27213aa18b2a69",
     "1a272b354471b82b",
-    "1a2730cd553c5bfc"
+    "1a2730cd553c5bfc",
+    "1a2737ad7dc2de30"
   ],
   "feed_order": [
     "qt5dom",
