@@ -1625,6 +1625,22 @@
       "due_date": "2026-12-10",
       "title": "Turkcell Superonline",
       "note": "İş Bankası talimatlı fatura (abone 59451109) bakiye yetersizliğinden ödenemedi; hat/internet askıya alınabilir."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Fatura",
+      "party": "HEMENGETİR TEKNOLOJİ LİMİTED ŞİRKETİ",
+      "amount": "₺435,20 (temel, KDV hariç)",
+      "due": "8 gün içinde kabul/red",
+      "uid": "8qbhs5",
+      "source": "mail-gelen",
+      "origin": "E-posta (14 Ara 13:42): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a27425f1ab64d84",
+      "mail_thread": "1a27425f1ab64d84",
+      "amount_try": 435.2,
+      "urgency": "yellow",
+      "title": "HEMENGETİR TEKNOLOJİ LİMİTED ŞİRKETİ",
+      "note": "Paraşüt'e gelen ticari e-Fatura (temel ₺435,20): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
     }
   ],
   "departments": [
@@ -5484,7 +5500,7 @@
       ]
     }
   ],
-  "updated": "2026-12-14 10:36",
+  "updated": "2026-12-14 13:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5502,7 +5518,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f2d08974fdaa4",
     "1a1f2e47dffae0ff",
     "1a1f2eb2413f8e68",
     "1a1f35a6ede176b9",
@@ -5801,7 +5816,8 @@
     "1a27213aa18b2a69",
     "1a272b354471b82b",
     "1a2730cd553c5bfc",
-    "1a2737ad7dc2de30"
+    "1a2737ad7dc2de30",
+    "1a27425f1ab64d84"
   ],
   "feed_order": [
     "qt5dom",
