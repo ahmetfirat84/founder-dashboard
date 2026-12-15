@@ -4729,6 +4729,10 @@
       "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
       "notes": [
         {
+          "text": "Osman Alp Arlı (FOMO Ventures) 18 Aralık 12:00-13:00 'New Me Update' toplantı davetini kabul etti. (kaynak: E-posta (15 Ara 19:19): Osman Alp Arlı · Accepted: &New Me Update_Osman Arlı @ F)",
+          "at": "2026-12-15 19:19"
+        },
+        {
           "text": "10 Ara yatırımcı toplantısı Gemini notları geldi (hasta başına brüt kâr, Avrupa brüt kârı, motor dönüşümü ve maliyet detayları). Otomatik üretilmiş, eksik olabilir; kayıt videosu/transkriptle teyit edilmeli. (kaynak: E-posta (11 Ara 00:42): Gemini · Notes: “&NewMe Yatırımcı Toplantısı” Dec 10, 20)",
           "at": "2026-12-11 00:42"
         },
@@ -4843,10 +4847,6 @@
         {
           "text": "Slush: Jussi Kallasvuo (Antler GP) toplantı talebimizi reddetti (16 Kas). Şu an odağı dışında, yeni talep gönderilebilir. (kaynak: E-posta (16 Kas 09:52): Slush · Jussi Kallasvuo has declined your meeting reques)",
           "at": "2026-11-16 09:53"
-        },
-        {
-          "text": "Slush: Daniel Naber (angel yatırımcı) toplantı talebinizi reddetti; yatırım odağına uymadığını belirtti. (kaynak: E-posta (13 Kas 19:42): Slush · Daniel Naber has declined your meeting request)",
-          "at": "2026-11-13 19:43"
         }
       ]
     },
@@ -5555,7 +5555,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 19:17",
+  "updated": "2026-12-15 19:19",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5573,7 +5573,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f90d7559a69d1",
     "1a1f90d7812fda67",
     "1a1fba73a44e4d7c",
     "1a1fc8495b83170b",
@@ -5872,7 +5871,8 @@
     "1a279a3be2e19ccd",
     "1a279a9d833bdc9c",
     "1a279e215782196b",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EwQ0E5MDA1Q0M2MkVCNERGQjYA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EwQ0E5MDA1Q0M2MkVCNERGQjYA",
+    "1a27a800d60fbeed"
   ],
   "feed_order": [
     "qt5dom",
