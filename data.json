@@ -2862,7 +2862,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "yellow",
-      "updated": "2026-12-08 16:53",
+      "updated": "2026-12-15 15:25",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3233,6 +3233,21 @@
           "mail_thread": "1a255edf6e3e8a1c",
           "due_date": "2026-12-11",
           "text": "Kore İthalat Fuarı KIE 2027 (Seul, 30 Haziran–2 Temmuz 2027) Türkiye Milli Katılımı başvurusu. Ekteki başvuru formunu doldurup yasmeyve@iib.org.tr adresine gönder. Bedel: nakliye dahil 1.400 USD/m², hariç 1.200 USD/m².",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "HİB",
+          "party": "HİB Genel Sekreterliği",
+          "amount": "",
+          "due": "17.12.2026 mesai bitimi",
+          "uid": "w94myr",
+          "source": "mail-gelen",
+          "origin": "E-posta (15 Ara 15:13): Hizmet İhracatçıları Birliği Genel Sekre · Yargı ve İş Dünyası Sempozyumu",
+          "wamid": "1a279a9d833bdc9c",
+          "mail_thread": "1a279a9d833bdc9c",
+          "due_date": "2026-12-17",
+          "text": "Yargı ve İş Dünyası Sempozyumu (Ocak 2027, İstanbul) gündem önerileri: sorun ve çözüm önerilerini kurumsaliletisim@hib.org.tr adresine gönder. Gönderen domain hibhaber.org; resmi adres hib.org.tr ile teyit et.",
           "owner": ""
         }
       ],
@@ -5540,7 +5555,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 15:18",
+  "updated": "2026-12-15 15:25",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5558,7 +5573,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f5da6f70a19f8",
     "1a1f8c0761de1339",
     "1a1f8e6095b3841f",
     "1a1f90d7559a69d1",
@@ -5857,7 +5871,8 @@
     "1a2788140bc0f741",
     "1a278ad9c7cd0a68",
     "1a278adbb698eefb",
-    "1a279a3be2e19ccd"
+    "1a279a3be2e19ccd",
+    "1a279a9d833bdc9c"
   ],
   "feed_order": [
     "qt5dom",
