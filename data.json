@@ -5555,7 +5555,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 16:26",
+  "updated": "2026-12-15 19:17",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5573,7 +5573,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f8e6095b3841f",
     "1a1f90d7559a69d1",
     "1a1f90d7812fda67",
     "1a1fba73a44e4d7c",
@@ -5872,7 +5871,8 @@
     "1a278adbb698eefb",
     "1a279a3be2e19ccd",
     "1a279a9d833bdc9c",
-    "1a279e215782196b"
+    "1a279e215782196b",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EwQ0E5MDA1Q0M2MkVCNERGQjYA"
   ],
   "feed_order": [
     "qt5dom",
@@ -11689,12 +11689,12 @@
       "calendar": "sahsi"
     },
     {
-      "date": "2026-12-08",
-      "time": "13:15",
-      "title": "Halil Bey - Emlak İstimlak toplantısı",
-      "note": "Beşiktaş Belediyesi emlak istimlak birimi, Halil Bey ile görüşme",
-      "location": "Beşiktaş Belediyesi",
-      "calendar": "sahsi"
+      "date": "2026-12-18",
+      "time": "12:00",
+      "title": "Osman ile New Me update (Google Meet)",
+      "note": "Osman ile New Me güncellemesi, Google Meet toplantısı.",
+      "location": "Google Meet",
+      "calendar": "is"
     }
   ],
   "payroll": {
