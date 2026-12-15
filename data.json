@@ -750,7 +750,7 @@
       "amount_try": 23478.6,
       "urgency": "gray",
       "title": "Kanyon",
-      "note": "Kasım 2026 konut aidat avansı (D9, Bağımsız Bölüm 0226), e-Arşiv KEB2026000003990, 02.11.2026; Apsiyon'dan ödenir 2026-11-05 dekont: ₺36.250 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/15YwVXSItslcbaaLo-0jVqhPtD9WkTnsk/view?usp=drivesdk YENİ MAİL 01.12 15:08 (1 Ara 15:07 · Kanyon · Kanyon tarafından düzenlenen KEB2026000004118 numaralı e-Arş): 01.12.2026'da yeni e-Arşiv faturası KEB2026000004118 düzenlendi, tutar aynı: ₺23.478,60.",
+      "note": "Kasım 2026 konut aidat avansı (D9, Bağımsız Bölüm 0226), e-Arşiv KEB2026000003990, 02.11.2026; Apsiyon'dan ödenir 2026-11-05 dekont: ₺36.250 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/15YwVXSItslcbaaLo-0jVqhPtD9WkTnsk/view?usp=drivesdk YENİ MAİL 01.12 15:08 (1 Ara 15:07 · Kanyon · Kanyon tarafından düzenlenen KEB2026000004118 numaralı e-Arş): 01.12.2026'da yeni e-Arşiv faturası KEB2026000004118 düzenlendi, tutar aynı: ₺23.478,60. YENİ MAİL 15.12 15:18 (15 Ara 15:17 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): Kanyon Finans otomatik bakiye bildirimi (15.12): toplam borç ₺80.253,59, en kısa sürede ödeme istendi; diğer Kanyon satırlarıyla (r14, r40) mutabakat gerekli.",
       "invoice": {
         "no": "KEB2026000003990",
         "date": "2026-11-02",
@@ -5540,7 +5540,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 08:30",
+  "updated": "2026-12-15 15:18",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5558,7 +5558,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f59366753db5d",
     "1a1f5da6f70a19f8",
     "1a1f8c0761de1339",
     "1a1f8e6095b3841f",
@@ -5857,7 +5856,8 @@
     "1a2785eb395f0a8f",
     "1a2788140bc0f741",
     "1a278ad9c7cd0a68",
-    "1a278adbb698eefb"
+    "1a278adbb698eefb",
+    "1a279a3be2e19ccd"
   ],
   "feed_order": [
     "qt5dom",
