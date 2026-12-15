@@ -1591,7 +1591,13 @@
       "amount_try": 693.1,
       "due_date": "2026-12-18",
       "title": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
-      "note": "Paraşüt'e gelen ticari e-Fatura (693,10 TL): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+      "note": "Paraşüt'e gelen ticari e-Fatura (693,10 TL): 8 gün içinde Paraşüt'te kabul veya red edilmeli. YENİ MAİL 15.12 10:01 (15 Ara 10:01 · Nurcan Sarıbal · RE: New Me bakiye hkk.): Nurcan Sarıbal 15.12: MKY2026000000863 fatura dökümü ekte (₺693,10, hasta Natanaela Moeauri, acil), ödeme için dönüş istiyor.",
+      "invoice": {
+        "no": "MKY2026000000863",
+        "date": "2026-12-10",
+        "amount_try": 693.1,
+        "drive_url": "https://drive.google.com/file/d/12qwLN3LtmG-Ws0V5jE7jqjef4sqePYPY/view?usp=drivesdk"
+      }
     },
     {
       "action_type": "Ödeme",
@@ -2497,6 +2503,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: MK Hastane İşletmeleri (İstanbul Cerrahi) 2026-12-10 no MKY2026000000863 ₺693 → https://drive.google.com/file/d/12qwLN3LtmG-Ws0V5jE7jqjef4sqePYPY/view?usp=drivesdk",
+          "at": "2026-12-15 10:01"
+        },
+        {
           "text": "Paraşüt haftalık özet (14 Ara): hesap bakiyesi -₺1.762.265,25; gecikmiş tahsilat 62 fatura ₺835.721,85; gecikmiş ödeme 478 gider ₺1.512.537,15; tüm ödenmemiş gider ₺2.652.538,35. (kaynak: E-posta (14 Ara 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-14 04:04"
         },
@@ -2610,10 +2620,6 @@
         },
         {
           "text": "Paraşüt e-postası (5 Ara): bugün vadesi gelen giderler var; tutar ve taraf mailde belirtilmemiş, Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
-          "at": "2026-12-05 04:02"
-        },
-        {
-          "text": "Paraşüt hatırlatması (5 Ara 2026): bugün vadeli giderler var, tutar ve kalemler e-postada yok; Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
           "at": "2026-12-05 04:02"
         }
       ],
@@ -5508,7 +5514,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 09:23",
+  "updated": "2026-12-15 10:01",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5526,7 +5532,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f4451603bde13",
     "1a1f4891b9d24a8f",
     "1a1f583e3c8237e1",
     "1a1f59366753db5d",
@@ -5825,7 +5830,8 @@
     "1a27555e511c861e",
     "1a276d657ddbcfbb",
     "1a278330ebc7a45c",
-    "1a2785eb395f0a8f"
+    "1a2785eb395f0a8f",
+    "1a2788140bc0f741"
   ],
   "feed_order": [
     "qt5dom",
