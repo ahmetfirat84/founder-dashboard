@@ -5448,6 +5448,10 @@
       ],
       "notes": [
         {
+          "text": "Apple Hesabı (ahmet@yeniben.com) fatura bilgilerinde 15 Ara 2026 07:49 UTC'de değişiklik bildirimi geldi; yapılmadıysa account.apple.com üzerinden kontrol edilmeli. (kaynak: E-posta (15 Ara 10:49): Apple · Apple Hesabı bilgileriniz güncellendi.)",
+          "at": "2026-12-15 10:50"
+        },
+        {
           "text": "Apple Hesabı (ahmet@yeniben.com) fatura bilgileri 15 Aralık 2026 07:49'da değiştirildi. Bu değişikliği Ahmet yapmadıysa account.apple.com üzerinden parola değiştirilmeli. (kaynak: E-posta (15 Ara 10:49): Apple · Apple Hesabı bilgileriniz güncellendi.)",
           "at": "2026-12-15 10:50"
         },
@@ -5536,7 +5540,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f583e3c8237e1",
     "1a1f59366753db5d",
     "1a1f5da6f70a19f8",
     "1a1f8c0761de1339",
@@ -5835,7 +5838,8 @@
     "1a278330ebc7a45c",
     "1a2785eb395f0a8f",
     "1a2788140bc0f741",
-    "1a278ad9c7cd0a68"
+    "1a278ad9c7cd0a68",
+    "1a278adbb698eefb"
   ],
   "feed_order": [
     "qt5dom",
