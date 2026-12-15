@@ -5009,7 +5009,7 @@
           "source": "email",
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
-          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli. YENİ MAİL 13.12 08:35 (13 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 13 Ara e-postası: fatura dönemi bitti, kart girilmezse 16 gün içinde projeler askıya alınacak (team ahmet-zdguy2u). YENİ MAİL 14.12 08:36 (14 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 14 Ara e-postası: fatura dönemi bitti, kart bilgisi girilmezse projeler 15 gün içinde askıya alınacak."
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli. YENİ MAİL 13.12 08:35 (13 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 13 Ara e-postası: fatura dönemi bitti, kart girilmezse 16 gün içinde projeler askıya alınacak (team ahmet-zdguy2u). YENİ MAİL 14.12 08:36 (14 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 14 Ara e-postası: fatura dönemi bitti, kart bilgisi girilmezse projeler 15 gün içinde askıya alınacak. YENİ MAİL 15.12 08:36 (15 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 15 Ara: Netlify fatura dönemi bitti, bir kart eklenmezse 14 gün içinde (≈29 Ara) projeler askıya alınacak"
         },
         {
           "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
@@ -5508,7 +5508,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 02:15",
+  "updated": "2026-12-15 08:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5526,7 +5526,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1f43db6d9d4c63",
     "1a1f444d150476dc",
     "1a1f4451603bde13",
     "1a1f4891b9d24a8f",
@@ -5825,7 +5824,8 @@
     "1a274bf65195cd93",
     "1a27509493cf63a9",
     "1a27555e511c861e",
-    "1a276d657ddbcfbb"
+    "1a276d657ddbcfbb",
+    "1a278330ebc7a45c"
   ],
   "feed_order": [
     "qt5dom",
