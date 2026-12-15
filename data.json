@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,8 +8,8 @@
   ],
   "meetings": [
     {
-      "time": "12:30",
-      "title": "& New Me_Weekly",
+      "time": "13:30",
+      "title": "& New Me_Daily",
       "note": "Hülya, Selin, Cemre · Google Meet"
     }
   ],
@@ -3325,7 +3325,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-11 13:27",
+      "updated": "2026-12-15 08:30",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3606,6 +3606,24 @@
           "due_date": "2027-01-12",
           "text": "Google Admin > Additional Services > Search & Assistant: Search services generative AI model training ayarını OFF/ON olarak karar verip kaydet (12 Oca 2027'den önce).",
           "owner": ""
+        },
+        {
+          "text": "Hukuk: GİB e-Tebligat — 20.10.2026 tarihli belge (no 2026101966Vyt0000330) Dijital Vergi Dairesi'nden oku",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6hqvcqRxM5VCrQ2h",
+          "source": "todoist",
+          "plan_date": "2026-12-15"
+        },
+        {
+          "text": "Hukuk: GİB e-Tebligat — 19.11.2026 tarihli belge (no 2026111866Vyt0000726) Dijital Vergi Dairesi'nden oku",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j4hF2949XvW7v6h",
+          "source": "todoist",
+          "plan_date": "2026-12-15"
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -5522,7 +5540,7 @@
       ]
     }
   ],
-  "updated": "2026-12-15 10:50",
+  "updated": "2026-12-15 08:30",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10374,7 +10392,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-14",
+  "meetings_date": "2026-12-15",
   "directory": [
     {
       "id": "g5cmcp",
