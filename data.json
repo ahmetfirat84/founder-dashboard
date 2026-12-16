@@ -1521,7 +1521,7 @@
       "party": "VakıfBank",
       "amount": "₺364.494,73",
       "due": "Son ödeme 15 Ara (geçti)",
-      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok. YENİ MAİL 16.12 10:43 (16 Ara 10:43 · VakıfBank · Aksama Bildirim): 16 Ara: VakıfBank ••3399 kredi kartı ödemesi 1 gün gecikmiş, bankadan uyarı geldi; hemen ödenmeli. VakıfBank 15.12 bildirimi: ••3399 ekstre borç bakiyesi ₺364.494,73, son ödeme 15 Aralık.",
+      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok. YENİ MAİL 16.12 10:43 (16 Ara 10:43 · VakıfBank · Aksama Bildirim): 16 Ara: VakıfBank ••3399 kredi kartı ödemesi 1 gün gecikmiş, bankadan uyarı geldi; hemen ödenmeli. VakıfBank 15.12 bildirimi: ••3399 ekstre borç bakiyesi ₺364.494,73, son ödeme 15 Aralık. YENİ MAİL 16.12 15:24 (16 Ara 15:23 · VakıfBank · Bilgilendirme: Kredi Kartı Asgari Ödeme Tutarı): 16.12 e-posta: asgari ödeme ₺145.798, son ödeme 15.12.2026 geçti, ödenmedi.",
       "mail_thread": "1a24a936c337d7a4",
       "uid": "tn8p8y",
       "due_date": "2026-12-15"
@@ -5741,7 +5741,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 13:55",
+  "updated": "2026-12-16 15:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5759,7 +5759,6 @@
     }
   ],
   "asistan_seen": [
-    "1a205ee75210e6b8",
     "1a2060f203b24acb",
     "1a20713c6c30fde2",
     "1a20801e606591d1",
@@ -6058,7 +6057,8 @@
     "1a27e0de624bcbee",
     "1a27e1651dff4f35",
     "1a27e1d5eb6556bf",
-    "1a27e7da9cf87635"
+    "1a27e7da9cf87635",
+    "1a27ecf2e7f85d32"
   ],
   "feed_order": [
     "qt5dom",
