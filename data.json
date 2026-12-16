@@ -1177,7 +1177,7 @@
       "mail_thread": "1a20713c6c30fde2",
       "urgency": "gray",
       "title": "YourBusinessNumber",
-      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş. YENİ MAİL 08.12 09:24 (8 Ara 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 8 Ara hatırlatması: ödeme hâlâ alınamıyor, ödeme bilgisinin billing.yourbusinessnumber.com üzerinden güncellenmesi gerekiyor. YENİ MAİL 15.12 09:23 (15 Ara 09:23 · YourBusinessNumber · 💳 You will lose access to YourBusinessNumber in 7 day): 15 Ara 2026: YourBusinessNumber, ödeme bilgisi güncellenmezse 7 gün içinde erişim kaybı bildirdi. YENİ MAİL 15.12 16:26 (15 Ara 16:26 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: ••3399 kartında 6,99 GBP'lik işlem limit yetersizliğiyle reddedildi (VakıfBank bildirimi). YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi reddedildi. YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi çekilemedi."
+      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş. YENİ MAİL 08.12 09:24 (8 Ara 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 8 Ara hatırlatması: ödeme hâlâ alınamıyor, ödeme bilgisinin billing.yourbusinessnumber.com üzerinden güncellenmesi gerekiyor. YENİ MAİL 15.12 09:23 (15 Ara 09:23 · YourBusinessNumber · 💳 You will lose access to YourBusinessNumber in 7 day): 15 Ara 2026: YourBusinessNumber, ödeme bilgisi güncellenmezse 7 gün içinde erişim kaybı bildirdi. YENİ MAİL 15.12 16:26 (15 Ara 16:26 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: ••3399 kartında 6,99 GBP'lik işlem limit yetersizliğiyle reddedildi (VakıfBank bildirimi). YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi reddedildi. YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi çekilemedi. YENİ MAİL 16.12 09:24 (16 Ara 09:24 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 16 Ara 2026'da yeni ödeme başarısızlık e-postası geldi; billing panelinden kart bilgisi güncellenmeli."
     },
     {
       "title": "HubSpot hesabı askıda (fatura 864025700)",
@@ -5587,7 +5587,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 08:45",
+  "updated": "2026-12-16 09:24",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5605,7 +5605,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4Q0M2NTg3Mjk4QzMzMkUxQ0IA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRUExNUVGREU4RTgxMjAzNjQA",
     "1a2016d919926aed",
     "1a201f2c858cee85",
@@ -5904,7 +5903,8 @@
     "1a27d5210ad0c07f",
     "1a27d56082e4a628",
     "1a27d62036ee519e",
-    "1a27d620390c366d"
+    "1a27d620390c366d",
+    "1a27d860e13600ca"
   ],
   "feed_order": [
     "qt5dom",
