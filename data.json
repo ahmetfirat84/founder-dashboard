@@ -5260,6 +5260,10 @@
       ],
       "notes": [
         {
+          "text": "Anthropic güvenlik bildirimi: Claude hesabına yeni güvenilir cihaz eklendi (Chrome/Mac, İstanbul, 16 Ara 17:33). Tanımıyorsan claude.ai ayarlarından cihazları kontrol et. (kaynak: E-posta (16 Ara 20:33): Anthropic · Security alert: new trusted device added to )",
+          "at": "2026-12-16 20:33"
+        },
+        {
           "text": "Apple: YouTube Premium (aylık) ₺159,99 ödeme yönteminde sorun var, güncellenmezse abonelik durabilir (14 Ara 2026 bildirimi). (kaynak: E-posta (15 Ara 02:14): Apple · Abonelik Faturalandırma Sorunu)",
           "at": "2026-12-15 02:15"
         },
@@ -5374,10 +5378,6 @@
         {
           "text": "Microsoft DMARC aggregate raporu (yeniben.com, 20-21 Kas 2026, Report-ID 6d8c46aa1bff4b49bca7a108dc969929): otomatik teknik rapor, aksiyon gerektirmiyor. (kaynak: E-posta (22 Kas 14:36): DMARC Aggregate Report · Report Domain: yeniben.com Subm)",
           "at": "2026-11-22 14:37"
-        },
-        {
-          "text": "DMARC aggregate raporu (andnewme.com, 20-21 Kas 2026, Microsoft): rutin teknik rapor, aksiyon gerekmiyor. (kaynak: E-posta (22 Kas 07:04): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
-          "at": "2026-11-22 07:05"
         }
       ]
     },
@@ -5741,7 +5741,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 15:24",
+  "updated": "2026-12-16 20:33",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5759,7 +5759,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2060f203b24acb",
     "1a20713c6c30fde2",
     "1a20801e606591d1",
     "1a208438faac62e9",
@@ -6058,7 +6057,8 @@
     "1a27e1651dff4f35",
     "1a27e1d5eb6556bf",
     "1a27e7da9cf87635",
-    "1a27ecf2e7f85d32"
+    "1a27ecf2e7f85d32",
+    "1a27fea2c809f09c"
   ],
   "feed_order": [
     "qt5dom",
