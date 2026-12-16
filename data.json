@@ -2504,6 +2504,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "iyzico toplu ödeme: Yeniben hesabına 16.12.2026'da 96 EUR yatırıldı (2 işlem × 48 EUR). Paraşüt'teki tahsilatlarla eşleştirilmeli. (kaynak: E-posta (16 Ara 11:25): iyzico · Toplu ödemeniz gerçekleştirildi)",
+          "at": "2026-12-16 11:26"
+        },
+        {
           "text": "Paraşüt banka bildirimi (16 Ara): 15 Ara Garanti hesabından MK Hastane'ye ₺693,10 ödeme (Nate enjeksiyon), ₺4,19 kesinti, ₺705 giriş (AHMET FARUK FIR) ve 2 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (16 Ara 08:27): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-16 08:28"
         },
@@ -2617,10 +2621,6 @@
         },
         {
           "text": "Paraşüt 05.12 bildirimi: 4 Aralık'ta 4.000 TL FAST transferi, 28.075 TL maaş FAST ve kesintiler Paraşüt'e aktarıldı; 3 banka işlemi hâlâ eşleştirilmemiş (Kasa ve Bankalar). (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-05 08:17"
-        },
-        {
-          "text": "Paraşüt 05.12: 04.12 Garanti hesabında 4.000 TL FAST çıkışı, 28.075 TL maaş FAST çıkışı ve küçük kesinti tutarları Paraşüt'e aktarıldı; 3 işlem eşleştirilmemiş, Paraşüt kasa ve bankalar ekranından eşleştirilmeli. (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-05 08:17"
         }
       ],
@@ -5588,7 +5588,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 10:43",
+  "updated": "2026-12-16 11:26",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5606,7 +5606,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2016d919926aed",
     "1a201f2c858cee85",
     "1a2025b9ab24ca6b",
     "1a2030b4c42025be",
@@ -5905,7 +5904,8 @@
     "1a27d62036ee519e",
     "1a27d620390c366d",
     "1a27d860e13600ca",
-    "1a27dce450f1e5f3"
+    "1a27dce450f1e5f3",
+    "1a27df55f4227314"
   ],
   "feed_order": [
     "qt5dom",
