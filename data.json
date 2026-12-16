@@ -1508,8 +1508,9 @@
       "amount": "",
       "due": "Ekstre ekinde",
       "urgency": "gray",
-      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok.",
-      "mail_thread": "1a24a936c337d7a4"
+      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok. YENİ MAİL 16.12 10:43 (16 Ara 10:43 · VakıfBank · Aksama Bildirim): 16 Ara: VakıfBank ••3399 kredi kartı ödemesi 1 gün gecikmiş, bankadan uyarı geldi; hemen ödenmeli.",
+      "mail_thread": "1a24a936c337d7a4",
+      "uid": "tn8p8y"
     },
     {
       "action_type": "Ödeme",
@@ -5587,7 +5588,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 09:24",
+  "updated": "2026-12-16 10:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5605,7 +5606,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRUExNUVGREU4RTgxMjAzNjQA",
     "1a2016d919926aed",
     "1a201f2c858cee85",
     "1a2025b9ab24ca6b",
@@ -5904,7 +5904,8 @@
     "1a27d56082e4a628",
     "1a27d62036ee519e",
     "1a27d620390c366d",
-    "1a27d860e13600ca"
+    "1a27d860e13600ca",
+    "1a27dce450f1e5f3"
   ],
   "feed_order": [
     "qt5dom",
