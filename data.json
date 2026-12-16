@@ -1591,7 +1591,7 @@
       "amount_try": 693.1,
       "due_date": "2026-12-18",
       "title": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
-      "note": "Paraşüt'e gelen ticari e-Fatura (693,10 TL): 8 gün içinde Paraşüt'te kabul veya red edilmeli. YENİ MAİL 15.12 10:01 (15 Ara 10:01 · Nurcan Sarıbal · RE: New Me bakiye hkk.): Nurcan Sarıbal 15.12: MKY2026000000863 fatura dökümü ekte (₺693,10, hasta Natanaela Moeauri, acil), ödeme için dönüş istiyor. YENİ MAİL 16.12 08:28 (16 Ara 08:27 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): Paraşüt bildirimi: 15 Aralık 2026'da 693,10 TL banka ödemesi MK Hastane'ye yapıldı (Garanti, Paraşüt'e aktarıldı).",
+      "note": "Paraşüt'e gelen ticari e-Fatura (693,10 TL): 8 gün içinde Paraşüt'te kabul veya red edilmeli. YENİ MAİL 15.12 10:01 (15 Ara 10:01 · Nurcan Sarıbal · RE: New Me bakiye hkk.): Nurcan Sarıbal 15.12: MKY2026000000863 fatura dökümü ekte (₺693,10, hasta Natanaela Moeauri, acil), ödeme için dönüş istiyor. YENİ MAİL 16.12 08:28 (16 Ara 08:27 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): Paraşüt bildirimi: 15 Aralık 2026'da 693,10 TL banka ödemesi MK Hastane'ye yapıldı (Garanti, Paraşüt'e aktarıldı). YENİ MAİL 16.12 08:28 (16 Ara 08:27 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 15 Ara'da Garanti'den ₺693,10 ödeme yapıldı (Paraşüt banka bildirimi, Nate enjeksiyon).",
       "invoice": {
         "no": "MKY2026000000863",
         "date": "2026-12-10",
@@ -2503,6 +2503,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka bildirimi (16 Ara): 15 Ara Garanti hesabından MK Hastane'ye ₺693,10 ödeme (Nate enjeksiyon), ₺4,19 kesinti, ₺705 giriş (AHMET FARUK FIR) ve 2 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (16 Ara 08:27): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-16 08:28"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: MK Hastane İşletmeleri (İstanbul Cerrahi) 2026-12-10 no MKY2026000000863 ₺693 → https://drive.google.com/file/d/12qwLN3LtmG-Ws0V5jE7jqjef4sqePYPY/view?usp=drivesdk",
           "at": "2026-12-15 10:01"
         },
@@ -2617,10 +2621,6 @@
         {
           "text": "Paraşüt 05.12: 04.12 Garanti hesabında 4.000 TL FAST çıkışı, 28.075 TL maaş FAST çıkışı ve küçük kesinti tutarları Paraşüt'e aktarıldı; 3 işlem eşleştirilmemiş, Paraşüt kasa ve bankalar ekranından eşleştirilmeli. (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-05 08:17"
-        },
-        {
-          "text": "Paraşüt e-postası (5 Ara): bugün vadesi gelen giderler var; tutar ve taraf mailde belirtilmemiş, Paraşüt giderler sayfasından kontrol edilmeli. (kaynak: E-posta (5 Ara 04:01): Paraşüt · Yapılacak Ödemeniz Var)",
-          "at": "2026-12-05 04:02"
         }
       ],
       "drawer": [
@@ -5573,7 +5573,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1fcac57e64c518",
     "1a1fcf56cf06471c",
     "1a1fd5fb2cb2b223",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0MzkyRTZGNEFFNkY2NDU4NjMA",
@@ -5872,7 +5871,8 @@
     "1a27a800d60fbeed",
     "1a27b297ffce5453",
     "1a27b29803fd9463",
-    "1a27d520481006f8"
+    "1a27d520481006f8",
+    "1a27d5210ad0c07f"
   ],
   "feed_order": [
     "qt5dom",
