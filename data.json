@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,7 +8,12 @@
   ],
   "meetings": [
     {
-      "time": "13:30",
+      "time": "08:00",
+      "title": "Nassima El Jattari - Rhino with Dr Ayberk",
+      "note": "İstanbul Cerrahi · Selin, Cemre"
+    },
+    {
+      "time": "12:30",
       "title": "& New Me_Daily",
       "note": "Hülya, Selin, Cemre · Google Meet"
     }
@@ -794,7 +799,7 @@
       "amount_try": 2508,
       "urgency": "gray",
       "title": "Allianz Sigorta",
-      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi."
+      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi."
     },
     {
       "action_type": "Ödeme",
@@ -1058,7 +1063,10 @@
       "amount_try": 4522,
       "due_date": "2026-12-13",
       "title": "GoDaddy",
-      "note": "neome.io alan adı 1 yıl otomatik yenileme (GoDaddy, Müşteri No 122037981). Ödeme kartta otomatik çekilecek; kart limitini kontrol et. YENİ MAİL 08.12 19:19 (8 Ara 19:19 · GoDaddy Yenilemeleri · Ahmet Firat, alan adlarınız devam edecek şekilde ayar): GoDaddy: otomatik yenileme ayarlandı, işlem gerekmiyor; fatura 13.12.2026, ₺4.522,11 (1 yıl)."
+      "note": "neome.io alan adı 1 yıl otomatik yenileme (GoDaddy, Müşteri No 122037981). Ödeme kartta otomatik çekilecek; kart limitini kontrol et. YENİ MAİL 08.12 19:19 (8 Ara 19:19 · GoDaddy Yenilemeleri · Ahmet Firat, alan adlarınız devam edecek şekilde ayar): GoDaddy: otomatik yenileme ayarlandı, işlem gerekmiyor; fatura 13.12.2026, ₺4.522,11 (1 yıl).",
+      "done": true,
+      "doneAt": "2026-12-16 13:30",
+      "proof": "GoDaddy 13.12 yenileme faturası: VISA ••33 kartından ₺4.522,11 çekildi (NEOME.io)"
     },
     {
       "action_type": "Ödeme",
@@ -1177,7 +1185,10 @@
       "mail_thread": "1a20713c6c30fde2",
       "urgency": "gray",
       "title": "YourBusinessNumber",
-      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş. YENİ MAİL 08.12 09:24 (8 Ara 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 8 Ara hatırlatması: ödeme hâlâ alınamıyor, ödeme bilgisinin billing.yourbusinessnumber.com üzerinden güncellenmesi gerekiyor. YENİ MAİL 15.12 09:23 (15 Ara 09:23 · YourBusinessNumber · 💳 You will lose access to YourBusinessNumber in 7 day): 15 Ara 2026: YourBusinessNumber, ödeme bilgisi güncellenmezse 7 gün içinde erişim kaybı bildirdi. YENİ MAİL 15.12 16:26 (15 Ara 16:26 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: ••3399 kartında 6,99 GBP'lik işlem limit yetersizliğiyle reddedildi (VakıfBank bildirimi). YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi reddedildi. YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi çekilemedi. YENİ MAİL 16.12 09:24 (16 Ara 09:24 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 16 Ara 2026'da yeni ödeme başarısızlık e-postası geldi; billing panelinden kart bilgisi güncellenmeli. YENİ MAİL 16.12 11:53 (16 Ara 11:52 · hello@yourbusinessnumber.com · Payment Invoice from YourBusinessNumber): 16 Ara: YourBusinessNumber ödemenin başarılı olduğunu ve faturanın Stripe'ta hazır olduğunu bildirdi. YENİ MAİL 16.12 12:02 (16 Ara 12:02 · Link · Your backup payment was charged): 16 Ara: £6,99 yedek Visa *0149 ile çekildi; ana Mastercard *9016 reddedildi."
+      "note": "Abonelik ödemesi başarısız (e-posta 23 Kas). Kart/ödeme bilgisini billing.yourbusinessnumber.com üzerinden güncelle, yoksa hizmet durabilir. YENİ MAİL 29.11 09:24 (29 Kas 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 29 Kas 06:23 tarihli yeni mailde ödeme hâlâ alınamadı, ödeme bilgisi güncellenmeli YENİ MAİL 02.12 09:33 (2 Ara 09:32 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 2 Ara 2026'da yeni ödeme başarısızlık maili geldi (Payment failure); ödeme bilgisi hâlâ güncellenmemiş. YENİ MAİL 08.12 09:24 (8 Ara 09:23 · YourBusinessNumber · 💳 We still can't take payment for YourBusinessNumber): 8 Ara hatırlatması: ödeme hâlâ alınamıyor, ödeme bilgisinin billing.yourbusinessnumber.com üzerinden güncellenmesi gerekiyor. YENİ MAİL 15.12 09:23 (15 Ara 09:23 · YourBusinessNumber · 💳 You will lose access to YourBusinessNumber in 7 day): 15 Ara 2026: YourBusinessNumber, ödeme bilgisi güncellenmezse 7 gün içinde erişim kaybı bildirdi. YENİ MAİL 15.12 16:26 (15 Ara 16:26 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: ••3399 kartında 6,99 GBP'lik işlem limit yetersizliğiyle reddedildi (VakıfBank bildirimi). YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi reddedildi. YENİ MAİL 15.12 22:24 (15 Ara 22:24 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 15 Ara: VakıfBank ••3399 kartında limit yetersiz, YourBusinessNumber 8,39 GBP işlemi çekilemedi. YENİ MAİL 16.12 09:24 (16 Ara 09:24 · YourBusinessNumber · 💳 Payment failure for YourBusinessNumber): 16 Ara 2026'da yeni ödeme başarısızlık e-postası geldi; billing panelinden kart bilgisi güncellenmeli. YENİ MAİL 16.12 11:53 (16 Ara 11:52 · hello@yourbusinessnumber.com · Payment Invoice from YourBusinessNumber): 16 Ara: YourBusinessNumber ödemenin başarılı olduğunu ve faturanın Stripe'ta hazır olduğunu bildirdi. YENİ MAİL 16.12 12:02 (16 Ara 12:02 · Link · Your backup payment was charged): 16 Ara: £6,99 yedek Visa *0149 ile çekildi; ana Mastercard *9016 reddedildi.",
+      "done": true,
+      "doneAt": "2026-12-16 13:30",
+      "proof": "16.12: YourBusinessNumber 'başarılı ödeme' faturası + Link makbuzu £6,99 (yedek Visa ••0149)"
     },
     {
       "title": "HubSpot hesabı askıda (fatura 864025700)",
@@ -1367,7 +1378,10 @@
       "amount_try": 757,
       "due_date": "2026-12-09",
       "title": "Kemal Şafak",
-      "note": "Paraşüt ticari e-fatura (₺757). 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+      "note": "Paraşüt ticari e-fatura (₺757). 8 gün içinde Paraşüt'te kabul veya red edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-16 13:30",
+      "proof": "e-Fatura 8 günlük kabul/red süresi doldu (9 Ara)"
     },
     {
       "action_type": "Ödeme",
@@ -1505,12 +1519,12 @@
       "action_type": "Ödeme",
       "category": "Kredi kartı",
       "party": "VakıfBank",
-      "amount": "",
-      "due": "Ekstre ekinde",
-      "urgency": "gray",
-      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok. YENİ MAİL 16.12 10:43 (16 Ara 10:43 · VakıfBank · Aksama Bildirim): 16 Ara: VakıfBank ••3399 kredi kartı ödemesi 1 gün gecikmiş, bankadan uyarı geldi; hemen ödenmeli.",
+      "amount": "₺364.494,73",
+      "due": "Son ödeme 15 Ara (geçti)",
+      "note": "6 Ara hesap özeti geldi; tutar ve son ödeme tarihi PDF ekinde, mail gövdesinde yok. YENİ MAİL 16.12 10:43 (16 Ara 10:43 · VakıfBank · Aksama Bildirim): 16 Ara: VakıfBank ••3399 kredi kartı ödemesi 1 gün gecikmiş, bankadan uyarı geldi; hemen ödenmeli. VakıfBank 15.12 bildirimi: ••3399 ekstre borç bakiyesi ₺364.494,73, son ödeme 15 Aralık.",
       "mail_thread": "1a24a936c337d7a4",
-      "uid": "tn8p8y"
+      "uid": "tn8p8y",
+      "due_date": "2026-12-15"
     },
     {
       "action_type": "Ödeme",
@@ -1576,7 +1590,10 @@
       "mail_thread": "1a25fb078d3a3b9c",
       "urgency": "orange",
       "title": "İstanbul Cerrahi",
-      "note": "İstanbul Cerrahi (Ebru Yıldız) bakiye yazışması: fatura kesilmesi ve bu hafta ödeme planına alınması talep edildi; tutar mailde yok, teyit edilmeli."
+      "note": "İstanbul Cerrahi (Ebru Yıldız) bakiye yazışması: fatura kesilmesi ve bu hafta ödeme planına alınması talep edildi; tutar mailde yok, teyit edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-16 13:30",
+      "proof": "Garanti'den 15.12 ₺693,10 ödeme (Paraşüt banka aktarım bildirimi; aynı gün EFT kesintisi 'Nate enjeksiyon')"
     },
     {
       "action_type": "Yanıt",
@@ -1598,7 +1615,10 @@
         "date": "2026-12-10",
         "amount_try": 693.1,
         "drive_url": "https://drive.google.com/file/d/12qwLN3LtmG-Ws0V5jE7jqjef4sqePYPY/view?usp=drivesdk"
-      }
+      },
+      "done": true,
+      "doneAt": "2026-12-16 13:30",
+      "proof": "Garanti'den 15.12 ₺693,10 ödeme (Paraşüt banka aktarım bildirimi; aynı gün EFT kesintisi 'Nate enjeksiyon')"
     },
     {
       "action_type": "Ödeme",
@@ -1648,6 +1668,18 @@
       "urgency": "yellow",
       "title": "HEMENGETİR TEKNOLOJİ LİMİTED ŞİRKETİ",
       "note": "Paraşüt'e gelen ticari e-Fatura (temel ₺435,20): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+    },
+    {
+      "title": "Kanyon Finans toplam bakiye",
+      "action_type": "Ödeme",
+      "category": "Aidat",
+      "party": "Kanyon Finans",
+      "amount": "₺80.253,59",
+      "due": "En kısa sürede (15 Ara bildirimi)",
+      "urgency": "orange",
+      "note": "Kanyon Finans 15.12 bakiye bildirimi. Açık Kanyon aidat/fatura satırlarını kapsıyor olabilir; toplama iki kez ekleme, Apsiyon'dan döküm kontrol et.",
+      "source": "email",
+      "id": "1a279a3be2e19ccd"
     }
   ],
   "departments": [
@@ -1656,7 +1688,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-10 07:15",
+      "updated": "2026-12-16 13:30",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2499,6 +2531,24 @@
           "source": "todoist",
           "plan_date": "2026-12-10",
           "note": "YENİ MAİL 10.12 10:03 (10 Ara 10:03 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (10 Ara): son tarih 31.12; başvuru yapılmazsa 30.11 tecil taksiti ₺17.664,99 ödenmeli. YENİ MAİL 11.12 10:23 (11 Ara 10:22 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (11 Ara): son tarih 31.12, başvuru o güne kadar yapılmazsa 30.11 tecil taksiti ₺17.664,99 o güne kadar ödenmeli; Ersun Bey'e hatırlatma ve 30.09 bilanço/likidite maili gönderilmeli."
+        },
+        {
+          "text": "Ersun ile KDV kararları: Tetik 9.300, Hafsa/Clayton/Nate, Doğuş Spor, KDV 2, MK mükerrer fatura?",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9Qc98MMxCrff5p",
+          "source": "todoist",
+          "plan_date": "2026-12-16"
+        },
+        {
+          "text": "Banka bakiyelerini çek (İş TL/EUR, Garanti TL, iyzico, İşPOS) → runway hesapla",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9Qc98fjMH9xF5G",
+          "source": "todoist",
+          "plan_date": "2026-12-16"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -3783,7 +3833,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-11 07:10",
+      "updated": "2026-12-16 13:30",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -4038,9 +4088,75 @@
           "source": "email",
           "id": "1a25f3ea67919bb9",
           "feed": true
+        },
+        {
+          "text": "Hülya HubSpot'ta bilinmeyen bir kişiyle konuşmada seni etiketledi (15 Ara, 'fyi'): mention'a bak.",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Hülya Alkan",
+          "amount": "",
+          "due": "",
+          "owner": "",
+          "source": "email",
+          "id": "1a279bc48dd7a5c7",
+          "urgency": "gray"
+        },
+        {
+          "text": "Slarah Heke (gastric sleeve, depozito 19 Şub): Selin 'Lost yapalım, son kez yeni yıl fiyat bilgisiyle yazacağım' dedi; onayla, depozito/iade durumunu not ettir.",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Selin / Slarah Heke",
+          "amount": "",
+          "due": "",
+          "owner": "",
+          "source": "email",
+          "id": "1a279bc17dd49db2",
+          "urgency": "gray"
+        },
+        {
+          "text": "Sam Hawke kalan ödemesini link ile al (henüz ödenmedi); operasyon 11 Ocak.",
+          "action_type": "Ödeme",
+          "category": "Tahsilat",
+          "party": "Sam Hawke",
+          "amount": "NZ$5.240",
+          "due": "21 Ara",
+          "owner": "",
+          "source": "email",
+          "id": "1a2742b783910104",
+          "due_date": "2026-12-21"
+        },
+        {
+          "text": "Lusia Matua kalan ödemesini link ile al (KiwiSaver onaylı); operasyon 25 Ocak.",
+          "action_type": "Ödeme",
+          "category": "Tahsilat",
+          "party": "Lusia Matua",
+          "amount": "NZ$4.890",
+          "due": "4 Ocak'a kadar",
+          "owner": "",
+          "source": "email",
+          "id": "1a27509493cf63a9",
+          "due_date": "2027-01-04"
+        },
+        {
+          "text": "Deposit Paid'lerden para al (Early bird)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6gWwjr466MRF2mph",
+          "source": "todoist",
+          "plan_date": "2026-12-16"
+        },
+        {
+          "text": "Quoted'ları booked'a çevirmeye çalış (bir havuçla)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6gWwjwHchcvJ246h",
+          "source": "todoist",
+          "plan_date": "2026-12-16"
         }
       ],
-      "summary": "Poko Rongo (hastane/fiyat farkı) ve Vanessa King etiketleri açık; Sonia, William Morris ve Ekim'den gecikmiş işler duruyor",
+      "summary": "Sam Hawke NZ$5.240 (21 Ara) ve Lusia NZ$4.890 (4 Ocak) tahsil edilecek; Berxwedan ve Vanessa işleri açık",
       "notes": [
         {
           "text": "Moana McRae (Oceanscape), NZ'de kilo koçluğu yapan Sonia'yı (mindempowerment.co.nz) bariatrik hastalar için referral ortaklığı amacıyla tanıttı; Sonia ile Ahmet'in iletişime geçmesi bekleniyor. (kaynak: E-posta (27 Kas 10:51): Moana McRae · E INTROS for Bari coaching)",
@@ -4081,7 +4197,7 @@
       "name": "İLKSEN",
       "area": "Marketing",
       "status": "red",
-      "updated": "2026-12-08 07:16",
+      "updated": "2026-12-16 13:30",
       "items": [
         {
           "text": "Yeni reklam leadlerinin tam akışını analiz et/izle (kaçak olmasın, qualified lead oranları)",
@@ -4173,9 +4289,21 @@
           "owner": "",
           "source": "email",
           "id": "1a24bb6873e2beb9"
+        },
+        {
+          "text": "HubSpot'ta Facebook sayfasını yeniden bağla: sayfa bağlantısı koptu, sayfa mesajları gelen kutusuna düşmüyor.",
+          "action_type": "Yanıt",
+          "category": "Reklam",
+          "party": "HubSpot / Facebook",
+          "amount": "",
+          "due": "",
+          "owner": "",
+          "source": "email",
+          "id": "1a27a124309f3f69",
+          "urgency": "red"
         }
       ],
-      "summary": "HubSpot–Facebook bağlantısı koptu; Ekim'den kalan açık işler gecikmiş görünüyor",
+      "summary": "HubSpot'ta Facebook sayfa bağlantısı koptu; Ekim'den kalan açık işler gecikmiş",
       "notes": [
         {
           "text": "Google Search Console (f-fsport.com): sayfaların indekslenmemesi uyarısı. Nedenler: alternatif sayfa/canonical etiketi, Google'ın farklı canonical seçmesi, yönlendirmeli sayfa, kullanıcı canonical'ı olmayan kopya. İndeksleme raporunu incele. (kaynak: E-posta (7 Ara 05:23): Google Search Console Team · New reasons prevent pages fr)",
@@ -4888,8 +5016,8 @@
       "name": "İDARİ",
       "area": "İdari & Ofis",
       "status": "red",
-      "summary": "Netlify kredisi bitti, production deploy durdu; Turkcell ₺7.624,70 (8 Ara)",
-      "updated": "2026-12-08 12:51",
+      "summary": "Netlify kart istiyor; Google Workspace ve Turkcell ödemeleri açık",
+      "updated": "2026-12-16 13:30",
       "items": [
         {
           "uid": "vlmdj8",
@@ -5116,6 +5244,18 @@
           "due_date": "2026-12-09",
           "text": "Google Cloud Essential Contacts: Technical ve Security iletişim kişilerini güncelle, izlenen bir grup adresi ekle (proje: my-project-1540220831272). Son gün 9 Aralık.",
           "owner": ""
+        },
+        {
+          "text": "Netlify: geçerli kredi kartı tanımla (ahmet-zdguy2u ekibi), yoksa projelerin hizmeti etkilenir (15 ve 16 Ara uyarısı).",
+          "action_type": "Ödeme",
+          "category": "Abonelik",
+          "party": "Netlify",
+          "amount": "",
+          "due": "",
+          "owner": "",
+          "source": "email",
+          "id": "1a27d56082e4a628",
+          "urgency": "red"
         }
       ],
       "notes": [
@@ -5246,8 +5386,8 @@
       "name": "AHMET",
       "area": "Şahsi-Todo",
       "status": "red",
-      "summary": "EnskAI demo günü bekliyor; şahsi yapılacaklar",
-      "updated": "2026-12-12 12:25",
+      "summary": "Apple abonelik ödemesi sorunu; İş Bankası kartı ve elektrik faturası açık",
+      "updated": "2026-12-16 13:30",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -5511,6 +5651,18 @@
           "text": "Athens Heart Suites host'u pasaport/kimlik bilgisini Airbnb mesajı üzerinden istiyor (Yunanistan kanunu); check-in öncesi gönderilmeli, ayrıca varış saati bildirilmeli.",
           "owner": "",
           "note": "YENİ MAİL 13.12 09:05 (13 Ara 09:05 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Check-in 13 Ara 15:00, check-out 16 Ara 11:00; adres Plateia Eleftherias 7 (Psirri), kart ve anahtar resepsiyondan alınıp çıkışta teslim edilecek. YENİ MAİL 13.12 09:50 (13 Ara 09:50 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Airbnb co-host (13 Ara 06:50): oda hazır olunca bildirecekler; check-in 13 Ara 15:00, checkout 16 Ara 11:00. YENİ MAİL 13.12 15:00 (13 Ara 15:00 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Ev sahibi (Aimilios) 13 Ara'da check-in için odanın hazır olduğunu bildirdi; check-in 15:00. YENİ MAİL 13.12 15:35 (13 Ara 15:34 · Airbnb · RE: Reservation for Athens Heart Suites Rooftop Acropolis Vi): Airbnb bildirimi (13 Ara): ev sahibi yardımcısı Aimilios 'We are on our way, thanks' mesajına tepki verdi; rezervasyon 13-16 Ara, check-in 15:00."
+        },
+        {
+          "text": "Apple aboneliklerinde ödeme sorunu (YouTube Premium ₺159,99, HiNoter haftalık ₺184,99): 15 Ara'daki fatura bilgisi güncellemesiyle düzeldi mi kontrol et.",
+          "action_type": "Ödeme",
+          "category": "Abonelik",
+          "party": "Apple",
+          "amount": "₺159,99 + ₺184,99",
+          "due": "",
+          "owner": "",
+          "source": "email",
+          "id": "1a276d6335a687a3",
+          "urgency": "gray"
         }
       ],
       "notes": [
@@ -5589,7 +5741,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 12:10",
+  "updated": "2026-12-16 13:30",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10441,7 +10593,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-15",
+  "meetings_date": "2026-12-16",
   "directory": [
     {
       "id": "g5cmcp",
