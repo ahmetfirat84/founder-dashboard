@@ -2862,7 +2862,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "yellow",
-      "updated": "2026-12-15 15:25",
+      "updated": "2026-12-16 08:45",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3248,6 +3248,22 @@
           "mail_thread": "1a279a9d833bdc9c",
           "due_date": "2026-12-17",
           "text": "Yargı ve İş Dünyası Sempozyumu (Ocak 2027, İstanbul) gündem önerileri: sorun ve çözüm önerilerini kurumsaliletisim@hib.org.tr adresine gönder. Gönderen domain hibhaber.org; resmi adres hib.org.tr ile teyit et.",
+          "owner": ""
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "DYS",
+          "party": "Ticaret Bakanlığı (DYS)",
+          "amount": "",
+          "due": "Süre belirtilmemiş",
+          "uid": "3rrv5z",
+          "source": "mail-gelen",
+          "origin": "E-posta (16 Ara 08:45): Destek Yonetim Sistemi Bildirim Servisi · Ticaret Bakanlığı (DYS) - Ön Onay Başvurusu Sonucu",
+          "wamid": "1a27d62036ee519e",
+          "mail_thread": "1a27d620390c366d",
+          "imp": "high",
+          "urgency": "gray",
+          "text": "Uluslararası Sağlık Turisti Ulaşım ön onay başvurusu (destek kodu 26.HUST.003408, 25.10.2026) için eksik belge/bilgi bekleniyor. DYS Başvuru Listesi > YAZIŞMALAR üzerinden eksikleri tamamla.",
           "owner": ""
         }
       ],
@@ -5555,7 +5571,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 08:32",
+  "updated": "2026-12-16 08:45",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5573,7 +5589,6 @@
     }
   ],
   "asistan_seen": [
-    "1a1fd5fb2cb2b223",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0MzkyRTZGNEFFNkY2NDU4NjMA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4Q0M2NTg3Mjk4QzMzMkUxQ0IA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRUExNUVGREU4RTgxMjAzNjQA",
@@ -5872,7 +5887,8 @@
     "1a27b29803fd9463",
     "1a27d520481006f8",
     "1a27d5210ad0c07f",
-    "1a27d56082e4a628"
+    "1a27d56082e4a628",
+    "1a27d62036ee519e"
   ],
   "feed_order": [
     "qt5dom",
