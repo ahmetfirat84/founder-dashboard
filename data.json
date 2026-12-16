@@ -3265,6 +3265,22 @@
           "urgency": "gray",
           "text": "Uluslararası Sağlık Turisti Ulaşım ön onay başvurusu (destek kodu 26.HUST.003408, 25.10.2026) için eksik belge/bilgi bekleniyor. DYS Başvuru Listesi > YAZIŞMALAR üzerinden eksikleri tamamla.",
           "owner": ""
+        },
+        {
+          "action_type": "Belge",
+          "category": "Teşvik",
+          "party": "Ticaret Bakanlığı (DYS)",
+          "amount": "",
+          "due": "Eksik belge bekleniyor",
+          "uid": "2pabln",
+          "source": "mail-gelen",
+          "origin": "E-posta (16 Ara 08:45): Destek Yonetim Sistemi Bildirim Servisi · Ticaret Bakanlığı (DYS) - Ön Onay Başvurusu Sonucu",
+          "wamid": "1a27d620390c366d",
+          "mail_thread": "1a27d620390c366d",
+          "imp": "high",
+          "urgency": "gray",
+          "text": "Uluslararası Sağlık Turisti Ulaşım ön onay başvurusu (destek kodu 26.HUST.003405, 24.10.2026) için DYS eksik belge bildirdi; eksik belgeleri YAZIŞMALAR üzerinden tamamla.",
+          "owner": ""
         }
       ],
       "summary": "HİB aidatı ₺74.912,04 (Ekim sonu), IC Hospital imzası, periyodik DYS/Paraşüt işleri",
@@ -5589,7 +5605,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0MzkyRTZGNEFFNkY2NDU4NjMA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4Q0M2NTg3Mjk4QzMzMkUxQ0IA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRUExNUVGREU4RTgxMjAzNjQA",
     "1a2016d919926aed",
@@ -5888,7 +5903,8 @@
     "1a27d520481006f8",
     "1a27d5210ad0c07f",
     "1a27d56082e4a628",
-    "1a27d62036ee519e"
+    "1a27d62036ee519e",
+    "1a27d620390c366d"
   ],
   "feed_order": [
     "qt5dom",
