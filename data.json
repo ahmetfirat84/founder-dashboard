@@ -5448,7 +5448,8 @@
           "amount_try": 535,
           "due_date": "2026-12-15",
           "text": "Etiler konut elektrik faturası BEA2026052718227 (06.11-05.12 dönemi), ödenecek ₺535,00; İş Bankası otomatik ödeme talimatı var.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 16.12 12:10 (16 Ara 12:09 · Turkiye Is Bankasi A.S · Ödenemeyen Talimatlı Fatura Bilgisi): İş Bankası 16.12: 15.12 son ödeme tarihli ₺535 talimatlı fatura bakiye yetersizliğinden ödenemedi; hesaba bakiye koyup manuel ödeme gerekiyor."
         },
         {
           "text": "Beşiktaş Belediyesi: imardan sorumlu kişiye soruları sor",
@@ -5588,7 +5589,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 12:02",
+  "updated": "2026-12-16 12:10",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5606,7 +5607,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2030b4c42025be",
     "1a205ee6b57cd1f3",
     "1a205ee75210e6b8",
     "1a2060f203b24acb",
@@ -5905,7 +5905,8 @@
     "1a27dce450f1e5f3",
     "1a27df55f4227314",
     "1a27e0de624bcbee",
-    "1a27e1651dff4f35"
+    "1a27e1651dff4f35",
+    "1a27e1d5eb6556bf"
   ],
   "feed_order": [
     "qt5dom",
