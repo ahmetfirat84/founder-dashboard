@@ -5662,7 +5662,9 @@
           "owner": "",
           "source": "email",
           "id": "1a276d6335a687a3",
-          "urgency": "gray"
+          "urgency": "gray",
+          "uid": "z98lpc",
+          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir."
         }
       ],
       "notes": [
@@ -5741,7 +5743,7 @@
       ]
     }
   ],
-  "updated": "2026-12-16 20:34",
+  "updated": "2026-12-17 06:13",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5759,7 +5761,6 @@
     }
   ],
   "asistan_seen": [
-    "1a20801e606591d1",
     "1a208438faac62e9",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEUxRDg3RDc1MEQ3NUVGNDVFRgA=",
     "1a209a6cc35a45f3",
@@ -6058,7 +6059,8 @@
     "1a27e7da9cf87635",
     "1a27ecf2e7f85d32",
     "1a27fea2c809f09c",
-    "1a27fea9faf4be55"
+    "1a27fea9faf4be55",
+    "1a281fd1e026ab91"
   ],
   "feed_order": [
     "qt5dom",
