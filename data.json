@@ -3752,6 +3752,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "Google Play gizlilik ayarları değişikliği bildirimi (finance@andnewme.com): kişiselleştirme ve Play Geçmişi artık Web ve Uygulama Etkinliği'nden değil doğrudan Google Play'den yönetilecek; işlem gerekmiyor. (kaynak: E-posta (18 Ara 02:09): Google · Google Play'de gizlilik ayarlarının işleyiş şek)",
+          "at": "2026-12-18 02:09"
+        },
+        {
           "text": "Cloudflare ESA/SSA ve Gizlilik Politikası güncellemesi: 15 Ocak 2027'de yürürlüğe giriyor, aksiyon gerekmiyor. (kaynak: E-posta (17 Ara 12:07): Cloudflare · Updates to our Terms and Privacy Policy)",
           "at": "2026-12-17 12:08"
         },
@@ -5811,7 +5815,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 19:19",
+  "updated": "2026-12-18 02:09",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5829,7 +5833,6 @@
     }
   ],
   "asistan_seen": [
-    "1a20ea99fdba8e2e",
     "1a20f4bc701b2e23",
     "1a20f8acfbed34d3",
     "1a20f9dcddea39cb",
@@ -6128,7 +6131,8 @@
     "1a2835312e3ccc7c",
     "1a283a7f9296bf22",
     "1a283f889731d38b",
-    "1a284cc6877db257"
+    "1a284cc6877db257",
+    "1a2864441f6f4416"
   ],
   "feed_order": [
     "qt5dom",
