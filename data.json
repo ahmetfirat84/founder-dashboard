@@ -3752,6 +3752,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "Cloudflare ESA/SSA ve Gizlilik Politikası güncellemesi: 15 Ocak 2027'de yürürlüğe giriyor, aksiyon gerekmiyor. (kaynak: E-posta (17 Ara 12:07): Cloudflare · Updates to our Terms and Privacy Policy)",
+          "at": "2026-12-17 12:08"
+        },
+        {
           "text": "TÜRSAB İstanbul Şişli BTK: 8 Aralık 2026 Salı 14:00, Havayolu ve IATA üye bilgilendirme toplantısı (hibrit, Zoom linki mailde). Katılım durumu ihtisasbaskanliklari@tursab.org.tr adresine bildirilmeli. (kaynak: E-posta (7 Ara 11:19): TÜRSAB İstanbul Şişli Bölge Temsil Kurul · Havayolu ve IA)",
           "at": "2026-12-07 11:20"
         },
@@ -5803,7 +5807,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 11:43",
+  "updated": "2026-12-17 12:08",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5821,7 +5825,6 @@
     }
   ],
   "asistan_seen": [
-    "1a20c61bbfbf3ac4",
     "1a20cc9ec7bb3a3e",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E3MENBOTkxMkZGRTU3OUIxREIA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E3MDIyNEEzRUI1MkJFMjQ3MzkA",
@@ -6120,7 +6123,8 @@
     "1a282b451b2fcd9b",
     "1a282c2aed2d1c1a",
     "1a2831e360332896",
-    "1a2832b2ca139191"
+    "1a2832b2ca139191",
+    "1a28341cb5a405b4"
   ],
   "feed_order": [
     "qt5dom",
