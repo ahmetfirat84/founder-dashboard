@@ -4513,7 +4513,9 @@
             "thread": "1a0ddfda1a6177aa",
             "note": "İş Bankası (Cengiz Dinçer) 29 Eyl: başvuru formu + yıllık ücret ₺13.999"
           },
-          "moved_from": "Muhasebe"
+          "moved_from": "Muhasebe",
+          "uid": "fb6uia",
+          "note": "YENİ MAİL 17.12 13:59 (17 Ara 13:59 · Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-ticaret sanal POS (): Cengiz Dinçer izinde; talep Halil Ongun'a yönlendirildi (0507 197 37 07)."
         },
         {
           "text": "Selin'in 15 Eki izin talebi Kolay İK'te onay bekliyor (14 Eki'den beri), Ahmet onaylayacak. Süreç takibi",
@@ -5807,7 +5809,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 12:26",
+  "updated": "2026-12-17 13:59",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5825,7 +5827,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E3MDIyNEEzRUI1MkJFMjQ3MzkA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRTRCNkNFREQ0NEYzMUZCQjgA",
     "1a20d5261434f256",
     "1a20ea99fdba8e2e",
@@ -6124,7 +6125,8 @@
     "1a2832b2ca139191",
     "1a28341cb5a405b4",
     "1a2834dd1b050d5b",
-    "1a2835312e3ccc7c"
+    "1a2835312e3ccc7c",
+    "1a283a7f9296bf22"
   ],
   "feed_order": [
     "qt5dom",
