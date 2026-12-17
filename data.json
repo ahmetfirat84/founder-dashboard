@@ -5624,7 +5624,9 @@
           "urgency": "gray",
           "owner": "Ahmet",
           "source": "email",
-          "id": "1a2243df2e4a9976"
+          "id": "1a2243df2e4a9976",
+          "uid": "ua5dpq",
+          "note": "YENİ MAİL 17.12 15:27 (17 Ara 15:27 · Georgi Ivanov · Re: Please switch on the Claude connector for F-F Sport): 17 Ara: Georgi takip maili attı, geri bildirim soruyor; gelecek hafta kısa görüşme önerdi."
         },
         {
           "text": "İş Bankası bireysel kart 80 gün gecikmede: Melih Kurşun'dan (02123164391) net tutarı teyit et, ödeme/yapılandırma yap; 90. günde avukata devir",
@@ -5809,7 +5811,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 13:59",
+  "updated": "2026-12-17 15:27",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5827,7 +5829,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRTRCNkNFREQ0NEYzMUZCQjgA",
     "1a20d5261434f256",
     "1a20ea99fdba8e2e",
     "1a20f4bc701b2e23",
@@ -6126,7 +6127,8 @@
     "1a28341cb5a405b4",
     "1a2834dd1b050d5b",
     "1a2835312e3ccc7c",
-    "1a283a7f9296bf22"
+    "1a283a7f9296bf22",
+    "1a283f889731d38b"
   ],
   "feed_order": [
     "qt5dom",
