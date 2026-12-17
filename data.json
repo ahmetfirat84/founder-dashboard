@@ -5326,6 +5326,10 @@
       ],
       "notes": [
         {
+          "text": "Google Apps Script 'asistan-mail-to-dashboard' 16-17 Aralık'ta iki kez 'Gmail operation not allowed' hatasıyla durdu; mail otomasyonu çalışmıyor olabilir, Gmail izinlerini kontrol et. (kaynak: E-posta (17 Ara 19:18): noreply-apps-scripts-notifications@googl · Summary of fa)",
+          "at": "2026-12-17 19:19"
+        },
+        {
           "text": "Microsoft DMARC aggregate raporu (andnewme.com, 15 Ara verisi): otomatik teknik rapor, aksiyon gerektirmiyor. (kaynak: E-posta (17 Ara 07:04): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
           "at": "2026-12-17 07:05"
         },
@@ -5440,10 +5444,6 @@
         {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' 26 Kasım'da 4 kez sunucu hatasıyla başarısız oldu (3:57, 11:38, 18:31, 19:09); tetikleyici/çalışma durumu kontrol edilmeli. (kaynak: E-posta (27 Kas 04:29): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-11-27 04:30"
-        },
-        {
-          "text": "Netlify (ahmet-zdguy2u team): bu faturalama döneminde (7 Kas–6 Ara) 1000 kredinin %75'i kullanıldı; limit yaklaşıyor, Pro plan (3000 kredi/ay) değerlendirilebilir. (kaynak: E-posta (26 Kas 18:48): Netlify · [Netlify] You've used 75% of your credits on a)",
-          "at": "2026-11-26 18:49"
         }
       ]
     },
@@ -5811,7 +5811,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 15:27",
+  "updated": "2026-12-17 19:19",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5829,7 +5829,6 @@
     }
   ],
   "asistan_seen": [
-    "1a20d5261434f256",
     "1a20ea99fdba8e2e",
     "1a20f4bc701b2e23",
     "1a20f8acfbed34d3",
@@ -6128,7 +6127,8 @@
     "1a2834dd1b050d5b",
     "1a2835312e3ccc7c",
     "1a283a7f9296bf22",
-    "1a283f889731d38b"
+    "1a283f889731d38b",
+    "1a284cc6877db257"
   ],
   "feed_order": [
     "qt5dom",
