@@ -2554,6 +2554,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (16 Ara): Garanti hesabına iyzi üzerinden 96 € müşteri tahsilatı (YENİBEN EL) geldi, Paraşüt'e aktarıldı; eşleşmemiş işlem yok. (kaynak: E-posta (17 Ara 08:44): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-17 08:44"
+        },
+        {
           "text": "iyzico toplu ödeme: Yeniben hesabına 16.12.2026'da 96 EUR yatırıldı (2 işlem × 48 EUR). Paraşüt'teki tahsilatlarla eşleştirilmeli. (kaynak: E-posta (16 Ara 11:25): iyzico · Toplu ödemeniz gerçekleştirildi)",
           "at": "2026-12-16 11:26"
         },
@@ -2668,10 +2672,6 @@
         {
           "text": "Paraşüt (4 Ara 2026): İş Bankası'nda 4 işlem eşleşmemiş. Maaş çıkışları 2x ₺60.000, döviz satış virmanı +₺116.763, Yeniben girişi +₺4.000, EFT ücretleri 2x ₺83,75. Paraşüt'te eşleştirilmeli. (kaynak: E-posta (5 Ara 08:26): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-05 08:26"
-        },
-        {
-          "text": "Paraşüt 05.12 bildirimi: 4 Aralık'ta 4.000 TL FAST transferi, 28.075 TL maaş FAST ve kesintiler Paraşüt'e aktarıldı; 3 banka işlemi hâlâ eşleştirilmemiş (Kasa ve Bankalar). (kaynak: E-posta (5 Ara 08:16): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-05 08:17"
         }
       ],
       "drawer": [
@@ -5743,7 +5743,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 07:05",
+  "updated": "2026-12-17 08:44",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5761,7 +5761,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEUxRDg3RDc1MEQ3NUVGNDVFRgA=",
     "1a209a6cc35a45f3",
     "1a209ea4f1972a3b",
     "1a20bcc56c17eae4",
@@ -6060,7 +6059,8 @@
     "1a27fea2c809f09c",
     "1a27fea9faf4be55",
     "1a281fd1e026ab91",
-    "1a2822c6fb995e43"
+    "1a2822c6fb995e43",
+    "1a28287babb7f196"
   ],
   "feed_order": [
     "qt5dom",
