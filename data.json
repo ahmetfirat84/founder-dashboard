@@ -5260,6 +5260,10 @@
       ],
       "notes": [
         {
+          "text": "Microsoft DMARC aggregate raporu (andnewme.com, 15 Ara verisi): otomatik teknik rapor, aksiyon gerektirmiyor. (kaynak: E-posta (17 Ara 07:04): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
+          "at": "2026-12-17 07:05"
+        },
+        {
           "text": "Claude hesabına 16 Ara 17:33'te yeni passkey eklendi (İstanbul, Chrome/Mac). Size ait değilse claude.ai hesap ayarlarından cihazları kontrol edin. (kaynak: E-posta (16 Ara 20:33): Anthropic · Security alert: new passkey added to your Cl)",
           "at": "2026-12-16 20:34"
         },
@@ -5374,10 +5378,6 @@
         {
           "text": "Netlify (ahmet-zdguy2u team): bu faturalama döneminde (7 Kas–6 Ara) 1000 kredinin %75'i kullanıldı; limit yaklaşıyor, Pro plan (3000 kredi/ay) değerlendirilebilir. (kaynak: E-posta (26 Kas 18:48): Netlify · [Netlify] You've used 75% of your credits on a)",
           "at": "2026-11-26 18:49"
-        },
-        {
-          "text": "Google Apps Script 'asistan-mail-to-dashboard' son günlerde sunucu hatası (DEADLINE_EXCEEDED / server error) nedeniyle 23-24 Kasım'da birkaç kez çalışamadı; mail akışı kontrol edilmeli. (kaynak: E-posta (24 Kas 07:24): noreply-apps-scripts-notifications@googl · Summary of fa)",
-          "at": "2026-11-24 07:25"
         }
       ]
     },
@@ -5743,7 +5743,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 06:13",
+  "updated": "2026-12-17 07:05",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5761,7 +5761,6 @@
     }
   ],
   "asistan_seen": [
-    "1a208438faac62e9",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEUxRDg3RDc1MEQ3NUVGNDVFRgA=",
     "1a209a6cc35a45f3",
     "1a209ea4f1972a3b",
@@ -6060,7 +6059,8 @@
     "1a27ecf2e7f85d32",
     "1a27fea2c809f09c",
     "1a27fea9faf4be55",
-    "1a281fd1e026ab91"
+    "1a281fd1e026ab91",
+    "1a2822c6fb995e43"
   ],
   "feed_order": [
     "qt5dom",
