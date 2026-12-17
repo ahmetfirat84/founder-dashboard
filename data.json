@@ -2554,6 +2554,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 16 Aralık'ta İş Bankası'ndan 3 işlem Paraşüt'e aktarıldı (₺2.716 İşCep kredi kartı borç ödemesi, ₺0,13 virman, ₺2.716,13 döviz satış virmanı); 3 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (17 Ara 09:48): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-17 09:49"
+        },
+        {
           "text": "Findeks uyarı hizmeti: kaydettiğiniz koşullardan biri gerçekleşti (17 Ara). Detay için Findeks hesabına giriş gerekiyor. (kaynak: E-posta (17 Ara 09:33): Findeks · Uyarı'dan Bildiriminiz Var!)",
           "at": "2026-12-17 09:33"
         },
@@ -2668,10 +2672,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-05 no 4J3TVLAX-0035 → https://drive.google.com/file/d/1vayleDyr_QVTwIr1B0wflZ_h8KAaQ3KS/view?usp=drivesdk",
           "at": "2026-12-05 16:45"
-        },
-        {
-          "text": "Uber Turkey Yazılım e-faturası (Paraşüt, 05 Ara): temel ₺90, KDV dahil tutar ve vade e-faturada. Ödeme durumu teyit edilmeli. (kaynak: E-posta (5 Ara 13:38): Paraşüt · Yeni bir e-Faturanız var)",
-          "at": "2026-12-05 13:39"
         }
       ],
       "drawer": [
@@ -5743,7 +5743,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 09:33",
+  "updated": "2026-12-17 09:49",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5761,7 +5761,6 @@
     }
   ],
   "asistan_seen": [
-    "1a209ea4f1972a3b",
     "1a20bcc56c17eae4",
     "1a20c3bb51bbb465",
     "1a20c61bbfbf3ac4",
@@ -6060,7 +6059,8 @@
     "1a281fd1e026ab91",
     "1a2822c6fb995e43",
     "1a28287babb7f196",
-    "1a282b451b2fcd9b"
+    "1a282b451b2fcd9b",
+    "1a282c2aed2d1c1a"
   ],
   "feed_order": [
     "qt5dom",
