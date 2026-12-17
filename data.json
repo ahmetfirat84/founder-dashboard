@@ -5728,7 +5728,7 @@
           "id": "1a276d6335a687a3",
           "urgency": "gray",
           "uid": "z98lpc",
-          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor."
+          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor. YENİ MAİL 17.12 12:26 (17 Ara 12:26 · Apple · Apple makbuzunuz.): 16 Aralık 2026'da HiNoter ₺184,99 Visa •0149 ile tahsil edildi (makbuz); sonraki yenileme 24 Aralık 2026."
         }
       ],
       "notes": [
@@ -5807,7 +5807,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 12:21",
+  "updated": "2026-12-17 12:26",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5825,7 +5825,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E3MENBOTkxMkZGRTU3OUIxREIA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E3MDIyNEEzRUI1MkJFMjQ3MzkA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FCRTRCNkNFREQ0NEYzMUZCQjgA",
     "1a20d5261434f256",
@@ -6124,7 +6123,8 @@
     "1a2831e360332896",
     "1a2832b2ca139191",
     "1a28341cb5a405b4",
-    "1a2834dd1b050d5b"
+    "1a2834dd1b050d5b",
+    "1a2835312e3ccc7c"
   ],
   "feed_order": [
     "qt5dom",
