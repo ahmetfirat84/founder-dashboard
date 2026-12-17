@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,14 +8,19 @@
   ],
   "meetings": [
     {
-      "time": "08:00",
-      "title": "Nassima El Jattari - Rhino with Dr Ayberk",
-      "note": "İstanbul Cerrahi · Selin, Cemre"
-    },
-    {
       "time": "12:30",
       "title": "& New Me_Daily",
       "note": "Hülya, Selin, Cemre · Google Meet"
+    },
+    {
+      "time": "14:00",
+      "title": "Ahmet <> Hülya 1:1",
+      "note": "Google Meet"
+    },
+    {
+      "time": "17:00",
+      "title": "Ahmet <> Selin 1:1",
+      "note": "Google Meet"
     }
   ],
   "cash_alerts": [
@@ -1688,7 +1693,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-16 13:30",
+      "updated": "2026-12-17 09:56",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2549,6 +2554,15 @@
           "uid": "td_6j9Qc98fjMH9xF5G",
           "source": "todoist",
           "plan_date": "2026-12-16"
+        },
+        {
+          "text": "Maliyet vade takvimi: ayarlanmış/ödenmiş hastaların hastane+otel+transfer borcu → 'serbest nakit' hesabı",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9QffXCMRFH8Pqp",
+          "source": "todoist",
+          "plan_date": "2026-12-17"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -2912,8 +2926,8 @@
       "key": "damla",
       "name": "DAMLA",
       "area": "Teşvik",
-      "status": "yellow",
-      "updated": "2026-12-16 08:45",
+      "status": "red",
+      "updated": "2026-12-17 09:56",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3332,9 +3346,20 @@
           "urgency": "gray",
           "text": "Uluslararası Sağlık Turisti Ulaşım ön onay başvurusu (destek kodu 26.HUST.003405, 24.10.2026) için DYS eksik belge bildirdi; eksik belgeleri YAZIŞMALAR üzerinden tamamla.",
           "owner": ""
+        },
+        {
+          "text": "DYS ulaşım ön onay 26.HUST.003405 ve 003408: 16 Ara'da eksik belge/bilgi istendi; DYS'de Yazışmalar'dan eksikleri gör ve yükle",
+          "action_type": "Belge",
+          "category": "Teşvik",
+          "party": "Ticaret Bakanlığı (DYS)",
+          "amount": "",
+          "due": "",
+          "urgency": "orange",
+          "source": "email",
+          "id": "1a27d620390c366d"
         }
       ],
-      "summary": "HİB aidatı ₺74.912,04 (Ekim sonu), IC Hospital imzası, periyodik DYS/Paraşüt işleri",
+      "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
       "notes": [
         {
           "text": "HİB e-postası (11 Ara): Uluslararası Sağlık Turisti Ulaşım Desteği başvurularında pasaport kimlik/giriş damgası sayfaları veya pasaport no-ad-soyad ile otel kaydı eksiksiz eklenmeli. Gönderen alan adı hibhaber.org, resmi HİB adresi hib.org.tr: teyit edilmeli. (kaynak: E-posta (11 Ara 17:07): Hizmet İhracatçıları Birliği Genel Sekre · Uluslararası )",
@@ -3833,7 +3858,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-16 13:30",
+      "updated": "2026-12-17 09:56",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -4154,6 +4179,17 @@
           "uid": "td_6gWwjwHchcvJ246h",
           "source": "todoist",
           "plan_date": "2026-12-16"
+        },
+        {
+          "text": "Hülya, Diva Ahmadzai'de seni etiketledi: satış olursa primin Selin ile birlikte olmasını not etti (Selin gerek yok dedi); karar senin",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Hülya Alkan / Diva Ahmadzai",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "source": "email",
+          "id": "1a27f2961e965d17"
         }
       ],
       "summary": "Sam Hawke NZ$5.240 (21 Ara) ve Lusia NZ$4.890 (4 Ocak) tahsil edilecek; Berxwedan ve Vanessa işleri açık",
@@ -4197,7 +4233,7 @@
       "name": "İLKSEN",
       "area": "Marketing",
       "status": "red",
-      "updated": "2026-12-16 13:30",
+      "updated": "2026-12-17 09:56",
       "items": [
         {
           "text": "Yeni reklam leadlerinin tam akışını analiz et/izle (kaçak olmasın, qualified lead oranları)",
@@ -4301,6 +4337,24 @@
           "source": "email",
           "id": "1a27a124309f3f69",
           "urgency": "red"
+        },
+        {
+          "text": "Lead canlandır",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6gFWcCqhfP8xrJp9",
+          "source": "todoist",
+          "plan_date": "2026-12-17"
+        },
+        {
+          "text": "Marketing toparlama: her oturumdan 5-10 satır durum notu + tek sayfa 'nakdi hızlandıran' özet",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9Qc98hWw852PrG",
+          "source": "todoist",
+          "plan_date": "2026-12-17"
         }
       ],
       "summary": "HubSpot'ta Facebook sayfa bağlantısı koptu; Ekim'den kalan açık işler gecikmiş",
@@ -5016,8 +5070,8 @@
       "name": "İDARİ",
       "area": "İdari & Ofis",
       "status": "red",
-      "summary": "Netlify kart istiyor; Google Workspace ve Turkcell ödemeleri açık",
-      "updated": "2026-12-16 13:30",
+      "summary": "Netlify ödendi; Google Workspace ve Turkcell ödemeleri açık",
+      "updated": "2026-12-17 09:56",
       "items": [
         {
           "uid": "vlmdj8",
@@ -5209,7 +5263,10 @@
           "source": "email",
           "id": "1a2188b896c4d9f1",
           "uid": "euxjzg",
-          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli. YENİ MAİL 13.12 08:35 (13 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 13 Ara e-postası: fatura dönemi bitti, kart girilmezse 16 gün içinde projeler askıya alınacak (team ahmet-zdguy2u). YENİ MAİL 14.12 08:36 (14 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 14 Ara e-postası: fatura dönemi bitti, kart bilgisi girilmezse projeler 15 gün içinde askıya alınacak. YENİ MAİL 15.12 08:36 (15 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 15 Ara: Netlify fatura dönemi bitti, bir kart eklenmezse 14 gün içinde (≈29 Ara) projeler askıya alınacak YENİ MAİL 16.12 08:32 (16 Ara 08:31 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 16 Ara e-postası: fatura döngüsü bitti, 13 gün içinde (yaklaşık 29 Aralık) projeler askıya alınacak; kredi kartı girilmeli. YENİ MAİL 16.12 13:55 (16 Ara 13:54 · Netlify, Inc. · Payment received for Netlify, Inc. invoice (#KRHOWA-00007)): 16 Ara 10:54: Netlify fatura #KRHOWA-00007 için ödeme alındı."
+          "note": "YENİ MAİL 02.12 18:33 (2 Ara 18:32 · Netlify · [Netlify] Action needed: ahmet-zdguy2u’s team has used all a): 2 Ara: ekip kredisi tükendi, production deploy ve Agent Runner durdu; 100 operasyonel kredi eklendi. Ek kredi alınmazsa yayındaki siteler 6 Aralık'a kadar askıya alınabilir. YENİ MAİL 08.12 08:36 (8 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 8 Ara: Netlify billing döngüsü bitti, kart girilmezse projeler 21 gün içinde askıya alınacak. YENİ MAİL 09.12 08:35 (9 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 9 Ara e-postası: fatura döngüsü bitti, geçerli kart girilmezse 20 gün içinde projeler askıya alınacak. YENİ MAİL 10.12 08:35 (10 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 10 Ara e-postası: billing dönemi bitti, 19 gün içinde projeler askıya alınacak; kart bilgisi girilmeli. YENİ MAİL 11.12 08:35 (11 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 11 Ara: faturalama dönemi bitti, 18 gün içinde (~29 Ara) projeler askıya alınacak; ekip için geçerli kart girilmeli. YENİ MAİL 12.12 08:35 (12 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify billing dönemi bitti; kart girilmezse projeler 17 gün içinde (~29 Aralık) askıya alınacak, team billing sayfasından kart eklenmeli. YENİ MAİL 13.12 08:35 (13 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 13 Ara e-postası: fatura dönemi bitti, kart girilmezse 16 gün içinde projeler askıya alınacak (team ahmet-zdguy2u). YENİ MAİL 14.12 08:36 (14 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 14 Ara e-postası: fatura dönemi bitti, kart bilgisi girilmezse projeler 15 gün içinde askıya alınacak. YENİ MAİL 15.12 08:36 (15 Ara 08:35 · Netlify · [Netlify] Action required: provide a valid credit card for a): 15 Ara: Netlify fatura dönemi bitti, bir kart eklenmezse 14 gün içinde (≈29 Ara) projeler askıya alınacak YENİ MAİL 16.12 08:32 (16 Ara 08:31 · Netlify · [Netlify] Action required: provide a valid credit card for a): Netlify 16 Ara e-postası: fatura döngüsü bitti, 13 gün içinde (yaklaşık 29 Aralık) projeler askıya alınacak; kredi kartı girilmeli. YENİ MAİL 16.12 13:55 (16 Ara 13:54 · Netlify, Inc. · Payment received for Netlify, Inc. invoice (#KRHOWA-00007)): 16 Ara 10:54: Netlify fatura #KRHOWA-00007 için ödeme alındı.",
+          "done": true,
+          "doneAt": "2026-12-17 09:56",
+          "proof": "Netlify makbuzu 16.12: $9,00 ödendi (KRHOWA-00007, 1000 kredi/ay)"
         },
         {
           "text": "Çağrı evrağı gitmeyen kişilerden dijital tutanak teslim alınacak",
@@ -5255,7 +5312,10 @@
           "owner": "",
           "source": "email",
           "id": "1a27d56082e4a628",
-          "urgency": "red"
+          "urgency": "red",
+          "done": true,
+          "doneAt": "2026-12-17 09:56",
+          "proof": "Netlify makbuzu 16.12: $9,00 ödendi (KRHOWA-00007, 1000 kredi/ay)"
         }
       ],
       "notes": [
@@ -5387,7 +5447,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "Apple abonelik ödemesi sorunu; İş Bankası kartı ve elektrik faturası açık",
-      "updated": "2026-12-16 13:30",
+      "updated": "2026-12-17 09:56",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -5664,7 +5724,7 @@
           "id": "1a276d6335a687a3",
           "urgency": "gray",
           "uid": "z98lpc",
-          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir."
+          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor."
         }
       ],
       "notes": [
@@ -5743,7 +5803,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17 09:49",
+  "updated": "2026-12-17 09:56",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10595,7 +10655,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-16",
+  "meetings_date": "2026-12-17",
   "directory": [
     {
       "id": "g5cmcp",
