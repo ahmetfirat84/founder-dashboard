@@ -4591,7 +4591,7 @@
           },
           "moved_from": "Muhasebe",
           "uid": "fb6uia",
-          "note": "YENİ MAİL 17.12 13:59 (17 Ara 13:59 · Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-ticaret sanal POS (): Cengiz Dinçer izinde; talep Halil Ongun'a yönlendirildi (0507 197 37 07). YENİ MAİL 18.12 09:09 (26 Eyl 16:53 · Nestpay Lisans & Saas Destek · OP-432968 685272023 - E-ticaret sanal POS (3): 26 Eyl Payten yanıtı: OP-432968 kaydı açıldı; mağaza no, sipariş no, işlem tarihi, hata mesajı ve işlem tipi isteniyor. Ahmet 3D Pay Hosting/API ve döviz tahsilat erişimi talep etti. YENİ MAİL 18.12 09:09 (29 Eyl 09:40 · Cengiz Dinçer · RE: OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): İş Bankası sanal POS başvuru formu ekte (29.09); yıllık kullanım ücreti ₺13.999, komisyon oranları %1,09–%3,55 arası YENİ MAİL 18.12 09:09 (30 Eyl 00:01 · Asseco SEE (JIRA) · OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): Payten'den 'cevap bekleniyor' bildirimi: 4 iş günü içinde yanıt alınamazsa destek kaydı otomatik kapatılır."
+          "note": "YENİ MAİL 17.12 13:59 (17 Ara 13:59 · Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-ticaret sanal POS (): Cengiz Dinçer izinde; talep Halil Ongun'a yönlendirildi (0507 197 37 07). YENİ MAİL 18.12 09:09 (26 Eyl 16:53 · Nestpay Lisans & Saas Destek · OP-432968 685272023 - E-ticaret sanal POS (3): 26 Eyl Payten yanıtı: OP-432968 kaydı açıldı; mağaza no, sipariş no, işlem tarihi, hata mesajı ve işlem tipi isteniyor. Ahmet 3D Pay Hosting/API ve döviz tahsilat erişimi talep etti. YENİ MAİL 18.12 09:09 (29 Eyl 09:40 · Cengiz Dinçer · RE: OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): İş Bankası sanal POS başvuru formu ekte (29.09); yıllık kullanım ücreti ₺13.999, komisyon oranları %1,09–%3,55 arası YENİ MAİL 18.12 09:09 (30 Eyl 00:01 · Asseco SEE (JIRA) · OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): Payten'den 'cevap bekleniyor' bildirimi: 4 iş günü içinde yanıt alınamazsa destek kaydı otomatik kapatılır. YENİ MAİL 18.12 09:09 (2 Eki 00:02 · Asseco SEE (JIRA) · OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hostin): Payten OP-432968 talebi 'Fixed' olarak çözüldü ve yanıt gelmediği için sistem tarafından otomatik kapatıldı (1 Ekim)."
         },
         {
           "text": "Selin'in 15 Eki izin talebi Kolay İK'te onay bekliyor (14 Eki'den beri), Ahmet onaylayacak. Süreç takibi",
@@ -5906,7 +5906,6 @@
     }
   ],
   "asistan_seen": [
-    "1a211654c7cc85ce",
     "1a211ba72591ee13",
     "1a211e01a9e04d71",
     "1a213159cd0ae853",
@@ -6205,7 +6204,8 @@
     "1a286fbaeed80f4c",
     "1a0ddfda1a6177aa",
     "1a0ebe51aa70a601",
-    "1a0eef90c1cf261c"
+    "1a0eef90c1cf261c",
+    "1a0f9464b119a4ad"
   ],
   "feed_order": [
     "qt5dom",
