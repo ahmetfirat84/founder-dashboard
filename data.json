@@ -1717,6 +1717,21 @@
       "urgency": "gray",
       "title": "İş Bankası",
       "note": "İş Bankası sanal POS yıllık kullanım ücreti ~₺13.999 (başvuru formu ekte, 29.09 e-postası); vade belirsiz, onay sonrası ödenecek YENİ MAİL 18.12 09:10 (18 Ara 09:08 · Cengiz Dinçer · RE: OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): Banka yanıtı (18 Ara): yıllık ücret standart, iptal edilemez; 2027'de ücret ve komisyonlar değişecek; döviz tahsilat komisyonu %1,995."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Fatura",
+      "party": "Unıq Eczane",
+      "amount": "₺2.840,21 (temel, KDV hariç)",
+      "due": "Paraşüt'te kabul/red",
+      "uid": "cb11au",
+      "source": "mail-gelen",
+      "origin": "E-posta (18 Ara 19:43): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a28a097e3e4fcdd",
+      "mail_thread": "1a28a097e3e4fcdd",
+      "urgency": "gray",
+      "title": "Unıq Eczane",
+      "note": "Unıq Eczane'den gelen e-fatura (temel ₺2.840,21): Paraşüt'te kontrol edip kabul veya red et, KDV dahil toplamı teyit et."
     }
   ],
   "departments": [
@@ -5888,7 +5903,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18 18:15",
+  "updated": "2026-12-18 19:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5906,7 +5921,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21555ed033999f",
     "1a216b1ecc0f7403",
     "1a2172b6656316b6",
     "1a2177894c8afa5d",
@@ -6205,7 +6219,8 @@
     "1a0f9464b119a4ad",
     "1a287c47ea6979d0",
     "1a28800d47914d0d",
-    "1a289b80df8dcb2b"
+    "1a289b80df8dcb2b",
+    "1a28a097e3e4fcdd"
   ],
   "feed_order": [
     "qt5dom",
