@@ -1716,7 +1716,7 @@
       "amount_try": 13999,
       "urgency": "gray",
       "title": "İş Bankası",
-      "note": "İş Bankası sanal POS yıllık kullanım ücreti ~₺13.999 (başvuru formu ekte, 29.09 e-postası); vade belirsiz, onay sonrası ödenecek"
+      "note": "İş Bankası sanal POS yıllık kullanım ücreti ~₺13.999 (başvuru formu ekte, 29.09 e-postası); vade belirsiz, onay sonrası ödenecek YENİ MAİL 18.12 09:10 (18 Ara 09:08 · Cengiz Dinçer · RE: OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): Banka yanıtı (18 Ara): yıllık ücret standart, iptal edilemez; 2027'de ücret ve komisyonlar değişecek; döviz tahsilat komisyonu %1,995."
     }
   ],
   "departments": [
@@ -5888,7 +5888,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18 09:09",
+  "updated": "2026-12-18 09:10",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5906,7 +5906,6 @@
     }
   ],
   "asistan_seen": [
-    "1a211ba72591ee13",
     "1a211e01a9e04d71",
     "1a213159cd0ae853",
     "1a21555ed033999f",
@@ -6205,7 +6204,8 @@
     "1a0ddfda1a6177aa",
     "1a0ebe51aa70a601",
     "1a0eef90c1cf261c",
-    "1a0f9464b119a4ad"
+    "1a0f9464b119a4ad",
+    "1a287c47ea6979d0"
   ],
   "feed_order": [
     "qt5dom",
