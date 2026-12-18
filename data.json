@@ -4575,7 +4575,7 @@
           },
           "moved_from": "Muhasebe",
           "uid": "fb6uia",
-          "note": "YENİ MAİL 17.12 13:59 (17 Ara 13:59 · Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-ticaret sanal POS (): Cengiz Dinçer izinde; talep Halil Ongun'a yönlendirildi (0507 197 37 07)."
+          "note": "YENİ MAİL 17.12 13:59 (17 Ara 13:59 · Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-ticaret sanal POS (): Cengiz Dinçer izinde; talep Halil Ongun'a yönlendirildi (0507 197 37 07). YENİ MAİL 18.12 09:09 (26 Eyl 16:53 · Nestpay Lisans & Saas Destek · OP-432968 685272023 - E-ticaret sanal POS (3): 26 Eyl Payten yanıtı: OP-432968 kaydı açıldı; mağaza no, sipariş no, işlem tarihi, hata mesajı ve işlem tipi isteniyor. Ahmet 3D Pay Hosting/API ve döviz tahsilat erişimi talep etti."
         },
         {
           "text": "Selin'in 15 Eki izin talebi Kolay İK'te onay bekliyor (14 Eki'den beri), Ahmet onaylayacak. Süreç takibi",
@@ -5872,7 +5872,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18 08:05",
+  "updated": "2026-12-18 09:09",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5890,7 +5890,6 @@
     }
   ],
   "asistan_seen": [
-    "1a20f8acfbed34d3",
     "1a20f9dcddea39cb",
     "1a210f55be949091",
     "1a211654c7cc85ce",
@@ -6189,7 +6188,8 @@
     "1a283f889731d38b",
     "1a284cc6877db257",
     "1a2864441f6f4416",
-    "1a286fbaeed80f4c"
+    "1a286fbaeed80f4c",
+    "1a0ddfda1a6177aa"
   ],
   "feed_order": [
     "qt5dom",
