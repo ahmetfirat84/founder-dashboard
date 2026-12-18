@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -13,14 +13,19 @@
       "note": "Hülya, Selin, Cemre · Google Meet"
     },
     {
-      "time": "14:00",
-      "title": "Ahmet <> Hülya 1:1",
-      "note": "Google Meet"
+      "time": "13:00",
+      "title": "&New Me Update_Osman Arlı",
+      "note": "Osman (Fomo Ventures) · Google Meet"
     },
     {
-      "time": "17:00",
-      "title": "Ahmet <> Selin 1:1",
-      "note": "Google Meet"
+      "time": "14:30",
+      "title": "Utku Kuşcu meeting",
+      "note": "Utku Kuşcu · Google Meet (HubSpot, 09:45'ten ertelendi)"
+    },
+    {
+      "time": "20:00",
+      "title": "⚽ Kasımpaşa - Fenerbahçe",
+      "note": "Fenerbahçe takvimi"
     }
   ],
   "cash_alerts": [
@@ -1685,6 +1690,17 @@
       "note": "Kanyon Finans 15.12 bakiye bildirimi. Açık Kanyon aidat/fatura satırlarını kapsıyor olabilir; toplama iki kez ekleme, Apsiyon'dan döküm kontrol et.",
       "source": "email",
       "id": "1a279a3be2e19ccd"
+    },
+    {
+      "title": "HubSpot fatura 884860229 – kart reddedildi",
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "HubSpot",
+      "amount": "€320",
+      "due": "28 Ara 2026 (askıya alma)",
+      "due_date": "2026-12-28",
+      "note": "17 Ara: kart ödemesi başarısız; 28.12'ye kadar ödenmezse hesap askıya alınır (Hub 143451706). Retry payment / kartı güncelle.",
+      "id": "1a2856799f52bd39"
     }
   ],
   "departments": [
@@ -1693,7 +1709,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-17 09:56",
+      "updated": "2026-12-18 08:05",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2563,6 +2579,19 @@
           "uid": "td_6j9QffXCMRFH8Pqp",
           "source": "todoist",
           "plan_date": "2026-12-17"
+        },
+        {
+          "text": "HubSpot €320 kart ödemesi başarısız – 28 Ara'ya kadar öde",
+          "action_type": "Ödeme",
+          "category": "Abonelik",
+          "party": "HubSpot",
+          "amount": "€320",
+          "due": "28 Ara",
+          "due_date": "2026-12-28",
+          "owner": "",
+          "source": "email",
+          "id": "1a2856799f52bd39",
+          "feed": false
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -2927,7 +2956,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-17 09:56",
+      "updated": "2026-12-18 08:05",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3357,6 +3386,15 @@
           "urgency": "orange",
           "source": "email",
           "id": "1a27d620390c366d"
+        },
+        {
+          "text": "Teşvik DEEP DIVE: bekleyen alacak, yakında oluşacak tutar, tahsilat takvimi (nakit akışına etkisi)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9Qcp86Pc6MJj6p",
+          "source": "todoist",
+          "plan_date": "2026-12-18"
         }
       ],
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
@@ -3866,7 +3904,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-17 09:56",
+      "updated": "2026-12-18 08:05",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -4198,6 +4236,24 @@
           "urgency": "gray",
           "source": "email",
           "id": "1a27f2961e965d17"
+        },
+        {
+          "text": "Referral süreci aktif et",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6gWwgC57QpHwwM8h",
+          "source": "todoist",
+          "plan_date": "2026-12-18"
+        },
+        {
+          "text": "Hızlı gelir takibi: Deposit Paid / Quoted→Booked / Lead canlandır / Referral (haftalık sayı ve TL)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9Qc98hMJgc9MRG",
+          "source": "todoist",
+          "plan_date": "2026-12-18"
         }
       ],
       "summary": "Sam Hawke NZ$5.240 (21 Ara) ve Lusia NZ$4.890 (4 Ocak) tahsil edilecek; Berxwedan ve Vanessa işleri açık",
@@ -5816,7 +5872,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18 05:30",
+  "updated": "2026-12-18 08:05",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -10668,7 +10724,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-17",
+  "meetings_date": "2026-12-18",
   "directory": [
     {
       "id": "g5cmcp",
