@@ -5809,7 +5809,7 @@
           "id": "1a276d6335a687a3",
           "urgency": "gray",
           "uid": "z98lpc",
-          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor. YENİ MAİL 17.12 12:26 (17 Ara 12:26 · Apple · Apple makbuzunuz.): 16 Aralık 2026'da HiNoter ₺184,99 Visa •0149 ile tahsil edildi (makbuz); sonraki yenileme 24 Aralık 2026."
+          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor. YENİ MAİL 17.12 12:26 (17 Ara 12:26 · Apple · Apple makbuzunuz.): 16 Aralık 2026'da HiNoter ₺184,99 Visa •0149 ile tahsil edildi (makbuz); sonraki yenileme 24 Aralık 2026. YENİ MAİL 18.12 10:15 (18 Ara 10:14 · Apple · Apple makbuzunuz.): 17 Aralık'ta YouTube Premium ₺159,99 Visa 0149 ile ödendi (makbuz); sonraki yenileme 18 Ocak 2027."
         }
       ],
       "notes": [
@@ -5888,7 +5888,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18 09:10",
+  "updated": "2026-12-18 10:15",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5906,7 +5906,6 @@
     }
   ],
   "asistan_seen": [
-    "1a211e01a9e04d71",
     "1a213159cd0ae853",
     "1a21555ed033999f",
     "1a216b1ecc0f7403",
@@ -6205,7 +6204,8 @@
     "1a0ebe51aa70a601",
     "1a0eef90c1cf261c",
     "1a0f9464b119a4ad",
-    "1a287c47ea6979d0"
+    "1a287c47ea6979d0",
+    "1a28800d47914d0d"
   ],
   "feed_order": [
     "qt5dom",
