@@ -5310,7 +5310,8 @@
           "imp": "high",
           "due_date": "2026-12-09",
           "text": "Google Cloud Essential Contacts: Technical ve Security iletişim kişilerini güncelle, izlenen bir grup adresi ekle (proje: my-project-1540220831272). Son gün 9 Aralık.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 18.12 05:30 (18 Ara 05:29 · Google Cloud · [Act Now] How Google Cloud will communicate critical securit): 18 Ara Google Cloud duyurusu: zorunlu güvenlik bildirimleri [Act Now] başlıklı olarak yalnızca Security Essential Contacts'a gelecek; grup adresi kullanın ve yetkili kişilere roles/advisorynotifications.viewer rolü verin."
         },
         {
           "text": "Netlify: geçerli kredi kartı tanımla (ahmet-zdguy2u ekibi), yoksa projelerin hizmeti etkilenir (15 ve 16 Ara uyarısı).",
@@ -5815,7 +5816,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18 02:09",
+  "updated": "2026-12-18 05:30",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5833,7 +5834,6 @@
     }
   ],
   "asistan_seen": [
-    "1a20f4bc701b2e23",
     "1a20f8acfbed34d3",
     "1a20f9dcddea39cb",
     "1a210f55be949091",
@@ -6132,7 +6132,8 @@
     "1a283a7f9296bf22",
     "1a283f889731d38b",
     "1a284cc6877db257",
-    "1a2864441f6f4416"
+    "1a2864441f6f4416",
+    "1a286fbaeed80f4c"
   ],
   "feed_order": [
     "qt5dom",
