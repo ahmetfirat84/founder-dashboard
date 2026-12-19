@@ -2613,6 +2613,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt 18 Aralık banka bildirimi: -455,50 TL İşCep kart borç ödemesi, +5.429,91 TL döviz satış virmanı girişi; 2 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (19 Ara 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-19 09:47"
+        },
+        {
           "text": "Paraşüt bildirimi: 18 Aralık 2026'da Garanti hesabına 100 € para girişi (CEP ŞUBE, gönderen Ahmet Faruk Fırat) Paraşüt'te eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmesi gerekiyor. (kaynak: E-posta (19 Ara 08:29): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-19 08:29"
         },
@@ -2726,10 +2730,6 @@
         },
         {
           "text": "Paraşüt: 5 Aralık'ta Garanti hesabından €336 döviz satışı (Mobil DÖVİZ SATIŞ, kur 53,866) Paraşüt'e aktarıldı. Eşleşmemiş 1 işlem var, Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-06 08:14"
-        },
-        {
-          "text": "Paraşüt: 5 Aralık'taki Garanti €336 döviz satış işlemi (Mobil DÖVİZ SATIŞ) Paraşüt'te eşleşmemiş, banka hesabı ekranından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-06 08:14"
         }
       ],
@@ -5888,7 +5888,7 @@
       ]
     }
   ],
-  "updated": "2026-12-19 09:00",
+  "updated": "2026-12-19 09:47",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5906,7 +5906,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2177894c8afa5d",
     "1a218286d7165a62",
     "1a21878049c48b90",
     "1a2188b896c4d9f1",
@@ -6205,7 +6204,8 @@
     "1a289b80df8dcb2b",
     "1a28a097e3e4fcdd",
     "1a28cc6ab2eafd01",
-    "1a28cc6b7550960e"
+    "1a28cc6b7550960e",
+    "1a28d0daf1f7aaef"
   ],
   "feed_order": [
     "qt5dom",
