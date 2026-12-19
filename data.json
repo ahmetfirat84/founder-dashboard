@@ -3502,7 +3502,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-15 08:30",
+      "updated": "2026-12-19 11:39",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3801,6 +3801,22 @@
           "uid": "td_6j4hF2949XvW7v6h",
           "source": "todoist",
           "plan_date": "2026-12-15"
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "E-imza",
+          "party": "EİMZATR",
+          "amount": "",
+          "due": "26 Ara 2026 17:04",
+          "uid": "oau9iv",
+          "source": "mail-gelen",
+          "origin": "E-posta (19 Ara 11:39): E-imzatr · E-imzanızın kullanım süresi kısa zaman içinde dolacak!",
+          "wamid": "1a28d747b203b3f1",
+          "mail_thread": "1a28d747b203b3f1",
+          "imp": "high",
+          "due_date": "2026-12-26",
+          "text": "E-imza kullanım süresi 26.12.2026 17:04'te doluyor. Yenileme başvurusu e-Devlet'te onaylanacak; imza fiziken ofise götürülmeli.",
+          "owner": ""
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -5888,7 +5904,7 @@
       ]
     }
   ],
-  "updated": "2026-12-19 09:47",
+  "updated": "2026-12-19 11:39",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5906,7 +5922,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21878049c48b90",
     "1a2188b896c4d9f1",
     "1a2189b377077115",
     "1a218b7c167e85a3",
@@ -6205,7 +6220,8 @@
     "1a28cc6ab2eafd01",
     "1a28cc6b7550960e",
     "1a28d0daf1f7aaef",
-    "1a28d0dbbb0605a8"
+    "1a28d0dbbb0605a8",
+    "1a28d747b203b3f1"
   ],
   "feed_order": [
     "qt5dom",
