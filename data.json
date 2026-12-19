@@ -1717,6 +1717,22 @@
       "urgency": "gray",
       "title": "Unıq Eczane",
       "note": "Unıq Eczane'den gelen e-fatura (temel ₺2.840,21): Paraşüt'te kontrol edip kabul veya red et, KDV dahil toplamı teyit et."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "Spotify",
+      "amount": "",
+      "due": "ödeme yöntemi güncellenmezse abonelik durur",
+      "uid": "x98m99",
+      "source": "mail-gelen",
+      "origin": "E-posta (19 Ara 21:19): Spotify · Reminder: update your payment details",
+      "wamid": "1a28f8785b5404dd",
+      "mail_thread": "1a28f8785b5404dd",
+      "imp": "low",
+      "urgency": "yellow",
+      "title": "Spotify",
+      "note": "Spotify Premium ödemesi reddedildi; ödeme bilgisi güncellenmezse abonelik kapanır (ahmet@yeniben.com)."
     }
   ],
   "departments": [
@@ -5908,7 +5924,7 @@
       ]
     }
   ],
-  "updated": "2026-12-19 13:59",
+  "updated": "2026-12-19 21:19",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5926,7 +5942,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2189b377077115",
     "1a218b7c167e85a3",
     "1a218c91dc8996e7",
     "1a21937e9ba568c1",
@@ -6225,7 +6240,8 @@
     "1a28d0daf1f7aaef",
     "1a28d0dbbb0605a8",
     "1a28d747b203b3f1",
-    "1a28df4c0d7ed426"
+    "1a28df4c0d7ed426",
+    "1a28f8785b5404dd"
   ],
   "feed_order": [
     "qt5dom",
