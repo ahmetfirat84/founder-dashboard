@@ -2628,6 +2628,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi: 18 Aralık 2026'da Garanti hesabına 100 € para girişi (CEP ŞUBE, gönderen Ahmet Faruk Fırat) Paraşüt'te eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmesi gerekiyor. (kaynak: E-posta (19 Ara 08:29): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-19 08:29"
+        },
+        {
           "text": "Paraşüt bildirimi: 18 Ara 2026'da Garanti hesabına €100 para girişi (CEP ŞUBE-HVL, Ahmet Faruk Fır) geldi, Paraşüt'te eşleşmemiş; hangi satışa/hastaya ait olduğu eşleştirilmeli. (kaynak: E-posta (19 Ara 08:29): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-19 08:29"
         },
@@ -2742,10 +2746,6 @@
         {
           "text": "Paraşüt: 5 Aralık'taki Garanti €336 döviz satış işlemi (Mobil DÖVİZ SATIŞ) Paraşüt'te eşleşmemiş, banka hesabı ekranından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-06 08:14"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: CK Boğaziçi Elektrik 2026-12-05 no BEA2026052718227 ₺535 → https://drive.google.com/file/d/18--2JroyGOO1A-2-M7Zu3kLFWNCRw20R/view?usp=drivesdk",
-          "at": "2026-12-06 00:45"
         }
       ],
       "drawer": [
@@ -5921,7 +5921,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2172b6656316b6",
     "1a2177894c8afa5d",
     "1a218286d7165a62",
     "1a21878049c48b90",
@@ -6220,7 +6219,8 @@
     "1a28800d47914d0d",
     "1a289b80df8dcb2b",
     "1a28a097e3e4fcdd",
-    "1a28cc6ab2eafd01"
+    "1a28cc6ab2eafd01",
+    "1a28cc6b7550960e"
   ],
   "feed_order": [
     "qt5dom",
