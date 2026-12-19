@@ -5830,6 +5830,10 @@
       ],
       "notes": [
         {
+          "text": "19 Ara 14:00-15:00 Aftaçlar ev ziyareti (Google Meet). Cemre'ye davet manuel gönderilecek; davet otomatik eklenmedi. (kaynak: E-posta (19 Ara 13:59): Google Takvim · Bildirim: Aftaçlar ev ziyareti, Cmt 19 A)",
+          "at": "2026-12-19 13:59"
+        },
+        {
           "text": "Apple Hesabı (ahmet@yeniben.com) fatura bilgilerinde 15 Ara 2026 07:49 UTC'de değişiklik bildirimi geldi; yapılmadıysa account.apple.com üzerinden kontrol edilmeli. (kaynak: E-posta (15 Ara 10:49): Apple · Apple Hesabı bilgileriniz güncellendi.)",
           "at": "2026-12-15 10:50"
         },
@@ -5904,7 +5908,7 @@
       ]
     }
   ],
-  "updated": "2026-12-19 11:39",
+  "updated": "2026-12-19 13:59",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5922,7 +5926,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2188b896c4d9f1",
     "1a2189b377077115",
     "1a218b7c167e85a3",
     "1a218c91dc8996e7",
@@ -6221,7 +6224,8 @@
     "1a28cc6b7550960e",
     "1a28d0daf1f7aaef",
     "1a28d0dbbb0605a8",
-    "1a28d747b203b3f1"
+    "1a28d747b203b3f1",
+    "1a28df4c0d7ed426"
   ],
   "feed_order": [
     "qt5dom",
