@@ -3512,7 +3512,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-19 11:39",
+      "updated": "2026-12-20 14:51",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -3826,6 +3826,22 @@
           "imp": "high",
           "due_date": "2026-12-26",
           "text": "E-imza kullanım süresi 26.12.2026 17:04'te doluyor. Yenileme başvurusu e-Devlet'te onaylanacak; imza fiziken ofise götürülmeli.",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "Hukuki uyarı",
+          "party": "Dr. Semih Yıldız",
+          "amount": "",
+          "due": "48 saat (22 Ara ~14:50)",
+          "uid": "5bw5v9",
+          "source": "mail-gelen",
+          "origin": "E-posta (20 Ara 14:50): semih.yildiz@drsemihyildiz.com · Hukuki Uyarı / Legal Notice – Dr. Semih Yıldız – AndNewMe",
+          "wamid": "1a2934a43d5f4b0a",
+          "mail_thread": "1a2934a43d5f4b0a",
+          "imp": "high",
+          "due_date": "2026-12-22",
+          "text": "Hekim profili (andnewme.com/doctors/semih-yildiz) ve meme büyütme cerrah listesinden kaldırma, adı üzerinden WhatsApp/teklif kanallarını durdurma (+44 7418 627284 yönlendirmesi), Google Search Console geçici kaldırma, 48 saatte yazılı yanıt.",
           "owner": ""
         }
       ],
@@ -5932,7 +5948,7 @@
       ]
     }
   ],
-  "updated": "2026-12-20 07:36",
+  "updated": "2026-12-20 14:51",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5957,7 +5973,6 @@
     }
   ],
   "asistan_seen": [
-    "1a218c91dc8996e7",
     "1a21937e9ba568c1",
     "1a2197303300ae54",
     "1a21a9f3251bfff6",
@@ -6256,7 +6271,8 @@
     "1a28d747b203b3f1",
     "1a28df4c0d7ed426",
     "1a28f8785b5404dd",
-    "1a291bbdf3940a74"
+    "1a291bbdf3940a74",
+    "1a2934a43d5f4b0a"
   ],
   "feed_order": [
     "qt5dom",
