@@ -5288,7 +5288,7 @@
           "amount": "",
           "urgency": "gray",
           "uid": "dw2s3x",
-          "note": "YENİ MAİL 21.10 08:33 (21 Eki 08:32 · Memorae · Evden çalışma ve günlük kontroller · 21 Ekim Çarşamba): Memorae hatırlatması (21 Ekim 09:00): ev fiber ödemesi ₺966,50. 2026-10-21 dekont: ₺1.124 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/1r7mTx02m_Lak6IIq6uCDYbKBtgT-Ht5B/view?usp=drivesdk YENİ MAİL 12.11 12:05 (12 Kas 12:04 · Turkiye Is Bankasi A.S · Ödenemeyen Talimatlı Fatura Bilgisi): İş Bankası 12.11: 11.11 son ödeme tarihli 965,90 TL Turkcell Superonline talimatlı fatura (59451109) bakiye yetersizliğinden ödenemedi."
+          "note": "YENİ MAİL 21.10 08:33 (21 Eki 08:32 · Memorae · Evden çalışma ve günlük kontroller · 21 Ekim Çarşamba): Memorae hatırlatması (21 Ekim 09:00): ev fiber ödemesi ₺966,50. 2026-10-21 dekont: ₺1.124 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/1r7mTx02m_Lak6IIq6uCDYbKBtgT-Ht5B/view?usp=drivesdk YENİ MAİL 12.11 12:05 (12 Kas 12:04 · Turkiye Is Bankasi A.S · Ödenemeyen Talimatlı Fatura Bilgisi): İş Bankası 12.11: 11.11 son ödeme tarihli 965,90 TL Turkcell Superonline talimatlı fatura (59451109) bakiye yetersizliğinden ödenemedi. YENİ MAİL 21.12 01:20 (21 Ara 01:20 · Superonline · İdari Takip İhya Email): 20.12 Superonline Fiber fatura ödemesi (hizmet 101848882254) sisteme yansıdı; modem yeniden başlatılması istendi."
         },
         {
           "text": "Ana hat (ISTE Hesaplı Platin 25, 0533 727 0000) kampanya sözleşmesi 24 Ekim'de bitiyor: karar ver, yenile mi iptal mi?",
@@ -5948,7 +5948,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 01:12",
+  "updated": "2026-12-21 01:20",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5973,7 +5973,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2197303300ae54",
     "1a21a9f3251bfff6",
     "1a21bf42cda4704d",
     "1a21bfd484afe1c2",
@@ -6272,7 +6271,8 @@
     "1a28f8785b5404dd",
     "1a291bbdf3940a74",
     "1a2934a43d5f4b0a",
-    "1a29583410e8f4f6"
+    "1a29583410e8f4f6",
+    "1a2958a92bd2641e"
   ],
   "feed_order": [
     "qt5dom",
