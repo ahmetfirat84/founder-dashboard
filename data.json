@@ -1,18 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
     "Bugün kapanış tarihli dealleri (Hamza B. €4.980, Briahn T. €2.646) ve \"ulaşılmaya çalışıldı\" leadlerini netleştir",
     "HealthTürkiye yenileme ücretini ve CPA Türk 2025 kurumlar vergisi beyannamesini kontrol et"
   ],
-  "meetings": [
-    {
-      "time": "14:00",
-      "title": "Aftaçlar ev ziyareti",
-      "note": "Cemre · Google Meet"
-    }
-  ],
+  "meetings": [],
   "cash_alerts": [
     {
       "title": "Fulya Ada Eczanesi ilaç faturaları",
@@ -3952,7 +3946,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-18 08:05",
+      "updated": "2026-12-20 07:07",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -4302,6 +4296,18 @@
           "uid": "td_6j9Qc98hMJgc9MRG",
           "source": "todoist",
           "plan_date": "2026-12-18"
+        },
+        {
+          "text": "HubSpot'ta Leonidas Felix deal'ındaki teşvik belge eksik task'ını manuel kapat (teşvikli hasta değil, Ayberk vakası; 5. kez tekrar geliyor)",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Selin Sezgin",
+          "amount": "",
+          "due": "",
+          "urgency": "yellow",
+          "owner": "Ahmet",
+          "source": "email",
+          "id": "1a2887ceef06bd0f"
         }
       ],
       "summary": "Sam Hawke NZ$5.240 (21 Ara) ve Lusia NZ$4.890 (4 Ocak) tahsil edilecek; Berxwedan ve Vanessa işleri açık",
@@ -5924,7 +5930,7 @@
       ]
     }
   ],
-  "updated": "2026-12-19 21:19",
+  "updated": "2026-12-20 07:07",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5939,6 +5945,13 @@
       "date": "2026-12-03T14:38:59.000Z",
       "thread": "1a23c58250e1d2ac",
       "note": "Bilinmeyen gönderen, onay gerekir"
+    },
+    {
+      "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
+      "from": "HubSpot (Hulya Alkan)",
+      "date": "2026-12-19",
+      "thread": "1a28d65630f90f2a",
+      "note": "Sadece '@Ahmet Firat fyi' yazıyor; contact Selin'in, ne beklendiği belirsiz"
     }
   ],
   "asistan_seen": [
@@ -10776,7 +10789,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-19",
+  "meetings_date": "2026-12-20",
   "directory": [
     {
       "id": "g5cmcp",
