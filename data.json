@@ -4494,6 +4494,10 @@
       "summary": "HubSpot'ta Facebook sayfa bağlantısı koptu; Ekim'den kalan açık işler gecikmiş",
       "notes": [
         {
+          "text": "Search Console: newme.care'de 404 (bulunamadı) hatası nedeniyle bazı sayfalar indekslenmiyor; kırık sayfalar kontrol edilmeli. (kaynak: E-posta (21 Ara 01:37): Google Search Console Team · New reasons prevent pages f)",
+          "at": "2026-12-21 01:38"
+        },
+        {
           "text": "Search Console (20 Ara): f-fsport.com'da 404 nedeniyle bazı sayfalar indexlenmiyor; kırık linkleri bulup düzelt. (kaynak: E-posta (21 Ara 01:31): Google Search Console Team · New reasons prevent pages f)",
           "at": "2026-12-21 01:31"
         },
@@ -4608,10 +4612,6 @@
         {
           "text": "Instagram reel linki kaydedildi: https://www.instagram.com/reel/DdjwSQBOKzQ/ (kaynak: WhatsApp (25 Eki 07:32, yazılı))",
           "at": "2026-10-25 07:32"
-        },
-        {
-          "text": "Instagram reel referansı: https://www.instagram.com/reel/DeXConTt1X5/ (kaynak: WhatsApp (24 Eki 17:05, yazılı))",
-          "at": "2026-10-24 17:05"
         }
       ]
     },
@@ -5948,7 +5948,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 01:31",
+  "updated": "2026-12-21 01:38",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5973,7 +5973,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21bf42cda4704d",
     "1a21bfd484afe1c2",
     "1a21c7bda3338344",
     "1a21cca29d553fff",
@@ -6272,7 +6271,8 @@
     "1a2934a43d5f4b0a",
     "1a29583410e8f4f6",
     "1a2958a92bd2641e",
-    "1a2959471c839e77"
+    "1a2959471c839e77",
+    "1a2959a5c1b55029"
   ],
   "feed_order": [
     "qt5dom",
