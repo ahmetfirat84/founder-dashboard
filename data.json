@@ -1640,7 +1640,7 @@
       "amount_try": 960.4,
       "due_date": "2026-12-10",
       "title": "Turkcell Superonline",
-      "note": "İş Bankası talimatlı fatura (abone 59451109) bakiye yetersizliğinden ödenemedi; hat/internet askıya alınabilir."
+      "note": "İş Bankası talimatlı fatura (abone 59451109) bakiye yetersizliğinden ödenemedi; hat/internet askıya alınabilir. YENİ MAİL 21.12 01:12 (21 Ara 01:12 · Superonline · İdari Takip Askıya Alma Email): 20.12 e-posta: fiber hizmet 101848882254 ödenmemiş fatura nedeniyle 512 Kbps'ye düşürüldü; ödeme yapılınca hız geri açılır."
     },
     {
       "action_type": "Ödeme",
@@ -5948,7 +5948,7 @@
       ]
     }
   ],
-  "updated": "2026-12-20 14:51",
+  "updated": "2026-12-21 01:12",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5973,7 +5973,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21937e9ba568c1",
     "1a2197303300ae54",
     "1a21a9f3251bfff6",
     "1a21bf42cda4704d",
@@ -6272,7 +6271,8 @@
     "1a28df4c0d7ed426",
     "1a28f8785b5404dd",
     "1a291bbdf3940a74",
-    "1a2934a43d5f4b0a"
+    "1a2934a43d5f4b0a",
+    "1a29583410e8f4f6"
   ],
   "feed_order": [
     "qt5dom",
