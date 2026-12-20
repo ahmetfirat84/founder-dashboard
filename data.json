@@ -5058,7 +5058,9 @@
           "urgency": "yellow",
           "owner": "",
           "source": "email",
-          "id": "1a19b58c18fa8ff8"
+          "id": "1a19b58c18fa8ff8",
+          "uid": "b3m6nm",
+          "note": "YENİ MAİL 20.12 07:36 (20 Ara 07:35 · Claus Bollrath | JACQUES D. · Re: Yeniben general assembly: address confirm): Claus 23 Aralık'ta ofisten ayrılıyor; İstanbul'a belki 2 gece gelebilir, kesin değil, netleşince yazacak."
         }
       ],
       "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
@@ -5930,7 +5932,7 @@
       ]
     }
   ],
-  "updated": "2026-12-20 07:07",
+  "updated": "2026-12-20 07:36",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5955,7 +5957,6 @@
     }
   ],
   "asistan_seen": [
-    "1a218b7c167e85a3",
     "1a218c91dc8996e7",
     "1a21937e9ba568c1",
     "1a2197303300ae54",
@@ -6254,7 +6255,8 @@
     "1a28d0dbbb0605a8",
     "1a28d747b203b3f1",
     "1a28df4c0d7ed426",
-    "1a28f8785b5404dd"
+    "1a28f8785b5404dd",
+    "1a291bbdf3940a74"
   ],
   "feed_order": [
     "qt5dom",
