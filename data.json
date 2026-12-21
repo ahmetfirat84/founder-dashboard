@@ -4759,6 +4759,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "İş Bankası Cengiz Dinçer izinde; OP-432968 e-ticaret sanal POS ve döviz tahsilat talebi için muhatap Halil Ongun (0507 197 37 07). (kaynak: E-posta (21 Ara 14:17): Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-)",
+          "at": "2026-12-21 14:18"
+        },
+        {
           "text": "Ameliyat öncesi sıvı diyet için 'Istanbul Protein Drinks Guide' dokümanı (Cemre Yamaner, Google Docs) hastalarla paylaşıldı; İstanbul'da içilebilecek içecek önerileri içerir. (kaynak: E-posta (21 Ara 13:42): Cemre Yamaner (via Google Docs) · Document shared with y)",
           "at": "2026-12-21 13:43"
         },
@@ -5973,7 +5977,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 14:14",
+  "updated": "2026-12-21 14:18",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5998,7 +6002,6 @@
     }
   ],
   "asistan_seen": [
-    "1a220bd324d54f1c",
     "1a223e7d5e98ed61",
     "1a225f94f93690c5",
     "1a2288a474bc9f1b",
@@ -6297,7 +6300,8 @@
     "1a29839e49623c05",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCNjJDNTI5NTkwNzNDNzNEMzkA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDA5OUQ3RkNFOTQxNTA4NUYxRAA=",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE2RkY5QzhCNTI2QjlBNzBBRkIA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE2RkY5QzhCNTI2QjlBNzBBRkIA",
+    "1a2985240b15aa5a"
   ],
   "feed_order": [
     "qt5dom",
