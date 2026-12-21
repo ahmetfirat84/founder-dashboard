@@ -1496,7 +1496,9 @@
         "fee_try": 83.75,
         "channel": "WhatsApp (21 Ara 13:55, belge)",
         "partial": true
-      }
+      },
+      "done": true,
+      "doneAt": "2026-12-21 13:56"
     },
     {
       "action_type": "Ödeme",
@@ -5991,7 +5993,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21fd08de415bbd",
     "1a2207e21e4cd8cf",
     "1a220bd324d54f1c",
     "1a223e7d5e98ed61",
@@ -6290,7 +6291,8 @@
     "1a297bcf08161030",
     "1a298321ffad1e63",
     "1a29839e49623c05",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCNjJDNTI5NTkwNzNDNzNEMzkA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCNjJDNTI5NTkwNzNDNzNEMzkA",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDA5OUQ3RkNFOTQxNTA4NUYxRAA="
   ],
   "feed_order": [
     "qt5dom",
