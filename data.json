@@ -5469,6 +5469,10 @@
       ],
       "notes": [
         {
+          "text": "Cloudflare (ahmet@yeniben.com) yeni IP'den giriş bildirimi, 21 Ara 10:50 UTC. Tanınmıyorsa şifreyi değiştir ve 2FA aç. (kaynak: E-posta (21 Ara 13:50): Cloudflare · [Alert] New login from a different IP addre)",
+          "at": "2026-12-21 13:51"
+        },
+        {
           "text": "Google Apps Script 'asistan-mail-to-dashboard' 16-17 Aralık'ta iki kez 'Gmail operation not allowed' hatasıyla durdu; mail otomasyonu çalışmıyor olabilir, Gmail izinlerini kontrol et. (kaynak: E-posta (17 Ara 19:18): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-12-17 19:19"
         },
@@ -5583,10 +5587,6 @@
         {
           "text": "Natro: alan adı yenileme fiyatları 2 Ocak 2027'den itibaren %8-10 artıyor; bu tarihten önce yenileme yapılırsa mevcut fiyat geçerli (ör. Natro'daki alan adları). (kaynak: E-posta (27 Kas 15:03): Natro Müşteri Hizmetleri · Hizmetlerinize Ait Fiyat Günc)",
           "at": "2026-11-27 15:04"
-        },
-        {
-          "text": "Google Apps Script 'asistan-mail-to-dashboard' 26 Kasım'da 4 kez sunucu hatasıyla başarısız oldu (3:57, 11:38, 18:31, 19:09); tetikleyici/çalışma durumu kontrol edilmeli. (kaynak: E-posta (27 Kas 04:29): noreply-apps-scripts-notifications@googl · Summary of fa)",
-          "at": "2026-11-27 04:30"
         }
       ]
     },
@@ -5958,7 +5958,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 13:43",
+  "updated": "2026-12-21 13:51",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5983,7 +5983,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21eba98861493a",
     "1a21eba999ff4fd5",
     "1a21fd08de415bbd",
     "1a2207e21e4cd8cf",
@@ -6282,7 +6281,8 @@
     "1a29620cd189975a",
     "1a29620daf2d2997",
     "1a297bcf08161030",
-    "1a298321ffad1e63"
+    "1a298321ffad1e63",
+    "1a29839e49623c05"
   ],
   "feed_order": [
     "qt5dom",
