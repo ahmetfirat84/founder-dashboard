@@ -1477,7 +1477,7 @@
       "action_type": "Ödeme",
       "category": "Muhasebe",
       "party": "CPA Türk",
-      "amount": "₺37.500",
+      "amount": "₺7.500 (kalan; ₺30.000 ödendi)",
       "due": "15.12.2026",
       "uid": "6qn21o",
       "source": "mail-gelen",
@@ -1485,10 +1485,18 @@
       "wamid": "1a241394bfa60978",
       "mail_thread": "1a241394bfa60978",
       "imp": "high",
-      "amount_try": 37500,
+      "amount_try": 7500,
       "due_date": "2026-12-15",
       "title": "CPA Türk",
-      "note": "2027 yasal defter masrafları (noter onay, kırtasiye, veri saklama, e-Defter beratı); Yasemin Hızarcı talebi"
+      "note": "2027 yasal defter masrafları (noter onay, kırtasiye, veri saklama, e-Defter beratı); Yasemin Hızarcı talebi KISMİ ÖDEME 2026-12-21: ₺30.000 ödendi, kalan ₺7.500.",
+      "proof": {
+        "type": "banka dekontu",
+        "date": "2026-12-21",
+        "amount_try": 30000,
+        "fee_try": 83.75,
+        "channel": "WhatsApp (21 Ara 13:55, belge)",
+        "partial": true
+      }
     },
     {
       "action_type": "Ödeme",
@@ -5958,7 +5966,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 13:51",
+  "updated": "2026-12-21 13:56",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5983,7 +5991,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21eba999ff4fd5",
     "1a21fd08de415bbd",
     "1a2207e21e4cd8cf",
     "1a220bd324d54f1c",
@@ -6282,7 +6289,8 @@
     "1a29620daf2d2997",
     "1a297bcf08161030",
     "1a298321ffad1e63",
-    "1a29839e49623c05"
+    "1a29839e49623c05",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCNjJDNTI5NTkwNzNDNzNEMzkA"
   ],
   "feed_order": [
     "qt5dom",
@@ -10926,6 +10934,15 @@
       "holder": "TÜRKİYE ODALAR VE BORSALAR BİRLİĞİ",
       "note": "İlan bedeli ödemesi",
       "updated": "2026-11-06"
+    },
+    {
+      "id": "brk7x6",
+      "name": "Yasemin Hızarcı (CPA Türk)",
+      "iban": "TR160006200000500006680022",
+      "holder": "YASEMİN HIZARCI",
+      "bank": "Garanti BBVA",
+      "note": "CPA Türk, defter ödemeleri (şahıs hesabı)",
+      "updated": "2026-12-21"
     }
   ],
   "meeting_notes": [
