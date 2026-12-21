@@ -1748,6 +1748,22 @@
       "urgency": "yellow",
       "title": "Spotify",
       "note": "Spotify Premium ödemesi reddedildi; ödeme bilgisi güncellenmezse abonelik kapanır (ahmet@yeniben.com)."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "ManoByte",
+      "amount": "$9.99",
+      "due": "ödeme reddedildi, kart ••3399",
+      "uid": "kztxre",
+      "source": "mail-gelen",
+      "origin": "E-posta (21 Ara 17:57): ManoByte · $9.99 payment to ManoByte was unsuccessful",
+      "wamid": "1a2991bacf720622",
+      "mail_thread": "1a2991bacf720622",
+      "imp": "low",
+      "urgency": "gray",
+      "title": "ManoByte",
+      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur."
     }
   ],
   "departments": [
@@ -5977,7 +5993,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 14:18",
+  "updated": "2026-12-21 17:58",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -6002,7 +6018,6 @@
     }
   ],
   "asistan_seen": [
-    "1a223e7d5e98ed61",
     "1a225f94f93690c5",
     "1a2288a474bc9f1b",
     "1a2289415c3ec477",
@@ -6301,7 +6316,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCNjJDNTI5NTkwNzNDNzNEMzkA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDA5OUQ3RkNFOTQxNTA4NUYxRAA=",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE2RkY5QzhCNTI2QjlBNzBBRkIA",
-    "1a2985240b15aa5a"
+    "1a2985240b15aa5a",
+    "1a2991bacf720622"
   ],
   "feed_order": [
     "qt5dom",
