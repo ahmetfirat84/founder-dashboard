@@ -1711,7 +1711,12 @@
       "amount_try": 13999,
       "urgency": "gray",
       "title": "İş Bankası",
-      "note": "İş Bankası sanal POS yıllık kullanım ücreti ~₺13.999 (başvuru formu ekte, 29.09 e-postası); vade belirsiz, onay sonrası ödenecek YENİ MAİL 18.12 09:10 (18 Ara 09:08 · Cengiz Dinçer · RE: OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): Banka yanıtı (18 Ara): yıllık ücret standart, iptal edilemez; 2027'de ücret ve komisyonlar değişecek; döviz tahsilat komisyonu %1,995."
+      "note": "İş Bankası sanal POS yıllık kullanım ücreti ~₺13.999 (başvuru formu ekte, 29.09 e-postası); vade belirsiz, onay sonrası ödenecek YENİ MAİL 18.12 09:10 (18 Ara 09:08 · Cengiz Dinçer · RE: OP-432968 685272023 - E-ticaret sanal POS (3D Pay Hosti): Banka yanıtı (18 Ara): yıllık ücret standart, iptal edilemez; 2027'de ücret ve komisyonlar değişecek; döviz tahsilat komisyonu %1,995.",
+      "invoice": {
+        "no": "",
+        "date": "2026-12-21",
+        "drive_url": "https://drive.google.com/file/d/1Au8uXyK54KJaWJz4aO3HEVHD0eGbHbFC/view?usp=drivesdk"
+      }
     },
     {
       "action_type": "Ödeme",
@@ -2639,6 +2644,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 belge arşivlendi: İş Bankası 2026-12-21 → https://drive.google.com/file/d/1Au8uXyK54KJaWJz4aO3HEVHD0eGbHbFC/view?usp=drivesdk",
+          "at": "2026-12-21 14:14"
+        },
+        {
           "text": "İş Bankası Sema Avcı (21.12) şube dışında; döviz satışı ve TL ödeme talimatı talepleri için yönlendirilen adresler: cannur.turkseven, ahmet.boyner, can.arslan3, fatih.ozpolat, mert.meric (@isbank.com.tr). (kaynak: E-posta (21 Ara 11:34): Sema Avcı · Otomatik yanıt: Döviz satışı ve TL ödeme tal)",
           "at": "2026-12-21 11:35"
         },
@@ -2753,10 +2762,6 @@
         {
           "text": "Paraşüt bildirimi (06.12): Garanti hesabından 4,19 TL kesinti ve 5.000 TL çıkış (CEP ŞUBE, Ahmet Faruk Fırat) Paraşüt'e aktarıldı. Paraşüt'te 2 banka işlemi eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (7 Ara 08:24): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-07 08:24"
-        },
-        {
-          "text": "Paraşüt haftalık özeti (07.12): hesap bakiyesi -₺1.760.185,02; gecikmiş tahsilat ₺833.748,48 (62 fatura); gecikmiş ödeme ₺1.511.575,28 (478 gider); ödenmemiş gider toplamı ₺2.651.350,44. (kaynak: E-posta (7 Ara 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
-          "at": "2026-12-07 04:04"
         }
       ],
       "drawer": [
@@ -5968,7 +5973,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 13:56",
+  "updated": "2026-12-21 14:14",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5993,7 +5998,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2207e21e4cd8cf",
     "1a220bd324d54f1c",
     "1a223e7d5e98ed61",
     "1a225f94f93690c5",
@@ -6292,7 +6296,8 @@
     "1a298321ffad1e63",
     "1a29839e49623c05",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCNjJDNTI5NTkwNzNDNzNEMzkA",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDA5OUQ3RkNFOTQxNTA4NUYxRAA="
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDA5OUQ3RkNFOTQxNTA4NUYxRAA=",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE2RkY5QzhCNTI2QjlBNzBBRkIA"
   ],
   "feed_order": [
     "qt5dom",
