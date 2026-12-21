@@ -1763,7 +1763,7 @@
       "imp": "low",
       "urgency": "gray",
       "title": "ManoByte",
-      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur."
+      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli."
     }
   ],
   "departments": [
@@ -5993,7 +5993,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 17:58",
+  "updated": "2026-12-21 17:59",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -6018,7 +6018,6 @@
     }
   ],
   "asistan_seen": [
-    "1a225f94f93690c5",
     "1a2288a474bc9f1b",
     "1a2289415c3ec477",
     "1a2289497c1412a2",
@@ -6317,7 +6316,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMDA5OUQ3RkNFOTQxNTA4NUYxRAA=",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE2RkY5QzhCNTI2QjlBNzBBRkIA",
     "1a2985240b15aa5a",
-    "1a2991bacf720622"
+    "1a2991bacf720622",
+    "1a2991d0e1a66bd5"
   ],
   "feed_order": [
     "qt5dom",
