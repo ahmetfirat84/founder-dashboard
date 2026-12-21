@@ -4744,6 +4744,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "Ameliyat öncesi sıvı diyet için 'Istanbul Protein Drinks Guide' dokümanı (Cemre Yamaner, Google Docs) hastalarla paylaşıldı; İstanbul'da içilebilecek içecek önerileri içerir. (kaynak: E-posta (21 Ara 13:42): Cemre Yamaner (via Google Docs) · Document shared with y)",
+          "at": "2026-12-21 13:43"
+        },
+        {
           "text": "Lusia M. ameliyatı 25 Oca 2027: 24 Oca Orya (1 gece), 25 Oca ameliyat, 3 gece hastane. Uçuş bilgisi yok; kilo takibi (BMI ~60) Cemre'de. (kaynak: E-posta (14 Ara 17:51): Hülya Alkan · Invitation: Lusia Matua_Gastric Sleeve_İst)",
           "at": "2026-12-14 17:51"
         },
@@ -5954,7 +5958,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 11:35",
+  "updated": "2026-12-21 13:43",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5979,7 +5983,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21ce41b1b3eb77",
     "1a21eba98861493a",
     "1a21eba999ff4fd5",
     "1a21fd08de415bbd",
@@ -6278,7 +6281,8 @@
     "1a2959a5c1b55029",
     "1a29620cd189975a",
     "1a29620daf2d2997",
-    "1a297bcf08161030"
+    "1a297bcf08161030",
+    "1a298321ffad1e63"
   ],
   "feed_order": [
     "qt5dom",
