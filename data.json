@@ -2623,6 +2623,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt haftalık özet (21 Ara): 62 gecikmiş tahsilat faturası ₺834.672,10; 479 gecikmiş gider ₺1.399.268,49. Paraşüt bakiyesi -₺1.924.830,13 görünüyor, kayıtlar mutabakat gerektiriyor. (kaynak: E-posta (21 Ara 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
+          "at": "2026-12-21 04:04"
+        },
+        {
           "text": "Paraşüt haftalık özet (21 Ara): hesap bakiyesi -1.924.830,13 TL; gecikmiş tahsilat 834.672,10 TL (62 fatura); gecikmiş ödeme 1.399.268,49 TL (479 gider); tüm ödenmemiş gider 2.489.058,52 TL. (kaynak: E-posta (21 Ara 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-21 04:04"
         },
@@ -2737,10 +2741,6 @@
         {
           "text": "Paraşüt: 5 Aralık'taki İş Bankası işlemleri (İşCep kart borç ödemeleri ₺4.000, ₺850, ₺595; gelen FAST ₺850 ve ₺4.000) Paraşüt'te eşleştirilmemiş, kasa-bankalar sayfasından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:16): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-06 08:17"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (5 Ara 2026): Garanti hesabında 4 işlem Paraşüt'te eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:13): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-06 08:14"
         }
       ],
       "drawer": [
@@ -5973,7 +5973,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21c7bda3338344",
     "1a21cca29d553fff",
     "1a21ce41b1b3eb77",
     "1a21eba98861493a",
@@ -6272,7 +6271,8 @@
     "1a2958a92bd2641e",
     "1a2959471c839e77",
     "1a2959a5c1b55029",
-    "1a29620cd189975a"
+    "1a29620cd189975a",
+    "1a29620daf2d2997"
   ],
   "feed_order": [
     "qt5dom",
