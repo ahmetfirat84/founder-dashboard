@@ -2569,7 +2569,7 @@
           "source": "email",
           "id": "1a23c93e894747a7",
           "uid": "2saxhk",
-          "note": "YENİ MAİL 04.12 15:20 (4 Ara 15:20 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 t): 4 Ara: CPA Türk (Yasemin Hızarcı) 30.09.2026 bilanço ve likidite oranı talebini (B-21 tecil başvurusu) aldı, hazırlayıp dönüş yapacak."
+          "note": "YENİ MAİL 04.12 15:20 (4 Ara 15:20 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 t): 4 Ara: CPA Türk (Yasemin Hızarcı) 30.09.2026 bilanço ve likidite oranı talebini (B-21 tecil başvurusu) aldı, hazırlayıp dönüş yapacak. YENİ MAİL 21.12 18:29 (21 Ara 17:26 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 ): Yasemin Hızarcı (CPA Türk) 21 Ara'da 30.09.2026 bilanço ve gelir tablosunu gönderdi; likidite oranı 0,31."
         },
         {
           "text": "VakıfBank kredi kartı hesap özeti geldi (6 Ara): ekten toplam, asgari tutar ve son ödeme tarihini kontrol et",
@@ -2614,7 +2614,7 @@
           "uid": "td_6j6vGX9Mj3c2G54h",
           "source": "todoist",
           "plan_date": "2026-12-10",
-          "note": "YENİ MAİL 10.12 10:03 (10 Ara 10:03 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (10 Ara): son tarih 31.12; başvuru yapılmazsa 30.11 tecil taksiti ₺17.664,99 ödenmeli. YENİ MAİL 11.12 10:23 (11 Ara 10:22 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (11 Ara): son tarih 31.12, başvuru o güne kadar yapılmazsa 30.11 tecil taksiti ₺17.664,99 o güne kadar ödenmeli; Ersun Bey'e hatırlatma ve 30.09 bilanço/likidite maili gönderilmeli."
+          "note": "YENİ MAİL 10.12 10:03 (10 Ara 10:03 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (10 Ara): son tarih 31.12; başvuru yapılmazsa 30.11 tecil taksiti ₺17.664,99 ödenmeli. YENİ MAİL 11.12 10:23 (11 Ara 10:22 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (11 Ara): son tarih 31.12, başvuru o güne kadar yapılmazsa 30.11 tecil taksiti ₺17.664,99 o güne kadar ödenmeli; Ersun Bey'e hatırlatma ve 30.09 bilanço/likidite maili gönderilmeli. YENİ MAİL 21.12 18:29 (21 Ara 17:26 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 ): 30.09 bilançosu 21 Ara'da CPA Türk'ten geldi (likidite oranı 0,31); B-21 başvurusu için kullanılacak."
         },
         {
           "text": "Ersun ile KDV kararları: Tetik 9.300, Hafsa/Clayton/Nate, Doğuş Spor, KDV 2, MK mükerrer fatura?",
@@ -6011,7 +6011,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2289415c3ec477",
     "1a2289497c1412a2",
     "1a2293861d442a20",
     "1a2295366363a3aa",
@@ -6310,7 +6309,8 @@
     "1a2985240b15aa5a",
     "1a2991bacf720622",
     "1a2991d0e1a66bd5",
-    "1a29938269a9fa83"
+    "1a29938269a9fa83",
+    "1a299382743a2eee"
   ],
   "feed_order": [
     "qt5dom",
