@@ -2629,6 +2629,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "İş Bankası Sema Avcı (21.12) şube dışında; döviz satışı ve TL ödeme talimatı talepleri için yönlendirilen adresler: cannur.turkseven, ahmet.boyner, can.arslan3, fatih.ozpolat, mert.meric (@isbank.com.tr). (kaynak: E-posta (21 Ara 11:34): Sema Avcı · Otomatik yanıt: Döviz satışı ve TL ödeme tal)",
+          "at": "2026-12-21 11:35"
+        },
+        {
           "text": "Paraşüt haftalık özet (21 Ara): 62 gecikmiş tahsilat faturası ₺834.672,10; 479 gecikmiş gider ₺1.399.268,49. Paraşüt bakiyesi -₺1.924.830,13 görünüyor, kayıtlar mutabakat gerektiriyor. (kaynak: E-posta (21 Ara 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-21 04:04"
         },
@@ -2743,10 +2747,6 @@
         {
           "text": "Paraşüt haftalık özeti (07.12): hesap bakiyesi -₺1.760.185,02; gecikmiş tahsilat ₺833.748,48 (62 fatura); gecikmiş ödeme ₺1.511.575,28 (478 gider); ödenmemiş gider toplamı ₺2.651.350,44. (kaynak: E-posta (7 Ara 04:03): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-07 04:04"
-        },
-        {
-          "text": "Paraşüt: 5 Aralık'taki İş Bankası işlemleri (İşCep kart borç ödemeleri ₺4.000, ₺850, ₺595; gelen FAST ₺850 ve ₺4.000) Paraşüt'te eşleştirilmemiş, kasa-bankalar sayfasından eşleştirilmeli. (kaynak: E-posta (6 Ara 08:16): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-06 08:17"
         }
       ],
       "drawer": [
@@ -5954,7 +5954,7 @@
       ]
     }
   ],
-  "updated": "2026-12-21 07:07",
+  "updated": "2026-12-21 11:35",
   "review": [
     {
       "subject": "hazirun cetveli",
@@ -5979,7 +5979,6 @@
     }
   ],
   "asistan_seen": [
-    "1a21cca29d553fff",
     "1a21ce41b1b3eb77",
     "1a21eba98861493a",
     "1a21eba999ff4fd5",
@@ -6278,7 +6277,8 @@
     "1a2959471c839e77",
     "1a2959a5c1b55029",
     "1a29620cd189975a",
-    "1a29620daf2d2997"
+    "1a29620daf2d2997",
+    "1a297bcf08161030"
   ],
   "feed_order": [
     "qt5dom",
