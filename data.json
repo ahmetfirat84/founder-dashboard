@@ -192,7 +192,7 @@
       "title": "Orya Hotel",
       "amount": "₺27.589 kalan (+ 20.10 sonrası faturalar)",
       "due": "19-23 Eki kısmi, 31 Eki kapanış",
-      "note": "Orya Hotel 17 Eki WhatsApp: toplam bakiye ₺102.588,57 (son fatura OHL2026000000236, €450 = ₺24.833,39, bunun yalnızca bir kalemi). Plan: önümüzdeki hafta (19-23 Eki) bir ödeme, ay sonuna (31 Eki) kadar kapanış. Provider borçları gider sheet'inde yok. KISMİ ÖDEME 2026-10-23: ₺35.000 ödendi, kalan ₺67.589. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim: Orya'dan ek 85 EUR e-fatura (Paraşüt), bakiyeye dahil olup olmadığı doğrulanmalı. YENİ MAİL 30.10 15:40 (30 Eki 15:39 · Paraşüt · Yeni bir e-Faturanız var): 30 Eki Paraşüt bildirimi: Orya'dan €85 ticari e-fatura geldi; 8 gün içinde (≈7 Kas) kabul/red edilmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Ara 2026: Garanti'den Orya Hotel'e ₺40.000 ödeme çıktı (Paraşüt bildirimi); bakiye buna göre düşülmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Aralık 2026'da Garanti hesabından Orya Hotel'e ₺40.000 çıkış (Paraşüt banka bildirimi, eşleşmemiş). YENİ MAİL 04.12 11:49 (4 Ara 11:48 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt'e 85 EUR ticari e-fatura geldi (04.12); 8 gün içinde kabul/red edilmeli, son gün yaklaşık 12.12. YENİ MAİL 17.12 11:43 (17 Ara 11:42 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt'e Orya Hotel'den 75 EUR ticari e-Fatura geldi (17 Ara); 8 gün içinde Paraşüt'te kabul veya red edilmeli (~25 Ara).",
+      "note": "Orya Hotel 17 Eki WhatsApp: toplam bakiye ₺102.588,57 (son fatura OHL2026000000236, €450 = ₺24.833,39, bunun yalnızca bir kalemi). Plan: önümüzdeki hafta (19-23 Eki) bir ödeme, ay sonuna (31 Eki) kadar kapanış. Provider borçları gider sheet'inde yok. KISMİ ÖDEME 2026-10-23: ₺35.000 ödendi, kalan ₺67.589. YENİ MAİL 27.10 09:38 (27 Eki 09:37 · Paraşüt · Yeni bir e-Faturanız var): 27 Ekim: Orya'dan ek 85 EUR e-fatura (Paraşüt), bakiyeye dahil olup olmadığı doğrulanmalı. YENİ MAİL 30.10 15:40 (30 Eki 15:39 · Paraşüt · Yeni bir e-Faturanız var): 30 Eki Paraşüt bildirimi: Orya'dan €85 ticari e-fatura geldi; 8 gün içinde (≈7 Kas) kabul/red edilmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Ara 2026: Garanti'den Orya Hotel'e ₺40.000 ödeme çıktı (Paraşüt bildirimi); bakiye buna göre düşülmeli. YENİ MAİL 02.12 08:14 (2 Ara 08:14 · Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı): 1 Aralık 2026'da Garanti hesabından Orya Hotel'e ₺40.000 çıkış (Paraşüt banka bildirimi, eşleşmemiş). YENİ MAİL 04.12 11:49 (4 Ara 11:48 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt'e 85 EUR ticari e-fatura geldi (04.12); 8 gün içinde kabul/red edilmeli, son gün yaklaşık 12.12. YENİ MAİL 17.12 11:43 (17 Ara 11:42 · Paraşüt · Yeni bir e-Faturanız var): Paraşüt'e Orya Hotel'den 75 EUR ticari e-Fatura geldi (17 Ara); 8 gün içinde Paraşüt'te kabul veya red edilmeli (~25 Ara). YENİ MAİL 22.12 11:42 (22 Ara 11:41 · Paraşüt · Yeni bir e-Faturanız var): 22.12 Paraşüt: Orya Hotel'den 75 EUR ticari e-Fatura geldi, 8 gün içinde Paraşüt'te kabul veya red edilmeli.",
       "action_type": "Ödeme",
       "category": "Provider",
       "party": "Orya Hotel",
@@ -6013,7 +6013,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 10:27",
+  "updated": "2026-12-22 11:42",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6031,7 +6031,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22b84e7187d11f",
     "1a22c0496d1fd94d",
     "1a22c06b9d8d7fd7",
     "1a22c3dad337fc20",
@@ -6330,7 +6329,8 @@
     "1a29c6fbf90b5887",
     "1a29c8147f0b0704",
     "1a29c8152f05ab90",
-    "1a29ca5799acbc55"
+    "1a29ca5799acbc55",
+    "1a29ce9d571d7f12"
   ],
   "feed_order": [
     "qt5dom",
