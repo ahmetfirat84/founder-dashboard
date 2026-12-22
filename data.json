@@ -1772,7 +1772,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-18 08:05",
+      "updated": "2026-12-22 13:11",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2655,6 +2655,21 @@
           "source": "email",
           "id": "1a2856799f52bd39",
           "feed": false
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "",
+          "party": "Paraşüt",
+          "amount": "",
+          "due": "29 Aralık 2026",
+          "uid": "f1gy0c",
+          "source": "mail-gelen",
+          "origin": "E-posta (22 Ara 13:10): Paraşüt · [ÖNEMLİ HATIRLATMA] Paraşüt API Altyapısı Yenilendi! 29 Aral",
+          "wamid": "1a29d3b913255068",
+          "mail_thread": "1a29d3b913255068",
+          "due_date": "2026-12-29",
+          "text": "Paraşüt DevHub'dan API başvurusunu tamamla (Paraşüt Kullanıcısıyım adımı); yapılmazsa mevcut API bağlantısı 31 Aralık'ta kapanır.",
+          "owner": ""
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -6013,7 +6028,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 11:42",
+  "updated": "2026-12-22 13:11",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6031,7 +6046,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22c06b9d8d7fd7",
     "1a22c3dad337fc20",
     "1a22cc2c74ae9bb4",
     "1a22cee2b175f353",
@@ -6330,7 +6344,8 @@
     "1a29c8152f05ab90",
     "1a29ca5799acbc55",
     "1a29ce9d571d7f12",
-    "1a29ce9d5aa16508"
+    "1a29ce9d5aa16508",
+    "1a29d3b913255068"
   ],
   "feed_order": [
     "qt5dom",
