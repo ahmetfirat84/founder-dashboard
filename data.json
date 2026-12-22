@@ -2660,6 +2660,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka aktarımı (21 Ara, İş Bankası): 2027 defter ödemesi -₺30.000, EFT ücreti -₺83,75, döviz satış virmanı +₺54.454,30. Paraşüt'te 2 eşleşmemiş işlem var, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (22 Ara 09:47): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-22 09:48"
+        },
+        {
           "text": "21 Aralık banka hareketleri (Paraşüt bildirimi): 30.000 TL '2027 yılı defter ödemesi' çıkışı, 83,75 TL EFT ücreti, 54.454,30 TL döviz satış virmanı girişi. Paraşüt'te 2 eşleşmemiş işlem var, eşleştirilmeli. (kaynak: E-posta (22 Ara 09:47): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-22 09:47"
         },
@@ -2773,10 +2777,6 @@
         },
         {
           "text": "📎 belge arşivlendi: Make (Celonis Inc.) 2026-12-07 no 2679-1705 → https://drive.google.com/file/d/1s0jXTVZ2Y-ynbyyVCCb4RJ2BgLMLuw4U/view?usp=drivesdk",
-          "at": "2026-12-07 10:48"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Make (Celonis Inc.) 2026-12-07 no JM8I61UO-0007 → https://drive.google.com/file/d/1BaoU5pzOdHZWoSLkbZe-3zF6Jss9mjsp/view?usp=drivesdk",
           "at": "2026-12-07 10:48"
         }
       ],
@@ -6012,7 +6012,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 09:47",
+  "updated": "2026-12-22 09:48",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6030,7 +6030,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22ad925c101c4e",
     "1a22ad92dc68876e",
     "1a22b84e7187d11f",
     "1a22c0496d1fd94d",
@@ -6329,7 +6328,8 @@
     "1a29b44d7bc644d8",
     "1a29c52cfcee89cc",
     "1a29c6fbf90b5887",
-    "1a29c8147f0b0704"
+    "1a29c8147f0b0704",
+    "1a29c8152f05ab90"
   ],
   "feed_order": [
     "qt5dom",
