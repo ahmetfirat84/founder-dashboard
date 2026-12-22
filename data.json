@@ -5563,6 +5563,10 @@
       ],
       "notes": [
         {
+          "text": "Amazon Prime aylık ücreti kampanya bitince 99,90 TL'ye güncellenecek (İş Bankası kampanyası sonrası). (kaynak: E-posta (23 Ara 00:37): Amazon.com.tr · Prime üyeliğinize dair önemli değişiklik)",
+          "at": "2026-12-23 00:37"
+        },
+        {
           "text": "Cloudflare (ahmet@yeniben.com) yeni IP'den giriş bildirimi, 21 Ara 10:50 UTC. Tanınmıyorsa şifreyi değiştir ve 2FA aç. (kaynak: E-posta (21 Ara 13:50): Cloudflare · [Alert] New login from a different IP addre)",
           "at": "2026-12-21 13:51"
         },
@@ -5677,10 +5681,6 @@
         {
           "text": "Natro fiyat güncellemesi: 2 Ocak 2027'den itibaren alan adı yenileme fiyatları %8-10, hosting %10 artıyor. Bu tarihten önce yapılan yenilemeler mevcut fiyattan geçerli. (kaynak: E-posta (28 Kas 07:51): Natro Müşteri Hizmetleri · Hizmetlerinize Ait Fiyat Günc)",
           "at": "2026-11-28 07:51"
-        },
-        {
-          "text": "Natro: alan adı yenileme fiyatları 2 Ocak 2027'den itibaren %8-10 artıyor; bu tarihten önce yenileme yapılırsa mevcut fiyat geçerli (ör. Natro'daki alan adları). (kaynak: E-posta (27 Kas 15:03): Natro Müşteri Hizmetleri · Hizmetlerinize Ait Fiyat Günc)",
-          "at": "2026-11-27 15:04"
         }
       ]
     },
@@ -6052,7 +6052,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 00:34",
+  "updated": "2026-12-23 00:37",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6070,7 +6070,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22d71663f09033",
     "1a22f3ff25c7eb5e",
     "1a23007583a40157",
     "1a23007674dc832b",
@@ -6369,7 +6368,8 @@
     "1a29d56131f5fba0",
     "1a29dc2e3bb8b7f5",
     "1a29e248a6971afd",
-    "1a29faccd768319c"
+    "1a29faccd768319c",
+    "1a29fafd118a73f1"
   ],
   "feed_order": [
     "qt5dom",
