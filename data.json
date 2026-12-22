@@ -1764,6 +1764,22 @@
       "urgency": "gray",
       "title": "ManoByte",
       "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "e-Fatura",
+      "party": "PHARMAGO Sağlık Ürünleri Sanayi ve Dış Tic. A.Ş.",
+      "amount": "₺10.125,01",
+      "due": "8 gün içinde kabul/red (Paraşüt)",
+      "uid": "vs24kt",
+      "source": "mail-gelen",
+      "origin": "E-posta (22 Ara 15:38): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a29dc2e3bb8b7f5",
+      "mail_thread": "1a29ce9d5aa16508",
+      "amount_try": 10125,
+      "due_date": "2026-12-30",
+      "title": "PHARMAGO Sağlık Ürünleri Sanayi ve Dış Tic. A.Ş.",
+      "note": "PHARMAGO'dan gelen ticari e-Fatura (₺10.125,01): Paraşüt'te 8 gün içinde kabul veya red edilmeli."
     }
   ],
   "departments": [
@@ -6028,7 +6044,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 13:40",
+  "updated": "2026-12-22 15:39",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6046,7 +6062,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22cc2c74ae9bb4",
     "1a22cee2b175f353",
     "1a22d2ffb337ec4e",
     "1a22d71663f09033",
@@ -6345,7 +6360,8 @@
     "1a29ce9d571d7f12",
     "1a29ce9d5aa16508",
     "1a29d3b913255068",
-    "1a29d56131f5fba0"
+    "1a29d56131f5fba0",
+    "1a29dc2e3bb8b7f5"
   ],
   "feed_order": [
     "qt5dom",
