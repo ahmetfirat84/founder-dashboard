@@ -3898,7 +3898,8 @@
           "imp": "high",
           "due_date": "2026-12-22",
           "text": "Hekim profili (andnewme.com/doctors/semih-yildiz) ve meme büyütme cerrah listesinden kaldırma, adı üzerinden WhatsApp/teklif kanallarını durdurma (+44 7418 627284 yönlendirmesi), Google Search Console geçici kaldırma, 48 saatte yazılı yanıt.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 22.12 10:27 (22 Ara 10:26 · Yeniben · Re: Hukuki Uyarı / Legal Notice – Dr. Semih Yıldız – AndNewM): 22 Ara 07:26 UTC yanıt gönderildi: profil 21 Ara 22:34'te kaldırıldı (410), WhatsApp/teklif adı kaldırıldı, Google'a geçici kaldırma başvurusu 'işleniyor', Bing engeli 22 Ara'da verildi, yönlendirme yapılmadı."
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -6012,7 +6013,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 09:48",
+  "updated": "2026-12-22 10:27",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6030,7 +6031,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22ad92dc68876e",
     "1a22b84e7187d11f",
     "1a22c0496d1fd94d",
     "1a22c06b9d8d7fd7",
@@ -6329,7 +6329,8 @@
     "1a29c52cfcee89cc",
     "1a29c6fbf90b5887",
     "1a29c8147f0b0704",
-    "1a29c8152f05ab90"
+    "1a29c8152f05ab90",
+    "1a29ca5799acbc55"
   ],
   "feed_order": [
     "qt5dom",
