@@ -3936,6 +3936,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "Apple Developer Program kaydı için kimlik doğrulama talebi (Vishnu, Developer Support, case 103035221503, 22 Ara). Geçerli bir kimlik (TC kimlik, pasaport, ehliyet veya ikamet) ve e-devlet adres belgesi isteniyor. Yükleme öncesi talebin resmi Apple sitesinden (developer.apple.com) geldiği doğrulanma (kaynak: E-posta (22 Ara 17:25): Apple Support · Developer support)",
+          "at": "2026-12-22 17:25"
+        },
+        {
           "text": "Google Play gizlilik ayarları değişikliği bildirimi (finance@andnewme.com): kişiselleştirme ve Play Geçmişi artık Web ve Uygulama Etkinliği'nden değil doğrudan Google Play'den yönetilecek; işlem gerekmiyor. (kaynak: E-posta (18 Ara 02:09): Google · Google Play'de gizlilik ayarlarının işleyiş şek)",
           "at": "2026-12-18 02:09"
         },
@@ -6044,7 +6048,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 15:39",
+  "updated": "2026-12-22 17:25",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6062,7 +6066,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22cee2b175f353",
     "1a22d2ffb337ec4e",
     "1a22d71663f09033",
     "1a22f3ff25c7eb5e",
@@ -6361,7 +6364,8 @@
     "1a29ce9d5aa16508",
     "1a29d3b913255068",
     "1a29d56131f5fba0",
-    "1a29dc2e3bb8b7f5"
+    "1a29dc2e3bb8b7f5",
+    "1a29e248a6971afd"
   ],
   "feed_order": [
     "qt5dom",
