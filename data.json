@@ -3936,6 +3936,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "Google Play bildirimi (22 Ara): 31 Aralık 2026'dan itibaren Türkiye'de hizmet ücreti %10'a düşüyor ve billing choice programı genişliyor. Zorunlu bir işlem yok, katılım isteğe bağlı. (kaynak: E-posta (23 Ara 00:33): Google Play · Upcoming service fee updates and billing c)",
+          "at": "2026-12-23 00:34"
+        },
+        {
           "text": "Apple Developer Program kaydı için kimlik doğrulama talebi (Vishnu, Developer Support, case 103035221503, 22 Ara). Geçerli bir kimlik (TC kimlik, pasaport, ehliyet veya ikamet) ve e-devlet adres belgesi isteniyor. Yükleme öncesi talebin resmi Apple sitesinden (developer.apple.com) geldiği doğrulanma (kaynak: E-posta (22 Ara 17:25): Apple Support · Developer support)",
           "at": "2026-12-22 17:25"
         },
@@ -6048,7 +6052,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 17:25",
+  "updated": "2026-12-23 00:34",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6066,7 +6070,6 @@
     }
   ],
   "asistan_seen": [
-    "1a22d2ffb337ec4e",
     "1a22d71663f09033",
     "1a22f3ff25c7eb5e",
     "1a23007583a40157",
@@ -6365,7 +6368,8 @@
     "1a29d3b913255068",
     "1a29d56131f5fba0",
     "1a29dc2e3bb8b7f5",
-    "1a29e248a6971afd"
+    "1a29e248a6971afd",
+    "1a29faccd768319c"
   ],
   "feed_order": [
     "qt5dom",
