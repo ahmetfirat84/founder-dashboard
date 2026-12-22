@@ -3478,6 +3478,10 @@
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
       "notes": [
         {
+          "text": "HİB Genel Sekreterliği 21/12/2026 tarihli yazısı (38498141-TİM.HİB.GSK.Kİ.2026/435-11079): URC 2027 Tallinn Konferansı. Yazı ekte, süre/tarih e-posta gövdesinde yok, ekli belgeden kontrol edilmeli. (kaynak: E-posta (22 Ara 09:18): Hizmet İhracatçıları Birliği Genel Sekre · URC 2027-Tali)",
+          "at": "2026-12-22 09:28"
+        },
+        {
           "text": "HİB e-postası (11 Ara): Uluslararası Sağlık Turisti Ulaşım Desteği başvurularında pasaport kimlik/giriş damgası sayfaları veya pasaport no-ad-soyad ile otel kaydı eksiksiz eklenmeli. Gönderen alan adı hibhaber.org, resmi HİB adresi hib.org.tr: teyit edilmeli. (kaynak: E-posta (11 Ara 17:07): Hizmet İhracatçıları Birliği Genel Sekre · Uluslararası )",
           "at": "2026-12-11 17:08"
         },
@@ -6008,7 +6012,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 08:57",
+  "updated": "2026-12-22 09:28",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6026,7 +6030,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2295366363a3aa",
     "1a229fb0b2413b90",
     "1a22ad925c101c4e",
     "1a22ad92dc68876e",
@@ -6325,7 +6328,8 @@
     "1a29938269a9fa83",
     "1a299382743a2eee",
     "1a29b44d7bc644d8",
-    "1a29c52cfcee89cc"
+    "1a29c52cfcee89cc",
+    "1a29c6fbf90b5887"
   ],
   "feed_order": [
     "qt5dom",
