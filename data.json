@@ -3019,7 +3019,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-18 08:05",
+      "updated": "2026-12-22 08:57",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3458,6 +3458,21 @@
           "uid": "td_6j9Qcp86Pc6MJj6p",
           "source": "todoist",
           "plan_date": "2026-12-18"
+        },
+        {
+          "action_type": "Belge",
+          "category": "DYS",
+          "party": "Ticaret Bakanlığı (DYS)",
+          "amount": "",
+          "due": "Eksik belge bekleniyor",
+          "uid": "7ijgva",
+          "source": "mail-gelen",
+          "origin": "E-posta (22 Ara 08:56): Destek Yonetim Sistemi Bildirim Servisi · Ticaret Bakanlığı (DYS) - Ön Onay Başvurusu Sonucu",
+          "wamid": "1a29c52cfcee89cc",
+          "mail_thread": "1a29c52cfcee89cc",
+          "urgency": "gray",
+          "text": "DYS 26.HUST.003488 Uluslararası Sağlık Turisti Ulaşım ön onay başvurusu (01.11.2026): eksik belge ve bilgi bekleniyor, DYS Yazışmalar üzerinden tamamla.",
+          "owner": ""
         }
       ],
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
@@ -5993,7 +6008,7 @@
       ]
     }
   ],
-  "updated": "2026-12-22 04:02",
+  "updated": "2026-12-22 08:57",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6011,7 +6026,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2293861d442a20",
     "1a2295366363a3aa",
     "1a229fb0b2413b90",
     "1a22ad925c101c4e",
@@ -6310,7 +6324,8 @@
     "1a2991d0e1a66bd5",
     "1a29938269a9fa83",
     "1a299382743a2eee",
-    "1a29b44d7bc644d8"
+    "1a29b44d7bc644d8",
+    "1a29c52cfcee89cc"
   ],
   "feed_order": [
     "qt5dom",
