@@ -5563,6 +5563,10 @@
       ],
       "notes": [
         {
+          "text": "Make senaryosu 'Gems alarm escalated mesajlar Cemre, Hülya, Selin e-posta' hata verdi: 'startsWith' fonksiyonu bulunamadı (mapping 'content' alanı). Senaryo çalışmaya devam ediyor ama Make'te düzeltilmesi gerekiyor. (kaynak: E-posta (23 Ara 11:58): Make · 🛑 Encountered error in Gems alarm   escalated me)",
+          "at": "2026-12-23 11:58"
+        },
+        {
           "text": "Amazon Prime aylık ücreti kampanya bitince 99,90 TL'ye güncellenecek (İş Bankası kampanyası sonrası). (kaynak: E-posta (23 Ara 00:37): Amazon.com.tr · Prime üyeliğinize dair önemli değişiklik)",
           "at": "2026-12-23 00:37"
         },
@@ -5677,10 +5681,6 @@
         {
           "text": "Apps Script 'asistan-mail-to-dashboard' 28-29 Kasım'da 4 kez sunucu hatasıyla çalışamadı; bu sürede gelen e-postalar işlenmemiş olabilir. (kaynak: E-posta (30 Kas 00:31): noreply-apps-scripts-notifications@googl · Summary of fa)",
           "at": "2026-11-30 00:32"
-        },
-        {
-          "text": "Natro fiyat güncellemesi: 2 Ocak 2027'den itibaren alan adı yenileme fiyatları %8-10, hosting %10 artıyor. Bu tarihten önce yapılan yenilemeler mevcut fiyattan geçerli. (kaynak: E-posta (28 Kas 07:51): Natro Müşteri Hizmetleri · Hizmetlerinize Ait Fiyat Günc)",
-          "at": "2026-11-28 07:51"
         }
       ]
     },
@@ -6056,7 +6056,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 11:24",
+  "updated": "2026-12-23 11:58",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6074,7 +6074,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2307cbbf0dec47",
     "1a230dd345c369fe",
     "1a23180cf305de96",
     "1a2318ef1ffc1942",
@@ -6373,7 +6372,8 @@
     "1a2a19bcd0d9b152",
     "1a2a1a864cdb8f3b",
     "1a2a1a8700260ef7",
-    "1a2a1ffa800c63cb"
+    "1a2a1ffa800c63cb",
+    "1a2a21f87ff29d8d"
   ],
   "feed_order": [
     "qt5dom",
