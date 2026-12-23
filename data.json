@@ -4834,6 +4834,10 @@
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
       "notes": [
         {
+          "text": "Make senaryosu 'Gems alarm escalated mesajlar Cemre, Hülya, Selin e-posta' hata verdi: 'startsWith' fonksiyonu bulunamadı. Senaryo çalışmaya devam ediyor. (kaynak: E-posta (23 Ara 12:13): Make · 🛑 Encountered error in Gems alarm   escalated me)",
+          "at": "2026-12-23 12:13"
+        },
+        {
           "text": "İş Bankası Cengiz Dinçer izinde; OP-432968 e-ticaret sanal POS ve döviz tahsilat talebi için muhatap Halil Ongun (0507 197 37 07). (kaynak: E-posta (21 Ara 14:17): Cengiz Dinçer · Otomatik yanıt: OP-432968 685272023 - E-)",
           "at": "2026-12-21 14:18"
         },
@@ -6056,7 +6060,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 12:11",
+  "updated": "2026-12-23 12:13",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6074,7 +6078,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23180cf305de96",
     "1a2318ef1ffc1942",
     "1a2319dd04e63ce8",
     "1a231cc2d211bfef",
@@ -6373,7 +6376,8 @@
     "1a2a1a8700260ef7",
     "1a2a1ffa800c63cb",
     "1a2a21f87ff29d8d",
-    "1a2a22aa4e9a3a46"
+    "1a2a22aa4e9a3a46",
+    "1a2a22d45d1b530f"
   ],
   "feed_order": [
     "qt5dom",
