@@ -2691,6 +2691,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Yahoo DMARC aggregate raporu (andnewme.com, 23 Ara): bilgi amaçlı, aksiyon gerektirmiyor. (kaynak: E-posta (23 Ara 10:49): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Su)",
+          "at": "2026-12-23 11:24"
+        },
+        {
           "text": "Paraşüt banka aktarımı (21 Ara, İş Bankası): 2027 defter ödemesi -₺30.000, EFT ücreti -₺83,75, döviz satış virmanı +₺54.454,30. Paraşüt'te 2 eşleşmemiş işlem var, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (22 Ara 09:47): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-22 09:48"
         },
@@ -2805,10 +2809,6 @@
         {
           "text": "Paraşüt bildirimi (7 Ara): Garanti hesabından 9.000 TL çıkış (Ahmet Faruk Fırat'a, CEP ŞUBE) ve 8,38 TL kesinti aktarıldı; Paraşüt'te 2 işlem eşleştirilmemiş. (kaynak: E-posta (8 Ara 08:27): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-08 08:27"
-        },
-        {
-          "text": "📎 belge arşivlendi: Make (Celonis Inc.) 2026-12-07 no 2679-1705 → https://drive.google.com/file/d/1s0jXTVZ2Y-ynbyyVCCb4RJ2BgLMLuw4U/view?usp=drivesdk",
-          "at": "2026-12-07 10:48"
         }
       ],
       "drawer": [
@@ -6056,7 +6056,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 09:48",
+  "updated": "2026-12-23 11:24",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6074,7 +6074,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23054ae9912303",
     "1a2307cbbf0dec47",
     "1a230dd345c369fe",
     "1a23180cf305de96",
@@ -6373,7 +6372,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FFOTJEOTEzNjAyNTA5MUMyRUMA",
     "1a2a19bcd0d9b152",
     "1a2a1a864cdb8f3b",
-    "1a2a1a8700260ef7"
+    "1a2a1a8700260ef7",
+    "1a2a1ffa800c63cb"
   ],
   "feed_order": [
     "qt5dom",
