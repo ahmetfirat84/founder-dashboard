@@ -3050,7 +3050,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-22 08:57",
+      "updated": "2026-12-23 17:30",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3503,6 +3503,21 @@
           "mail_thread": "1a29c52cfcee89cc",
           "urgency": "gray",
           "text": "DYS 26.HUST.003488 Uluslararası Sağlık Turisti Ulaşım ön onay başvurusu (01.11.2026): eksik belge ve bilgi bekleniyor, DYS Yazışmalar üzerinden tamamla.",
+          "owner": ""
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "HİB Fuar",
+          "party": "Hizmet İhracatçıları Birliği",
+          "amount": "",
+          "due": "Süre ekteki yazıda",
+          "uid": "7bjjja",
+          "source": "mail-gelen",
+          "origin": "E-posta (23 Ara 17:20): Hizmet İhracatçıları Birliği Genel Sekre · Expocomer 2027 Milli Katılım Organizasyonu Hk.",
+          "wamid": "1a2a34ef702ba754",
+          "mail_thread": "1a2a34ef702ba754",
+          "urgency": "gray",
+          "text": "Expocomer 2027 Milli Katılım Organizasyonu (HİB yazısı 38498141, 23.12.2026): ekteki yazıyı oku, katılım başvuru süresini ve koşullarını teyit et.",
           "owner": ""
         }
       ],
@@ -6080,7 +6095,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 17:26",
+  "updated": "2026-12-23 17:30",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6098,7 +6113,6 @@
     }
   ],
   "asistan_seen": [
-    "1a231cc2d211bfef",
     "1a23249b25b77828",
     "1a23300bfa57efa9",
     "1a23300b4cf08588",
@@ -6397,7 +6411,8 @@
     "1a2a22aa4e9a3a46",
     "1a2a22d45d1b530f",
     "1a2a23b0b8f5b8ba",
-    "1a2a34b641ab0598"
+    "1a2a34b641ab0598",
+    "1a2a34ef702ba754"
   ],
   "feed_order": [
     "qt5dom",
