@@ -5974,6 +5974,10 @@
       ],
       "notes": [
         {
+          "text": "Findeks uyarı bildirimi: kayıtlı uyarı koşullarından biri gerçekleşti (23.12). Detay için Findeks hesabına giriş gerekiyor. (kaynak: E-posta (23 Ara 09:34): Findeks · Uyarı'dan Bildiriminiz Var!)",
+          "at": "2026-12-23 09:35"
+        },
+        {
           "text": "19 Ara 14:00-15:00 Aftaçlar ev ziyareti (Google Meet). Cemre'ye davet manuel gönderilecek; davet otomatik eklenmedi. (kaynak: E-posta (19 Ara 13:59): Google Takvim · Bildirim: Aftaçlar ev ziyareti, Cmt 19 A)",
           "at": "2026-12-19 13:59"
         },
@@ -6052,7 +6056,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 07:38",
+  "updated": "2026-12-23 09:35",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6070,7 +6074,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23007583a40157",
     "1a23007674dc832b",
     "1a23034f1230e261",
     "1a23054ae9912303",
@@ -6369,7 +6372,8 @@
     "1a29e248a6971afd",
     "1a29faccd768319c",
     "1a29fafd118a73f1",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FFOTJEOTEzNjAyNTA5MUMyRUMA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FFOTJEOTEzNjAyNTA5MUMyRUMA",
+    "1a2a19bcd0d9b152"
   ],
   "feed_order": [
     "qt5dom",
