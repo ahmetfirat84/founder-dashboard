@@ -5317,7 +5317,7 @@
       "area": "İdari & Ofis",
       "status": "red",
       "summary": "Netlify ödendi; Google Workspace ve Turkcell ödemeleri açık",
-      "updated": "2026-12-17 09:56",
+      "updated": "2026-12-23 12:29",
       "items": [
         {
           "uid": "vlmdj8",
@@ -5563,6 +5563,22 @@
           "done": true,
           "doneAt": "2026-12-17 09:56",
           "proof": "Netlify makbuzu 16.12: $9,00 ödendi (KRHOWA-00007, 1000 kredi/ay)"
+        },
+        {
+          "action_type": "Belge",
+          "category": "",
+          "party": "Make",
+          "amount": "",
+          "due": "bugün",
+          "uid": "09hlmd",
+          "source": "mail-gelen",
+          "origin": "E-posta (23 Ara 12:28): Make · 🛑 The scenario Gems alarm   escalated mesajlar   Cemre, Hül",
+          "wamid": "1a2a23b0b8f5b8ba",
+          "mail_thread": "1a2a23b0b8f5b8ba",
+          "plan_date": "2026-12-23",
+          "due_date": "2026-12-23",
+          "text": "Make 'Gems alarm escalated mesajlar Cemre, Hülya, Selin e-posta' senaryosu 3 ardışık hata nedeniyle durduruldu; senaryo düzeltilmeden çalışmayacak.",
+          "owner": ""
         }
       ],
       "notes": [
@@ -6060,7 +6076,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 12:13",
+  "updated": "2026-12-23 12:29",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6078,7 +6094,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2318ef1ffc1942",
     "1a2319dd04e63ce8",
     "1a231cc2d211bfef",
     "1a23249b25b77828",
@@ -6377,7 +6392,8 @@
     "1a2a1ffa800c63cb",
     "1a2a21f87ff29d8d",
     "1a2a22aa4e9a3a46",
-    "1a2a22d45d1b530f"
+    "1a2a22d45d1b530f",
+    "1a2a23b0b8f5b8ba"
   ],
   "feed_order": [
     "qt5dom",
