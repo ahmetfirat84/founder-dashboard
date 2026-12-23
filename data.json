@@ -3509,6 +3509,10 @@
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
       "notes": [
         {
+          "text": "HİB 23.12.2026 yazısı: Çin (Chongqing-Chengdu) Ticaret Heyeti, 18-24 Nisan 2027. Ekteki yazı incelenip katılım ilgisi değerlendirilmeli. (kaynak: E-posta (23 Ara 17:16): Hizmet İhracatçıları Birliği Genel Sekre · ÇİN (CHONGQIN)",
+          "at": "2026-12-23 17:26"
+        },
+        {
           "text": "HİB Genel Sekreterliği 21/12/2026 tarihli yazısı (38498141-TİM.HİB.GSK.Kİ.2026/435-11079): URC 2027 Tallinn Konferansı. Yazı ekte, süre/tarih e-posta gövdesinde yok, ekli belgeden kontrol edilmeli. (kaynak: E-posta (22 Ara 09:18): Hizmet İhracatçıları Birliği Genel Sekre · URC 2027-Tali)",
           "at": "2026-12-22 09:28"
         },
@@ -6076,7 +6080,7 @@
       ]
     }
   ],
-  "updated": "2026-12-23 12:29",
+  "updated": "2026-12-23 17:26",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6094,7 +6098,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2319dd04e63ce8",
     "1a231cc2d211bfef",
     "1a23249b25b77828",
     "1a23300bfa57efa9",
@@ -6393,7 +6396,8 @@
     "1a2a21f87ff29d8d",
     "1a2a22aa4e9a3a46",
     "1a2a22d45d1b530f",
-    "1a2a23b0b8f5b8ba"
+    "1a2a23b0b8f5b8ba",
+    "1a2a34b641ab0598"
   ],
   "feed_order": [
     "qt5dom",
