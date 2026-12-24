@@ -3071,7 +3071,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-24 09:09",
+      "updated": "2026-12-24 09:22",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3554,6 +3554,21 @@
           "mail_thread": "1a2a6aa7e5514101",
           "due_date": "2026-12-25",
           "text": "Türkiye-KDC KEK II. Dönem Toplantısı (27-28 Oca 2027, Kinşasa) için görüş ve talepleri kurumsaliletisim@hib.org.tr adresine iletilecek; ekte KEK I tutanağı var.",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "HİB KEK",
+          "party": "HİB Genel Sekreterliği",
+          "amount": "",
+          "due": "25 Ara 10:00",
+          "uid": "y4nvfo",
+          "source": "mail-gelen",
+          "origin": "E-posta (24 Ara 09:11): Hizmet İhracatçıları Birliği Genel Sekre · Türkiye-Cibuti KEK 6. Dönem Toplantısı Hk.",
+          "wamid": "1a2a6b6c1b907002",
+          "mail_thread": "1a2a6b6c1b907002",
+          "due_date": "2026-12-25",
+          "text": "Türkiye-Cibuti KEK 6. Dönem (2027) için bilgi ve talepleri kurumsaliletisim@hib.org.tr adresine gönder; ekte 5. Dönem tutanağı var.",
           "owner": ""
         }
       ],
@@ -6150,7 +6165,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 09:09",
+  "updated": "2026-12-24 09:22",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6175,7 +6190,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23574d26227d16",
     "1a235d29cbc2d854",
     "1a235de35e4ac8e6",
     "1a23623450f9f21c",
@@ -6474,7 +6488,8 @@
     "1a2a684b0bad65f2",
     "1a2a694fbd78991c",
     "1a2a6950b5819c74",
-    "1a2a6aa7e5514101"
+    "1a2a6aa7e5514101",
+    "1a2a6b6c1b907002"
   ],
   "feed_order": [
     "qt5dom",
