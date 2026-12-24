@@ -3071,7 +3071,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-24 09:22",
+      "updated": "2026-12-24 13:36",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3569,6 +3569,22 @@
           "mail_thread": "1a2a6b6c1b907002",
           "due_date": "2026-12-25",
           "text": "Türkiye-Cibuti KEK 6. Dönem (2027) için bilgi ve talepleri kurumsaliletisim@hib.org.tr adresine gönder; ekte 5. Dönem tutanağı var.",
+          "owner": ""
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "DYS",
+          "party": "HİB Genel Sekreterliği",
+          "amount": "",
+          "due": "DYS'de firma künye/adres kontrolü",
+          "uid": "wix0pi",
+          "source": "mail-gelen",
+          "origin": "E-posta (24 Ara 13:31): Hizmet İhracatçıları Birliği Genel Sekre ·  Hususi Damgalı Pasaport Başvuruları Hk.",
+          "wamid": "1a2a79f442448df2",
+          "mail_thread": "1a2a79f442448df2",
+          "imp": "high",
+          "urgency": "gray",
+          "text": "HİB duyurusu (24.12): Hususi damgalı pasaport başvuruları 29.07.2026'dan beri DYS üzerinden yürüyor; onaylanan başvurular firma adresine göre ilgili bölge müdürlüğüne gönderiliyor ve onay o bölge müdürlüğünce yapılıyor. DYS'de kayıtlı firma künye ve adres bilgilerinin güncelliği kontrol edilmeli.",
           "owner": ""
         }
       ],
@@ -6165,7 +6181,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 09:48",
+  "updated": "2026-12-24 13:36",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6190,7 +6206,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23623450f9f21c",
     "1a23642c6dd271e8",
     "1a236acee8eac409",
     "1a237090ec018a01",
@@ -6489,7 +6504,8 @@
     "1a2a6aa7e5514101",
     "1a2a6b6c1b907002",
     "1a2a6ce8ec29c26f",
-    "1a2a6ce99c240f06"
+    "1a2a6ce99c240f06",
+    "1a2a79f442448df2"
   ],
   "feed_order": [
     "qt5dom",
