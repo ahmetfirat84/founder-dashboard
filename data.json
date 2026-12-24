@@ -2712,6 +2712,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (23 Aralık, Garanti 73-6292565): 5 eşleşmemiş işlem var. Noter kesintileri 2x ₺4,19, döviz satışı EUR 53,966 karşılığı +₺2.698,30, Şenay Özentürk'e çıkışlar ₺600,02 ve ₺831,45. Paraşüt banka ekranından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:45): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-24 08:45"
+        },
+        {
           "text": "Paraşüt bildirimi (23 Ara, Garanti 73-6292565): 5 eşleşmemiş işlem var. Döviz satış girişi +2.698,30 TL (EUR), Şenay Özentürk'e 600,02 ve 831,45 TL havaleler, 2 adet noter kesintisi (4,19 TL). Paraşüt'te banka hareketleri ekranından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:45): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:45"
         },
@@ -2825,10 +2829,6 @@
         },
         {
           "text": "📎 fatura-gelen arşivlendi: iyzico 2026-11-30 no IYZ2026000311896 ₺1.321 → https://drive.google.com/file/d/1OEAHegJevbOA37znnblNIWGeZvNw4k-a/view?usp=drivesdk",
-          "at": "2026-12-08 10:20"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: iyzico 2026-11-30 no IYZ2026000311895 ₺3.822 → https://drive.google.com/file/d/1Dk-CnsMJmuphN5yXqhgoEn7BHi84_19m/view?usp=drivesdk",
           "at": "2026-12-08 10:20"
         }
       ],
@@ -6160,7 +6160,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2352c97bd6b09f",
     "1a2356dc69374536",
     "1a23574d26227d16",
     "1a235d29cbc2d854",
@@ -6459,7 +6458,8 @@
     "1a2a5e5d5d3010ff",
     "1a2a684a21aa65e9",
     "1a2a684b0bad65f2",
-    "1a2a694fbd78991c"
+    "1a2a694fbd78991c",
+    "1a2a6950b5819c74"
   ],
   "feed_order": [
     "qt5dom",
