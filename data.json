@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -8,9 +8,24 @@
   ],
   "meetings": [
     {
+      "time": "11:40",
+      "title": "Medicana Zincirlikuyu Üroloji muayene (Prof. Dr. Ramazan Altıntaş) @ Özel Medicana Zincirlikuyu Hastanesi",
+      "note": "Randevu No 2018724 · 12:40'a kadar, Daily ile çakışıyor"
+    },
+    {
       "time": "12:30",
       "title": "& New Me_Daily",
       "note": "Selin, Hülya, Cemre · Google Meet"
+    },
+    {
+      "time": "14:00",
+      "title": "Ahmet <> Hülya 1:1",
+      "note": "Hülya · Google Meet"
+    },
+    {
+      "time": "17:00",
+      "title": "Ahmet <> Selin 1:1",
+      "note": "Selin · Google Meet"
     }
   ],
   "cash_alerts": [
@@ -908,7 +923,10 @@
       "amount_try": 249.99,
       "due_date": "2026-11-12",
       "title": "Apple (RaqunAI Premium)",
-      "note": "RaqunAI Premium aboneliği (Apple): 1 hafta deneme 6 Kas, ₺249,99/ay 13 Kas'ta yenileniyor. Karar ver: iptal et veya devam et (12 Kas'a kadar iptal). YENİ MAİL 13.11 10:59 (13 Kas 10:58 · Raqun-AI · Your Raqun-AI free trial ends soon): Deneme 14 Kas 2026'da bitiyor; iptal edilmezse otomatik yenilenip ücret çekilecek. YENİ MAİL 14.12 02:17 (14 Ara 02:16 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 13 Ara 2026: VakıfBank ••3399 kartında limit yetersiz, 249,99 TL Apple işlemi çekilemedi (VakıfBank bildirimi). YENİ MAİL 17.12 11:29 (17 Ara 11:28 · Raqun-AI · Your subscription has canceled): Raqun-AI e-postası (17 Ara): abonelik 14 Oca 2027'de dönem sonunda iptal edilecek, yenileme olmayacak. YENİ MAİL 18.12 18:15 (18 Ara 18:14 · Apple · Apple makbuzunuz.): 13 Ara 2026 Apple makbuzu: ₺249,99 Mastercard ••2051 ile tahsil edildi; sonraki yenileme 14 Ocak 2027."
+      "note": "RaqunAI Premium aboneliği (Apple): 1 hafta deneme 6 Kas, ₺249,99/ay 13 Kas'ta yenileniyor. Karar ver: iptal et veya devam et (12 Kas'a kadar iptal). YENİ MAİL 13.11 10:59 (13 Kas 10:58 · Raqun-AI · Your Raqun-AI free trial ends soon): Deneme 14 Kas 2026'da bitiyor; iptal edilmezse otomatik yenilenip ücret çekilecek. YENİ MAİL 14.12 02:17 (14 Ara 02:16 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 13 Ara 2026: VakıfBank ••3399 kartında limit yetersiz, 249,99 TL Apple işlemi çekilemedi (VakıfBank bildirimi). YENİ MAİL 17.12 11:29 (17 Ara 11:28 · Raqun-AI · Your subscription has canceled): Raqun-AI e-postası (17 Ara): abonelik 14 Oca 2027'de dönem sonunda iptal edilecek, yenileme olmayacak. YENİ MAİL 18.12 18:15 (18 Ara 18:14 · Apple · Apple makbuzunuz.): 13 Ara 2026 Apple makbuzu: ₺249,99 Mastercard ••2051 ile tahsil edildi; sonraki yenileme 14 Ocak 2027.",
+      "done": true,
+      "doneAt": "2026-12-24 07:08",
+      "proof": "Apple makbuzu MKBB7YTV2B: 13.12.2026 ₺249,99 Mastercard ••2051 (abonelik 14 Oca 2027'de bitiyor)"
     },
     {
       "action_type": "Ödeme",
@@ -1672,7 +1690,10 @@
       "amount_try": 435.2,
       "urgency": "yellow",
       "title": "HEMENGETİR TEKNOLOJİ LİMİTED ŞİRKETİ",
-      "note": "Paraşüt'e gelen ticari e-Fatura (temel ₺435,20): 8 gün içinde Paraşüt'te kabul veya red edilmeli."
+      "note": "Paraşüt'e gelen ticari e-Fatura (temel ₺435,20): 8 gün içinde Paraşüt'te kabul veya red edilmeli.",
+      "done": true,
+      "doneAt": "2026-12-24 07:08",
+      "proof": "8 günlük kabul/red süresi 22.12.2026'da doldu (e-fatura 14.12); fatura ödemesi ayrıca teyit edilmedi"
     },
     {
       "title": "Kanyon Finans toplam bakiye",
@@ -1680,9 +1701,9 @@
       "category": "Aidat",
       "party": "Kanyon Finans",
       "amount": "₺80.253,59",
-      "due": "En kısa sürede (15 Ara bildirimi)",
+      "due": "En kısa sürede (22 Ara bildirimi)",
       "urgency": "orange",
-      "note": "Kanyon Finans 15.12 bakiye bildirimi. Açık Kanyon aidat/fatura satırlarını kapsıyor olabilir; toplama iki kez ekleme, Apsiyon'dan döküm kontrol et.",
+      "note": "Kanyon Finans 15.12 bakiye bildirimi. Açık Kanyon aidat/fatura satırlarını kapsıyor olabilir; toplama iki kez ekleme, Apsiyon'dan döküm kontrol et. 22.12'de aynı tutarla tekrar bildirildi.",
       "source": "email",
       "id": "1a279a3be2e19ccd"
     },
@@ -1694,7 +1715,7 @@
       "amount": "€320",
       "due": "28 Ara 2026 (askıya alma)",
       "due_date": "2026-12-28",
-      "note": "17 Ara: kart ödemesi başarısız; 28.12'ye kadar ödenmezse hesap askıya alınır (Hub 143451706). Retry payment / kartı güncelle.",
+      "note": "17 Ara: kart ödemesi başarısız; 28.12'ye kadar ödenmezse hesap askıya alınır (Hub 143451706). Retry payment / kartı güncelle. 23 Ara: ••0149 kartı yine reddedildi (3. hatırlatma), €320 hâlâ ödenmedi.",
       "id": "1a2856799f52bd39"
     },
     {
@@ -4081,7 +4102,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-20 07:07",
+      "updated": "2026-12-24 07:08",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -4443,6 +4464,18 @@
           "owner": "Ahmet",
           "source": "email",
           "id": "1a2887ceef06bd0f"
+        },
+        {
+          "text": "Nassima El Jattari'ye (Rhinoplasty, Dr. Ayberk Akçay) WhatsApp'tan tek seferlik Google yorum ricası gönder; şablon HubSpot bildiriminde.",
+          "action_type": "Yanıt",
+          "category": "Hasta yorumu",
+          "party": "Nassima El Jattari",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "owner": "",
+          "source": "email",
+          "id": "1a2a1b3a78f9886d"
         }
       ],
       "summary": "Sam Hawke NZ$5.240 (21 Ara) ve Lusia NZ$4.890 (4 Ocak) tahsil edilecek; Berxwedan ve Vanessa işleri açık",
@@ -5732,8 +5765,8 @@
       "name": "AHMET",
       "area": "Şahsi-Todo",
       "status": "red",
-      "summary": "Apple abonelik ödemesi sorunu; İş Bankası kartı ve elektrik faturası açık",
-      "updated": "2026-12-17 09:56",
+      "summary": "İş Bankası kartı ve elektrik faturaları açık; Apple abonelikleri ödendi",
+      "updated": "2026-12-24 07:08",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -6012,7 +6045,10 @@
           "id": "1a276d6335a687a3",
           "urgency": "gray",
           "uid": "z98lpc",
-          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor. YENİ MAİL 17.12 12:26 (17 Ara 12:26 · Apple · Apple makbuzunuz.): 16 Aralık 2026'da HiNoter ₺184,99 Visa •0149 ile tahsil edildi (makbuz); sonraki yenileme 24 Aralık 2026. YENİ MAİL 18.12 10:15 (18 Ara 10:14 · Apple · Apple makbuzunuz.): 17 Aralık'ta YouTube Premium ₺159,99 Visa 0149 ile ödendi (makbuz); sonraki yenileme 18 Ocak 2027."
+          "note": "YENİ MAİL 17.12 06:13 (17 Ara 06:12 · Apple · Abonelik Faturalandırma Sorunu): 17 Ara Apple e-postası: HiNoter haftalık ₺184,99 için ödeme yöntemi sorunu var, güncellenmezse erişim kesilir. 17 Ara HiNoter hâlâ ödenemiyor. YENİ MAİL 17.12 12:26 (17 Ara 12:26 · Apple · Apple makbuzunuz.): 16 Aralık 2026'da HiNoter ₺184,99 Visa •0149 ile tahsil edildi (makbuz); sonraki yenileme 24 Aralık 2026. YENİ MAİL 18.12 10:15 (18 Ara 10:14 · Apple · Apple makbuzunuz.): 17 Aralık'ta YouTube Premium ₺159,99 Visa 0149 ile ödendi (makbuz); sonraki yenileme 18 Ocak 2027.",
+          "done": true,
+          "doneAt": "2026-12-24 07:08",
+          "proof": "Apple makbuzları: HiNoter ₺184,99 (16.12) ve YouTube Premium ₺159,99 (17.12), Visa ••0149"
         }
       ],
       "notes": [
@@ -6099,7 +6135,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 05:34",
+  "updated": "2026-12-24 07:08",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6114,6 +6150,13 @@
       "date": "2026-12-21T14:21:58.000Z",
       "thread": "1a29938269a9fa83",
       "note": "Bilinmeyen gönderen, onay gerekir"
+    },
+    {
+      "subject": "cemre çıktı",
+      "from": "Cemre Yamaner <cemreyamaner@gmail.com>",
+      "date": "2026-12-23",
+      "thread": "1a2a3ae116b6dd93",
+      "note": "Mail metni boş; ekler: Dijital VD gelen evrak kaydı, e-vergi levhası, 2 ekran görüntüsü (biri Mayıs 2026 GVK mük. 20/B istisna belgesi maili). Muhtemelen çıktı alınacak, ne istendiği yazmıyor"
     }
   ],
   "asistan_seen": [
@@ -10951,7 +10994,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-23",
+  "meetings_date": "2026-12-24",
   "directory": [
     {
       "id": "g5cmcp",
