@@ -2712,6 +2712,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (23 Ara, Garanti 73-6292565): 5 eşleşmemiş işlem var. Döviz satış girişi +2.698,30 TL (EUR), Şenay Özentürk'e 600,02 ve 831,45 TL havaleler, 2 adet noter kesintisi (4,19 TL). Paraşüt'te banka hareketleri ekranından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:45): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-24 08:45"
+        },
+        {
           "text": "Paraşüt: 23 Aralık 2026 Garanti hesabında €50 mobil döviz satışı (EUR 53,966) Paraşüt'te eşleşmemiş; banka hareketiyle eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:27"
         },
@@ -2826,10 +2830,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: iyzico 2026-11-30 no IYZ2026000311895 ₺3.822 → https://drive.google.com/file/d/1Dk-CnsMJmuphN5yXqhgoEn7BHi84_19m/view?usp=drivesdk",
           "at": "2026-12-08 10:20"
-        },
-        {
-          "text": "GİB Gİ 2026-29 bülteni: vergi borçlarının yıllık %18 tecil faizli taksitlendirilmesi (Seri B Sıra 21, RG 3/12/2026). Başvuru son tarihi 5 Şubat 2027. Rehber: gib.gov.tr (PDF). Vadesi geçmiş vergi borçları için CPA Türk ile değerlendirilmeli. (kaynak: E-posta (8 Ara 09:06): bilgi@info.gelirler.gov.tr · [GIB] Gİ 2026–29 : Vergi Bor)",
-          "at": "2026-12-08 10:12"
         }
       ],
       "drawer": [
@@ -6135,7 +6135,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 08:27",
+  "updated": "2026-12-24 08:45",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6160,7 +6160,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2352c8acafe405",
     "1a2352c97bd6b09f",
     "1a2356dc69374536",
     "1a23574d26227d16",
@@ -6459,7 +6458,8 @@
     "1a2a5d983ca71db5",
     "1a2a5e5d5d3010ff",
     "1a2a684a21aa65e9",
-    "1a2a684b0bad65f2"
+    "1a2a684b0bad65f2",
+    "1a2a694fbd78991c"
   ],
   "feed_order": [
     "qt5dom",
