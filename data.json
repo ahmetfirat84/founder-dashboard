@@ -1801,6 +1801,21 @@
       "due_date": "2026-12-30",
       "title": "PHARMAGO Sağlık Ürünleri Sanayi ve Dış Tic. A.Ş.",
       "note": "PHARMAGO'dan gelen ticari e-Fatura (₺10.125,01): Paraşüt'te 8 gün içinde kabul veya red edilmeli."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Hosting",
+      "party": "Natro",
+      "amount": "",
+      "due": "1 Oca 2027 yenileme (PHP sürümüne göre ek ücret)",
+      "uid": "oai899",
+      "source": "mail-gelen",
+      "origin": "E-posta (24 Ara 18:56): Natro Müşteri Hizmetleri · PHP sürüm güncellemesi ve 1 Ocak 2027 itibariyla baslayacak ",
+      "wamid": "1a2a8c4bb40c3291",
+      "mail_thread": "1a2a8c4bb40c3291",
+      "urgency": "gray",
+      "title": "Natro",
+      "note": "Natro eski PHP ek bedeli: 1 Oca 2027 sonrası yenilemede paket tutarına %7 (PHP 8.2) ile %20 (5.x) arası ek ücret. Önlem: PHP'yi 8.3/8.4/8.5'e yükselt."
     }
   ],
   "departments": [
@@ -6227,7 +6242,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 16:55",
+  "updated": "2026-12-24 18:57",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6259,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23a4b879931cc3",
     "1a23a4b922d25704",
     "1a23a4d21401ab0c",
     "1a23a4d2d109ea24",
@@ -6558,7 +6572,8 @@
     "1a2a834f973b3b91",
     "1a2a83b8807a0822",
     "1a2a83f471436573",
-    "1a2a85590782ecc5"
+    "1a2a85590782ecc5",
+    "1a2a8c4bb40c3291"
   ],
   "feed_order": [
     "qt5dom",
