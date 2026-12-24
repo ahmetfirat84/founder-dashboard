@@ -2712,6 +2712,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (24 Ara): Garanti 23 Ara'da €50 döviz satışı (Mobil DÖVİZ SATIŞ) işlemi aktarıldı; Paraşüt'te 1 eşleşmemiş işlem var, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-24 08:27"
+        },
+        {
           "text": "Yahoo DMARC aggregate raporu (andnewme.com, 23 Ara): bilgi amaçlı, aksiyon gerektirmiyor. (kaynak: E-posta (23 Ara 10:49): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Su)",
           "at": "2026-12-23 11:24"
         },
@@ -2825,10 +2829,6 @@
         },
         {
           "text": "Paraşüt bildirimi (7 Aralık): Garanti hesabından Ahmet Faruk Fırat'a 9.000 TL havale (CEP ŞUBE-HVL) ve 8,38 TL kesinti; Paraşüt'te 2 eşleşmemiş banka işlemi var. (kaynak: E-posta (8 Ara 08:27): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-08 08:27"
-        },
-        {
-          "text": "Paraşüt bildirimi (7 Ara): Garanti hesabından 9.000 TL çıkış (Ahmet Faruk Fırat'a, CEP ŞUBE) ve 8,38 TL kesinti aktarıldı; Paraşüt'te 2 işlem eşleştirilmemiş. (kaynak: E-posta (8 Ara 08:27): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-08 08:27"
         }
       ],
@@ -6135,7 +6135,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 07:08",
+  "updated": "2026-12-24 08:27",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6160,7 +6160,6 @@
     }
   ],
   "asistan_seen": [
-    "1a234c0a6c964a2d",
     "1a234f5bfbace49c",
     "1a2352c8acafe405",
     "1a2352c97bd6b09f",
@@ -6459,7 +6458,8 @@
     "1a2a3513dbcf492c",
     "1a2a3a1e98448e9c",
     "1a2a5d983ca71db5",
-    "1a2a5e5d5d3010ff"
+    "1a2a5e5d5d3010ff",
+    "1a2a684a21aa65e9"
   ],
   "feed_order": [
     "qt5dom",
