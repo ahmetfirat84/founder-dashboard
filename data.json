@@ -3071,7 +3071,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-24 13:36",
+      "updated": "2026-12-24 16:20",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3585,6 +3585,22 @@
           "imp": "high",
           "urgency": "gray",
           "text": "HİB duyurusu (24.12): Hususi damgalı pasaport başvuruları 29.07.2026'dan beri DYS üzerinden yürüyor; onaylanan başvurular firma adresine göre ilgili bölge müdürlüğüne gönderiliyor ve onay o bölge müdürlüğünce yapılıyor. DYS'de kayıtlı firma künye ve adres bilgilerinin güncelliği kontrol edilmeli.",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "HİB",
+          "party": "Hizmet İhracatçıları Birliği",
+          "amount": "",
+          "due": "28 Ara 2026 mesai bitimi",
+          "uid": "8z11wt",
+          "source": "mail-gelen",
+          "origin": "E-posta (24 Ara 16:09): Hizmet İhracatçıları Birliği Genel Sekre · AB ve Litvanya ile Ticari İlişkilerde Gündeme Getiril",
+          "wamid": "1a2a834f973b3b91",
+          "mail_thread": "1a2a834f973b3b91",
+          "imp": "high",
+          "due_date": "2026-12-28",
+          "text": "AB ve Litvanya ticaret konularında görüş/talepler (Litvanya ziyareti, Ocak 2027) kurumsaliletisim@hib.org.tr adresine e-posta ile gönderilecek. Ekteki görüş formu doldurulacak.",
           "owner": ""
         }
       ],
@@ -6196,7 +6212,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 13:41",
+  "updated": "2026-12-24 16:20",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6221,7 +6237,6 @@
     }
   ],
   "asistan_seen": [
-    "1a236acee8eac409",
     "1a237090ec018a01",
     "1a237632078f2538",
     "1a2379a683e0ba35",
@@ -6520,7 +6535,8 @@
     "1a2a6ce8ec29c26f",
     "1a2a6ce99c240f06",
     "1a2a79f442448df2",
-    "1a2a7a41d0a9e1bb"
+    "1a2a7a41d0a9e1bb",
+    "1a2a834f973b3b91"
   ],
   "feed_order": [
     "qt5dom",
