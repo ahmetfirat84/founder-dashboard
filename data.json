@@ -2712,6 +2712,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 23 Aralık 2026 Garanti hesabında €50 mobil döviz satışı (EUR 53,966) Paraşüt'te eşleşmemiş; banka hareketiyle eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-24 08:27"
+        },
+        {
           "text": "Paraşüt bildirimi (24 Ara): Garanti 23 Ara'da €50 döviz satışı (Mobil DÖVİZ SATIŞ) işlemi aktarıldı; Paraşüt'te 1 eşleşmemiş işlem var, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:27"
         },
@@ -2826,10 +2830,6 @@
         {
           "text": "GİB Gİ 2026-29 bülteni: vergi borçlarının yıllık %18 tecil faizli taksitlendirilmesi (Seri B Sıra 21, RG 3/12/2026). Başvuru son tarihi 5 Şubat 2027. Rehber: gib.gov.tr (PDF). Vadesi geçmiş vergi borçları için CPA Türk ile değerlendirilmeli. (kaynak: E-posta (8 Ara 09:06): bilgi@info.gelirler.gov.tr · [GIB] Gİ 2026–29 : Vergi Bor)",
           "at": "2026-12-08 10:12"
-        },
-        {
-          "text": "Paraşüt bildirimi (7 Aralık): Garanti hesabından Ahmet Faruk Fırat'a 9.000 TL havale (CEP ŞUBE-HVL) ve 8,38 TL kesinti; Paraşüt'te 2 eşleşmemiş banka işlemi var. (kaynak: E-posta (8 Ara 08:27): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-08 08:27"
         }
       ],
       "drawer": [
@@ -6160,7 +6160,6 @@
     }
   ],
   "asistan_seen": [
-    "1a234f5bfbace49c",
     "1a2352c8acafe405",
     "1a2352c97bd6b09f",
     "1a2356dc69374536",
@@ -6459,7 +6458,8 @@
     "1a2a3a1e98448e9c",
     "1a2a5d983ca71db5",
     "1a2a5e5d5d3010ff",
-    "1a2a684a21aa65e9"
+    "1a2a684a21aa65e9",
+    "1a2a684b0bad65f2"
   ],
   "feed_order": [
     "qt5dom",
