@@ -6227,7 +6227,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 16:27",
+  "updated": "2026-12-24 16:31",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6249,10 +6249,16 @@
       "date": "2026-12-23",
       "thread": "1a2a3ae116b6dd93",
       "note": "Mail metni boş; ekler: Dijital VD gelen evrak kaydı, e-vergi levhası, 2 ekran görüntüsü (biri Mayıs 2026 GVK mük. 20/B istisna belgesi maili). Muhtemelen çıktı alınacak, ne istendiği yazmıyor"
+    },
+    {
+      "subject": "Ödemeler hk",
+      "from": "Ersun Oruc <ersunoruc@cpaturk.com.tr>",
+      "date": "2026-12-24T13:30:39.000Z",
+      "thread": "1a2a83f471436573",
+      "note": "Bilinmeyen gönderen, onay gerekir"
     }
   ],
   "asistan_seen": [
-    "1a237632078f2538",
     "1a2379a683e0ba35",
     "1a23a4b879931cc3",
     "1a23a4b922d25704",
@@ -6551,7 +6557,8 @@
     "1a2a79f442448df2",
     "1a2a7a41d0a9e1bb",
     "1a2a834f973b3b91",
-    "1a2a83b8807a0822"
+    "1a2a83b8807a0822",
+    "1a2a83f471436573"
   ],
   "feed_order": [
     "qt5dom",
