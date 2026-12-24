@@ -3071,7 +3071,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-23 17:30",
+      "updated": "2026-12-24 09:09",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3539,6 +3539,21 @@
           "mail_thread": "1a2a34ef702ba754",
           "urgency": "gray",
           "text": "Expocomer 2027 Milli Katılım Organizasyonu (HİB yazısı 38498141, 23.12.2026): ekteki yazıyı oku, katılım başvuru süresini ve koşullarını teyit et.",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "",
+          "party": "HİB Genel Sekreterliği",
+          "amount": "",
+          "due": "25 Ara 14:00",
+          "uid": "vus26b",
+          "source": "mail-gelen",
+          "origin": "E-posta (24 Ara 08:57): Hizmet İhracatçıları Birliği Genel Sekre · Türkiye-Kongo Demokratik Cumhuriyeti KEK II. Dönem To",
+          "wamid": "1a2a6aa7e5514101",
+          "mail_thread": "1a2a6aa7e5514101",
+          "due_date": "2026-12-25",
+          "text": "Türkiye-KDC KEK II. Dönem Toplantısı (27-28 Oca 2027, Kinşasa) için görüş ve talepleri kurumsaliletisim@hib.org.tr adresine iletilecek; ekte KEK I tutanağı var.",
           "owner": ""
         }
       ],
@@ -6135,7 +6150,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 08:45",
+  "updated": "2026-12-24 09:09",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6160,7 +6175,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2356dc69374536",
     "1a23574d26227d16",
     "1a235d29cbc2d854",
     "1a235de35e4ac8e6",
@@ -6459,7 +6473,8 @@
     "1a2a684a21aa65e9",
     "1a2a684b0bad65f2",
     "1a2a694fbd78991c",
-    "1a2a6950b5819c74"
+    "1a2a6950b5819c74",
+    "1a2a6aa7e5514101"
   ],
   "feed_order": [
     "qt5dom",
