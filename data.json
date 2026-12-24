@@ -3071,7 +3071,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-24 16:20",
+      "updated": "2026-12-24 16:27",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3601,6 +3601,21 @@
           "imp": "high",
           "due_date": "2026-12-28",
           "text": "AB ve Litvanya ticaret konularında görüş/talepler (Litvanya ziyareti, Ocak 2027) kurumsaliletisim@hib.org.tr adresine e-posta ile gönderilecek. Ekteki görüş formu doldurulacak.",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "HİB",
+          "party": "HİB Genel Sekreterliği",
+          "amount": "",
+          "due": "30 Aralık 2026 mesai bitimi",
+          "uid": "03ex2b",
+          "source": "mail-gelen",
+          "origin": "E-posta (24 Ara 16:16): Hizmet İhracatçıları Birliği Genel Sekre · Türkiye-Irak JETCO III. Dönem Toplantısı",
+          "wamid": "1a2a83b8807a0822",
+          "mail_thread": "1a2a83b8807a0822",
+          "due_date": "2026-12-30",
+          "text": "Türkiye-Irak JETCO III. Dönem Toplantısı (Ocak 2027, İstanbul) için sorun/talep ve değerlendirmelerini kurumsaliletisim@hib.org.tr adresine e-posta ile gönder (ekte Sorun Bildirim Formu).",
           "owner": ""
         }
       ],
@@ -6212,7 +6227,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 16:20",
+  "updated": "2026-12-24 16:27",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6237,7 +6252,6 @@
     }
   ],
   "asistan_seen": [
-    "1a237090ec018a01",
     "1a237632078f2538",
     "1a2379a683e0ba35",
     "1a23a4b879931cc3",
@@ -6536,7 +6550,8 @@
     "1a2a6ce99c240f06",
     "1a2a79f442448df2",
     "1a2a7a41d0a9e1bb",
-    "1a2a834f973b3b91"
+    "1a2a834f973b3b91",
+    "1a2a83b8807a0822"
   ],
   "feed_order": [
     "qt5dom",
