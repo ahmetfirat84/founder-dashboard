@@ -1317,7 +1317,7 @@
       "amount_try": 7003.7,
       "urgency": "gray",
       "title": "Turkcell İletişim Hizmetleri A.Ş.",
-      "note": "Turkcell e-faturası (Paraşüt bildirimi, 27 Kas): temel ₺7.003,70, KDV ve vade fatura detayında. Ödeme öncesi r48 ile çakışmadığını kontrol et."
+      "note": "Turkcell e-faturası (Paraşüt bildirimi, 27 Kas): temel ₺7.003,70, KDV ve vade fatura detayında. Ödeme öncesi r48 ile çakışmadığını kontrol et. YENİ MAİL 25.12 17:36 (25 Ara 17:36 · Turkcell · Turkcell Fatura Bilgilendirme): 25 Ara e-posta: Yeniben Elektronik Turkcell faturaları ₺4.880,30, son ödeme 06.01.2027."
     },
     {
       "action_type": "Ödeme",
@@ -6262,7 +6262,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25 17:30",
+  "updated": "2026-12-25 17:36",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6294,7 +6294,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23b6b67810ef39",
     "1a23b75ef52cd81a",
     "1a23bc2df3e21dc6",
     "1a23c049edb80f9d",
@@ -6593,7 +6592,8 @@
     "1a2accfa9bbddcaf",
     "1a2acfb956571533",
     "1a2ad4424e678792",
-    "1a2ad9bad94aa90f"
+    "1a2ad9bad94aa90f",
+    "1a2ada1ad743f411"
   ],
   "feed_order": [
     "qt5dom",
