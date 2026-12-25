@@ -1784,7 +1784,7 @@
       "imp": "low",
       "urgency": "gray",
       "title": "ManoByte",
-      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli. YENİ MAİL 25.12 05:58 (25 Ara 05:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25 Ara VakıfBank bildirimi: APPOBYTE (US) için ••3399 kartında $9,99 işlemi limit yetersizliğinden reddedildi; olası aynı abonelik."
+      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli. YENİ MAİL 25.12 05:58 (25 Ara 05:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25 Ara VakıfBank bildirimi: APPOBYTE (US) için ••3399 kartında $9,99 işlemi limit yetersizliğinden reddedildi; olası aynı abonelik. YENİ MAİL 25.12 05:58 (25 Ara 05:57 · ManoByte · $9.99 payment to ManoByte was unsuccessful again): 25 Ara'da ödeme tekrar denendi, VakıfBank ••3399 kartından yine başarısız; ödeme yönteminin güncellenmesi gerekiyor."
     },
     {
       "action_type": "Ödeme",
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23a4d21401ab0c",
     "1a23a4d2d109ea24",
     "1a23a69d2fdd28d9",
     "1a23a6ba98a8bd00",
@@ -6573,7 +6572,8 @@
     "1a2a83f471436573",
     "1a2a85590782ecc5",
     "1a2a8c4bb40c3291",
-    "1a2ab2274d34b07d"
+    "1a2ab2274d34b07d",
+    "1a2ab2207214da2b"
   ],
   "feed_order": [
     "qt5dom",
