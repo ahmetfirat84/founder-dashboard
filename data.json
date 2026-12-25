@@ -2727,6 +2727,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satış çıkışı (Mobil DÖVİZ SATIŞ) Paraşüt'e aktarıldı ama eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-25 08:20"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-24 no LT2VPE3D-0014 → https://drive.google.com/file/d/1tZjSU7h3FpHiELeqX8ob_GJJSqw0FlL1/view?usp=drivesdk",
           "at": "2026-12-24 16:55"
         },
@@ -2841,10 +2845,6 @@
         {
           "text": "Paraşüt bildirimi (8 Ara 2026): Garanti hesabından 4,19 TL banka kesintisi ve 130 TL Cep Şube havalesi (Ahmet Faruk Fırat) Paraşüt'e aktarıldı; 2 işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (9 Ara 08:00): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-09 08:01"
-        },
-        {
-          "text": "Paraşüt bildirimi (8 Ara): Garanti hesabında 2 işlem eşleşmemiş. ₺4,19 banka kesintisi ve ₺130 CEP ŞUBE transferi (Ahmet Faruk Fırat). Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (9 Ara 08:00): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-09 08:00"
         }
       ],
       "drawer": [
@@ -6242,7 +6242,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25 07:17",
+  "updated": "2026-12-25 08:20",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23a6ba98a8bd00",
     "1a23a8de27c6dd69",
     "1a23aa44dfa6d43a",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
@@ -6573,7 +6572,8 @@
     "1a2ab2274d34b07d",
     "1a2ab2207214da2b",
     "1a2ab6632cbcbbc7",
-    "1a2ab6aed5291216"
+    "1a2ab6aed5291216",
+    "1a2aba3e34036273"
   ],
   "feed_order": [
     "qt5dom",
