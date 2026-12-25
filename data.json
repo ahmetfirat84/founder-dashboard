@@ -2727,6 +2727,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt 24 Aralık banka bildirimi: 3 işlem eşleşmemiş (₺9.120 CEP ŞUBE çıkış, ₺7.868,67 döviz satışı girişi, ₺8,38 kesinti); Paraşüt'te eşleştirilmeli. (kaynak: E-posta (25 Ara 08:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-25 08:41"
+        },
+        {
           "text": "Paraşüt banka bildirimi (24 Ara, Garanti 73-6292565): -₺9.120 çıkış (CEP ŞUBE), +₺7.868,67 döviz satış girişi (EUR 53,895), -₺8,38 kesinti. 3 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (25 Ara 08:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:41"
         },
@@ -2841,10 +2845,6 @@
         {
           "text": "İstanbul Cerrahi (Ebru Yıldız): 10.10.2026 tarihli hasta enjeksiyon ücreti ₺693,10 için ödeme talebi; Nurcan Hanım daha önce bilgi vermişti. (kaynak: E-posta (10 Ara 14:22): Ebru Yıldız · New Me  bakiye hkk.)",
           "at": "2026-12-10 14:22"
-        },
-        {
-          "text": "İş Bankası kredi kartı: gecikmedeki borç 60 aya kadar yapılandırılabilir (İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma veya 0 850 724 04 04); yasal takip riski için yapılandırma değerlendirilmeli. (kaynak: E-posta (10 Ara 11:54): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
-          "at": "2026-12-10 11:55"
         }
       ],
       "drawer": [
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
     "1a23b06676c6122a",
     "1a23b1a7bf29a7a6",
     "1a23b29d04737fba",
@@ -6573,7 +6572,8 @@
     "1a2ab6aed5291216",
     "1a2aba3e34036273",
     "1a2aba3f196b1b43",
-    "1a2abb7d537ecd7b"
+    "1a2abb7d537ecd7b",
+    "1a2abb7e397211e3"
   ],
   "feed_order": [
     "qt5dom",
