@@ -2727,6 +2727,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka bildirimi (24 Ara, Garanti 73-6292565): -₺9.120 çıkış (CEP ŞUBE), +₺7.868,67 döviz satış girişi (EUR 53,895), -₺8,38 kesinti. 3 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (25 Ara 08:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-25 08:41"
+        },
+        {
           "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satışı (mobil, 53,895 kurla) Paraşüt'e aktarıldı ancak eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:20"
         },
@@ -2841,10 +2845,6 @@
         {
           "text": "İş Bankası kredi kartı: gecikmedeki borç 60 aya kadar yapılandırılabilir (İşCep-Kartlar-Kredi Kartı Borcu Yapılandırma veya 0 850 724 04 04); yasal takip riski için yapılandırma değerlendirilmeli. (kaynak: E-posta (10 Ara 11:54): Turkiye Is Bankasi A.S · Kredi Kartı Ödeme Planınız Hazı)",
           "at": "2026-12-10 11:55"
-        },
-        {
-          "text": "Paraşüt API kimlik doğrulama değişikliği: mevcut API istemcileri için DevHub'dan başvuru 10 Aralık 2026 son gün; yapılmazsa bağlantılar 31 Aralık'a kadar kapatılır. Kendi hesabı için DevHub > API Başvuru > Paraşüt Kullanıcısıyım adımı, ticari kullanım için İş Ortağı başvurusu. (kaynak: E-posta (9 Ara 17:23): Paraşüt · [ÖNEMLİ HATIRLATMA] Paraşüt API Kimlik Doğrulam)",
-          "at": "2026-12-09 17:23"
         }
       ],
       "drawer": [
@@ -6242,7 +6242,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25 08:20",
+  "updated": "2026-12-25 08:41",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23aa44dfa6d43a",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
     "1a23b06676c6122a",
     "1a23b1a7bf29a7a6",
@@ -6573,7 +6572,8 @@
     "1a2ab6632cbcbbc7",
     "1a2ab6aed5291216",
     "1a2aba3e34036273",
-    "1a2aba3f196b1b43"
+    "1a2aba3f196b1b43",
+    "1a2abb7d537ecd7b"
   ],
   "feed_order": [
     "qt5dom",
