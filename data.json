@@ -3653,6 +3653,10 @@
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
       "notes": [
         {
+          "text": "HİB Londra Sağlık Turizmi Fuarı üye duyurusu (25.12.2026, 38498141 sayılı yazı, ekte). Katılım ve son tarih detayı ekteki yazıda; teyit edilmeli. (kaynak: E-posta (25 Ara 17:28): Hizmet İhracatçıları Birliği Genel Sekre · Londra Sağlık)",
+          "at": "2026-12-25 17:30"
+        },
+        {
           "text": "HİB yazısı (23.12.2026, sayı 38498141-TİM.HİB.GSK.Kİ.2026/441-11134): Suriye'deki UNDP ihale ilanlarına Türk firmalarının katılımı, bilgilendirme amaçlı; ekteki yazıyı incele. (kaynak: E-posta (23 Ara 17:23): Hizmet İhracatçıları Birliği Genel Sekre · Suriyedeki UN)",
           "at": "2026-12-23 17:32"
         },
@@ -6258,7 +6262,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25 15:54",
+  "updated": "2026-12-25 17:30",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6290,7 +6294,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23b5b48d3e94bb",
     "1a23b6b67810ef39",
     "1a23b75ef52cd81a",
     "1a23bc2df3e21dc6",
@@ -6589,7 +6592,8 @@
     "1a2ac5cf3be73a32",
     "1a2accfa9bbddcaf",
     "1a2acfb956571533",
-    "1a2ad4424e678792"
+    "1a2ad4424e678792",
+    "1a2ad9bad94aa90f"
   ],
   "feed_order": [
     "qt5dom",
