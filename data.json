@@ -2727,6 +2727,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (24 Ara çıkışları): İş Bankası kart borç ödemesi ₺4.805,18 ve İstanbul Ticaret Odası ₺18.890,93 Paraşüt'e aktarıldı; 2 işlem eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 09:48): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-25 09:49"
+        },
+        {
           "text": "Paraşüt bildirimi (24 Aralık banka çıkışları): İşCep kredi kartı borç ödemesi ₺4.805,18 ve İstanbul Ticaret Odası ₺18.890,93. İki işlem Paraşüt'te eşleştirilmemiş, kasa ve bankalar ekranından eşleştirilmeli. (kaynak: E-posta (25 Ara 09:48): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 09:49"
         },
@@ -2841,10 +2845,6 @@
         {
           "text": "Doğuş Spor e-faturası ₺14.437,50 (12.12): ablanın şahsi gideri, KDV için şirkete kesiliyor; ücretini kendisi öder, şirket borcu değil, Paraşüt'te şahsi/şirket dışı gider olarak izlenecek. (kaynak: E-posta (12 Ara 17:38): Paraşüt · Yeni bir e-Faturanız var)",
           "at": "2026-12-12 17:38"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Turkcell Satış A.Ş. 2026-12-11 no SCI2026000050649 ₺8 → https://drive.google.com/file/d/1chmZZs3emhrH8J7IN4gYkoS50YgILaqY/view?usp=drivesdk",
-          "at": "2026-12-11 01:02"
         }
       ],
       "drawer": [
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23b1a7bf29a7a6",
     "1a23b29d04737fba",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E0NkE4RkU2ODREMjYxQ0EyOEIA",
     "1a23b3b8aa45b9b2",
@@ -6573,7 +6572,8 @@
     "1a2aba3f196b1b43",
     "1a2abb7d537ecd7b",
     "1a2abb7e397211e3",
-    "1a2abf5b2a42f825"
+    "1a2abf5b2a42f825",
+    "1a2abf5bebe28200"
   ],
   "feed_order": [
     "qt5dom",
