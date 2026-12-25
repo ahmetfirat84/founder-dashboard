@@ -2727,6 +2727,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Uber Eats Trendyol Go e-arşiv faturası (sipariş 11981252421, 25.12.2026): teslimat/hizmet bedeli faturası e-posta linkinde; ürün faturası ayrıca iş ortağından gelecek. Kişisel yemek siparişi ise şirket dışı gider olarak değerlendir. (kaynak: E-posta (25 Ara 21:27): Uber Eats Trendyol Go · Uber Eats Trendyol Go E-Arşiv Fa)",
+          "at": "2026-12-25 21:28"
+        },
+        {
           "text": "📎 belge arşivlendi: Anthropic 2026-12-25 no 2392-7781-3132 → https://drive.google.com/file/d/1UbR-4JOKYaqyv4VUHddMuWRphDc0gQ59/view?usp=drivesdk",
           "at": "2026-12-25 17:41"
         },
@@ -2841,10 +2845,6 @@
         {
           "text": "Paraşüt banka bildirimi (16 Ara): 15 Ara Garanti hesabından MK Hastane'ye ₺693,10 ödeme (Nate enjeksiyon), ₺4,19 kesinti, ₺705 giriş (AHMET FARUK FIR) ve 2 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (16 Ara 08:27): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-16 08:28"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: MK Hastane İşletmeleri (İstanbul Cerrahi) 2026-12-10 no MKY2026000000863 ₺693 → https://drive.google.com/file/d/12qwLN3LtmG-Ws0V5jE7jqjef4sqePYPY/view?usp=drivesdk",
-          "at": "2026-12-15 10:01"
         }
       ],
       "drawer": [
@@ -6262,7 +6262,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25 17:41",
+  "updated": "2026-12-25 21:28",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6294,7 +6294,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23bc2df3e21dc6",
     "1a23c049edb80f9d",
     "1a23c0e4ccbaf8f3",
     "1a23c575dce49776",
@@ -6593,7 +6592,8 @@
     "1a2ad4424e678792",
     "1a2ad9bad94aa90f",
     "1a2ada1ad743f411",
-    "1a2ada60d7d526d9"
+    "1a2ada60d7d526d9",
+    "1a2ae754ef2483d7"
   ],
   "feed_order": [
     "qt5dom",
