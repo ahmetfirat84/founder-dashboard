@@ -3600,7 +3600,8 @@
           "imp": "high",
           "urgency": "gray",
           "text": "HİB duyurusu (24.12): Hususi damgalı pasaport başvuruları 29.07.2026'dan beri DYS üzerinden yürüyor; onaylanan başvurular firma adresine göre ilgili bölge müdürlüğüne gönderiliyor ve onay o bölge müdürlüğünce yapılıyor. DYS'de kayıtlı firma künye ve adres bilgilerinin güncelliği kontrol edilmeli.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 25.12 14:35 (25 Ara 14:30 · Hizmet İhracatçıları Birliği Genel Sekre · Hususi Damgalı Pasaport Başvurus): 25.12 HİB e-postası: 2026 pasaport kontenjanı başvuruları 31.12.2026 mesai bitimine kadar DYS'den yapılmalı; 2026 kontenjan hakları 31.03.2027'ye kadar kullanılmalı; 2027 başvuruları 2026 KV beyannamesinden sonra alınacak."
         },
         {
           "action_type": "Yanıt",
@@ -6257,7 +6258,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25 13:47",
+  "updated": "2026-12-25 14:35",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6289,7 +6290,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23b3b8aa45b9b2",
     "1a23b5b4b95b7a6f",
     "1a23b5b48d3e94bb",
     "1a23b6b67810ef39",
@@ -6588,7 +6588,8 @@
     "1a2abf5b2a42f825",
     "1a2abf5bebe28200",
     "1a2ac5cf3be73a32",
-    "1a2accfa9bbddcaf"
+    "1a2accfa9bbddcaf",
+    "1a2acfb956571533"
   ],
   "feed_order": [
     "qt5dom",
