@@ -1784,7 +1784,7 @@
       "imp": "low",
       "urgency": "gray",
       "title": "ManoByte",
-      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli."
+      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli. YENİ MAİL 25.12 05:58 (25 Ara 05:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25 Ara VakıfBank bildirimi: APPOBYTE (US) için ••3399 kartında $9,99 işlemi limit yetersizliğinden reddedildi; olası aynı abonelik."
     },
     {
       "action_type": "Ödeme",
@@ -6242,7 +6242,7 @@
       ]
     }
   ],
-  "updated": "2026-12-24 18:57",
+  "updated": "2026-12-25 05:58",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23a4b922d25704",
     "1a23a4d21401ab0c",
     "1a23a4d2d109ea24",
     "1a23a69d2fdd28d9",
@@ -6573,7 +6572,8 @@
     "1a2a83b8807a0822",
     "1a2a83f471436573",
     "1a2a85590782ecc5",
-    "1a2a8c4bb40c3291"
+    "1a2a8c4bb40c3291",
+    "1a2ab2274d34b07d"
   ],
   "feed_order": [
     "qt5dom",
