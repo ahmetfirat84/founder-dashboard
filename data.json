@@ -2727,6 +2727,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satışı (mobil, 53,895 kurla) Paraşüt'e aktarıldı ancak eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-25 08:20"
+        },
+        {
           "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satış çıkışı (Mobil DÖVİZ SATIŞ) Paraşüt'e aktarıldı ama eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:20"
         },
@@ -2841,10 +2845,6 @@
         {
           "text": "Paraşüt API kimlik doğrulama değişikliği: mevcut API istemcileri için DevHub'dan başvuru 10 Aralık 2026 son gün; yapılmazsa bağlantılar 31 Aralık'a kadar kapatılır. Kendi hesabı için DevHub > API Başvuru > Paraşüt Kullanıcısıyım adımı, ticari kullanım için İş Ortağı başvurusu. (kaynak: E-posta (9 Ara 17:23): Paraşüt · [ÖNEMLİ HATIRLATMA] Paraşüt API Kimlik Doğrulam)",
           "at": "2026-12-09 17:23"
-        },
-        {
-          "text": "Paraşüt bildirimi (8 Ara 2026): Garanti hesabından 4,19 TL banka kesintisi ve 130 TL Cep Şube havalesi (Ahmet Faruk Fırat) Paraşüt'e aktarıldı; 2 işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (9 Ara 08:00): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-09 08:01"
         }
       ],
       "drawer": [
@@ -6274,7 +6274,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23a8de27c6dd69",
     "1a23aa44dfa6d43a",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEE1OUJDODUzQkYxQjdFM0Q1NEYA",
     "1a23b06676c6122a",
@@ -6573,7 +6572,8 @@
     "1a2ab2207214da2b",
     "1a2ab6632cbcbbc7",
     "1a2ab6aed5291216",
-    "1a2aba3e34036273"
+    "1a2aba3e34036273",
+    "1a2aba3f196b1b43"
   ],
   "feed_order": [
     "qt5dom",
