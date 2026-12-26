@@ -2757,6 +2757,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt banka bildirimi (25 Ara, Garanti 73-6292565): Orya Hotel'e ₺50.000 çıkış (CEP ŞUBE, otel konaklama), Ahmet Faruk Fırat'a ₺50.000 çıkış, Nate kalan bakiye FAST ₺50.000, Yeniben Elektronik'e hesaplar arası ₺301.838,35 transfer; ayrıca 2 adet ₺8,38 ve ₺16,76 kesinti. 6 işlem Paraşüt'te eşleşmem (kaynak: E-posta (26 Ara 09:49): Paraşüt · 7 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-26 09:50"
+        },
+        {
           "text": "Paraşüt: 25 Aralık'ta İş Bankası işlemleri aktarıldı (döviz satış virmanı ₺301.922,10, hesaplar arası virman -₺301.838,35, EFT ücreti -₺83,75). 2 eşleşmemiş işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-26 09:41"
         },
@@ -2871,10 +2875,6 @@
         {
           "text": "Findeks uyarı hizmeti: kaydettiğiniz koşullardan biri gerçekleşti (17 Ara). Detay için Findeks hesabına giriş gerekiyor. (kaynak: E-posta (17 Ara 09:33): Findeks · Uyarı'dan Bildiriminiz Var!)",
           "at": "2026-12-17 09:33"
-        },
-        {
-          "text": "Paraşüt bildirimi (16 Ara): Garanti hesabına iyzi üzerinden 96 € müşteri tahsilatı (YENİBEN EL) geldi, Paraşüt'e aktarıldı; eşleşmemiş işlem yok. (kaynak: E-posta (17 Ara 08:44): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-17 08:44"
         }
       ],
       "drawer": [
@@ -6372,7 +6372,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23e4614ba4f170",
     "1a23f7fbc8387bb1",
     "1a23f7fc82943c8c",
     "1a23f8200860c14e",
@@ -6671,7 +6670,8 @@
     "1a2b098ef4ed7933",
     "1a2b11507f8d2145",
     "1a2b1151462dad64",
-    "1a2b11ce0597d77c"
+    "1a2b11ce0597d77c",
+    "1a2b11ced4ad440d"
   ],
   "feed_order": [
     "qt5dom",
