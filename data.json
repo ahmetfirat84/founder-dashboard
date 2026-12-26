@@ -1834,6 +1834,23 @@
       "urgency": "gray",
       "title": "Turkcell İletişim Hizmetleri A.Ş.",
       "note": "Turkcell e-faturası (Paraşüt bildirimi, 26 Ara): temel ₺4.374,60, KDV ve vade fatura detayında. Paraşüt'te kabul/red ve ödeme planı kontrol edilecek."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Fatura",
+      "party": "Turkcell İletişim Hizmetleri A.Ş.",
+      "amount": "₺505,70 (temel, KDV hariç)",
+      "due": "Vade belirsiz, e-fatura detayında",
+      "uid": "wkr4ir",
+      "source": "mail-gelen",
+      "origin": "E-posta (26 Ara 21:35): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a2b3a2a3fc2deab",
+      "mail_thread": "1a2b3a2a1647ab32",
+      "imp": "low",
+      "amount_try": 505.7,
+      "urgency": "gray",
+      "title": "Turkcell İletişim Hizmetleri A.Ş.",
+      "note": "Turkcell e-faturası (Paraşüt bildirimi, 26 Ara): temel ₺505,70, KDV ve vade fatura detayında."
     }
   ],
   "departments": [
@@ -6388,7 +6405,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23f7fc82943c8c",
     "1a23f8200860c14e",
     "1a23f820d6efbc84",
     "1a23f85189e53fb8",
@@ -6687,7 +6703,8 @@
     "1a2b1151462dad64",
     "1a2b11ce0597d77c",
     "1a2b11ced4ad440d",
-    "1a2b3a2a1647ab32"
+    "1a2b3a2a1647ab32",
+    "1a2b3a2a3fc2deab"
   ],
   "feed_order": [
     "qt5dom",
