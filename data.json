@@ -1,33 +1,12 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
     "Bugün kapanış tarihli dealleri (Hamza B. €4.980, Briahn T. €2.646) ve \"ulaşılmaya çalışıldı\" leadlerini netleştir",
     "HealthTürkiye yenileme ücretini ve CPA Türk 2025 kurumlar vergisi beyannamesini kontrol et"
   ],
-  "meetings": [
-    {
-      "time": "11:40",
-      "title": "Medicana Zincirlikuyu Üroloji muayene (Prof. Dr. Ramazan Altıntaş) @ Özel Medicana Zincirlikuyu Hastanesi",
-      "note": "Randevu No 2018724 · 12:40'a kadar, Daily ile çakışıyor"
-    },
-    {
-      "time": "12:30",
-      "title": "& New Me_Daily",
-      "note": "Selin, Hülya, Cemre · Google Meet"
-    },
-    {
-      "time": "14:00",
-      "title": "Ahmet <> Hülya 1:1",
-      "note": "Hülya · Google Meet"
-    },
-    {
-      "time": "17:00",
-      "title": "Ahmet <> Selin 1:1",
-      "note": "Selin · Google Meet"
-    }
-  ],
+  "meetings": [],
   "cash_alerts": [
     {
       "title": "Fulya Ada Eczanesi ilaç faturaları",
@@ -809,7 +788,7 @@
       "amount_try": 2508,
       "urgency": "gray",
       "title": "Allianz Sigorta",
-      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi. YENİ MAİL 25.12 07:12 (25 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25.12 VakıfBank bildirimi: ₺4.430,97 Allianz işlemi için de ••3399 kartında limit yetersiz."
+      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi. YENİ MAİL 25.12 07:12 (25 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25.12 VakıfBank bildirimi: ₺4.430,97 Allianz işlemi için de ••3399 kartında limit yetersiz. 25.12: VakıfBank ••3399'da ₺4.430,97 Allianz çekimi limit yetersizliğinden reddedildi; 26.12'de 24.12 vadesi için tahsilat makbuzu geldi (tutar yok, teyit et)."
     },
     {
       "action_type": "Ödeme",
@@ -1752,7 +1731,10 @@
       "mail_thread": "1a28a097e3e4fcdd",
       "urgency": "gray",
       "title": "Unıq Eczane",
-      "note": "Unıq Eczane'den gelen e-fatura (temel ₺2.840,21): Paraşüt'te kontrol edip kabul veya red et, KDV dahil toplamı teyit et."
+      "note": "Unıq Eczane'den gelen e-fatura (temel ₺2.840,21): Paraşüt'te kontrol edip kabul veya red et, KDV dahil toplamı teyit et.",
+      "done": true,
+      "doneAt": "2026-12-26 08:45",
+      "proof": "8 günlük e-fatura kabul/red süresi geçti (bildirim 18.12); ödeme kanıtı değil"
     },
     {
       "action_type": "Ödeme",
@@ -1816,6 +1798,26 @@
       "urgency": "gray",
       "title": "Natro",
       "note": "Natro eski PHP ek bedeli: 1 Oca 2027 sonrası yenilemede paket tutarına %7 (PHP 8.2) ile %20 (5.x) arası ek ücret. Önlem: PHP'yi 8.3/8.4/8.5'e yükselt."
+    },
+    {
+      "title": "CPA Türk kalan bakiye",
+      "action_type": "Ödeme",
+      "category": "Muhasebe",
+      "party": "CPA Türk",
+      "amount": "₺173.150",
+      "due": "Yıl sonu (31 Ara)",
+      "due_date": "2026-12-31",
+      "note": "Ersun 24.12: genel kurul ticaret odasına verildi; bakiye ₺173.150. Borç planındaki ₺46.450 taksitleri (15 Kas, 15 Ara) bu tutarın içinde, ayrıca toplanmamalı."
+    },
+    {
+      "title": "Turkcell (Yeniben) faturaları, Ocak vadeli",
+      "action_type": "Ödeme",
+      "category": "Fatura",
+      "party": "Turkcell İletişim Hizmetleri A.Ş.",
+      "amount": "₺4.880,30",
+      "due": "6 Oca 2027",
+      "due_date": "2027-01-06",
+      "note": "Turkcell 25.12 bilgilendirmesi, hat detayı ekteki CSV'de."
     }
   ],
   "departments": [
@@ -1824,7 +1826,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-22 13:11",
+      "updated": "2026-12-26 08:45",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2722,6 +2724,31 @@
           "due_date": "2026-12-29",
           "text": "Paraşüt DevHub'dan API başvurusunu tamamla (Paraşüt Kullanıcısıyım adımı); yapılmazsa mevcut API bağlantısı 31 Aralık'ta kapanır.",
           "owner": ""
+        },
+        {
+          "text": "CPA Türk kalan bakiye ₺173.150: yıl sonuna kadar kapat (Ersun; 2025 devir ₺90.000 + 2026 ücret ₺129.600 + genel kurul ₺23.000 - ödenen ₺69.450)",
+          "action_type": "Ödeme",
+          "category": "Muhasebe",
+          "party": "CPA Türk (Ersun Oruç)",
+          "amount": "₺173.150",
+          "due": "Yıl sonu",
+          "due_date": "2026-12-31",
+          "id": "1a2a83f471436573",
+          "feed": false,
+          "owner": "",
+          "source": "email"
+        },
+        {
+          "text": "İş Bankası döviz satışı (€5.566) ve virman talimatı 25.12'de gönderildi; banka yanıtı mailde yok, gerçekleştiğini kontrol et",
+          "action_type": "Yanıt",
+          "category": "Banka",
+          "party": "İş Bankası",
+          "amount": "€5.566",
+          "due": "",
+          "urgency": "gray",
+          "id": "1a2ac14c4d6be5f7",
+          "owner": "",
+          "source": "email"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -4214,7 +4241,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-24 07:08",
+      "updated": "2026-12-26 08:45",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -4588,6 +4615,18 @@
           "owner": "",
           "source": "email",
           "id": "1a2a1b3a78f9886d"
+        },
+        {
+          "text": "Berxwedan Bayram (Rhinoplasty, Dr. Ayberk Akçay): WhatsApp'tan tek seferlik Google yorum ricası gönder",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "Berxwedan Bayram",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "id": "1a2ac0033d275c17",
+          "owner": "",
+          "source": "email"
         }
       ],
       "summary": "Sam Hawke NZ$5.240 (21 Ara) ve Lusia NZ$4.890 (4 Ocak) tahsil edilecek; Berxwedan ve Vanessa işleri açık",
@@ -4884,7 +4923,7 @@
       "name": "ECEM",
       "area": "Operasyon & HR",
       "status": "red",
-      "updated": "2026-12-24 13:41",
+      "updated": "2026-12-26 08:45",
       "items": [
         {
           "text": "Payten e-ticaret sanal POS başvurusu (OP-432968) yazışması: son yanıt Payten'den, cevap bekliyor",
@@ -5012,6 +5051,18 @@
           "urgency": "gray",
           "text": "Hülya Alkan yıllık izin talebi (28 Aralık 2026, 1 gün, dönüş 29 Aralık 09:00) Kolay İK'da onay bekliyor.",
           "owner": ""
+        },
+        {
+          "text": "Jealana ilk toplu ödemesi (€36 çamaşır + €24 glikoz testi): çamaşır siparişinin iletildiğini, deal/invoice/Paraşüt kaydını kontrol et",
+          "action_type": "Belge",
+          "category": "Operasyon",
+          "party": "Jealana Heather-Lotomau",
+          "amount": "€60",
+          "due": "",
+          "urgency": "orange",
+          "id": "1a2aded4bfbe2976",
+          "owner": "",
+          "source": "email"
         }
       ],
       "summary": "Saf Sağlık tanıştırması yanıt bekliyor; eski izin onayları açık",
@@ -5500,7 +5551,7 @@
       "area": "İdari & Ofis",
       "status": "red",
       "summary": "Netlify ödendi; Google Workspace ve Turkcell ödemeleri açık",
-      "updated": "2026-12-23 12:29",
+      "updated": "2026-12-26 08:45",
       "items": [
         {
           "uid": "vlmdj8",
@@ -5762,6 +5813,30 @@
           "due_date": "2026-12-23",
           "text": "Make 'Gems alarm escalated mesajlar Cemre, Hülya, Selin e-posta' senaryosu 3 ardışık hata nedeniyle durduruldu; senaryo düzeltilmeden çalışmayacak.",
           "owner": ""
+        },
+        {
+          "text": "Orya'dan 225 EUR yeni e-Fatura (25.12): Paraşüt'te 8 gün içinde kabul/red",
+          "action_type": "Belge",
+          "category": "e-Fatura",
+          "party": "Orya Otelcilik",
+          "amount": "€225",
+          "due": "8 gün içinde",
+          "due_date": "2027-01-02",
+          "id": "1a2ac5cf3be73a32",
+          "owner": "",
+          "source": "email"
+        },
+        {
+          "text": "Netlify aylık kredinin %75'i kullanıldı (ahmet-zdguy2u ekibi): kalan krediyi kontrol et",
+          "action_type": "Yanıt",
+          "category": "Abonelik",
+          "party": "Netlify",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "id": "1a2ad8fa8a5144f0",
+          "owner": "",
+          "source": "email"
         }
       ],
       "notes": [
@@ -6262,7 +6337,7 @@
       ]
     }
   ],
-  "updated": "2026-12-26 07:26",
+  "updated": "2026-12-26 08:45",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -11128,7 +11203,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-24",
+  "meetings_date": "2026-12-26",
   "directory": [
     {
       "id": "g5cmcp",
