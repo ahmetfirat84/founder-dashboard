@@ -2757,6 +2757,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 25 Aralık'ta İş Bankası işlemleri aktarıldı (döviz satış virmanı ₺301.922,10, hesaplar arası virman -₺301.838,35, EFT ücreti -₺83,75). 2 eşleşmemiş işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-26 09:41"
+        },
+        {
           "text": "Paraşüt 25.12 banka bildirimi: 301.922,10 TL virman girişi, 301.838,35 TL virman çıkışı, 83,75 TL EFT ücreti. Paraşüt'te 2 işlem eşleştirme bekliyor. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-26 09:41"
         },
@@ -2871,10 +2875,6 @@
         {
           "text": "Paraşüt bildirimi (16 Ara): Garanti hesabına iyzi üzerinden 96 € müşteri tahsilatı (YENİBEN EL) geldi, Paraşüt'e aktarıldı; eşleşmemiş işlem yok. (kaynak: E-posta (17 Ara 08:44): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-17 08:44"
-        },
-        {
-          "text": "iyzico toplu ödeme: Yeniben hesabına 16.12.2026'da 96 EUR yatırıldı (2 işlem × 48 EUR). Paraşüt'teki tahsilatlarla eşleştirilmeli. (kaynak: E-posta (16 Ara 11:25): iyzico · Toplu ödemeniz gerçekleştirildi)",
-          "at": "2026-12-16 11:26"
         }
       ],
       "drawer": [
@@ -6372,7 +6372,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23c575dce49776",
     "1a23c58250e1d2ac",
     "1a23e4614ba4f170",
     "1a23f7fbc8387bb1",
@@ -6671,7 +6670,8 @@
     "1a2ada60d7d526d9",
     "1a2ae754ef2483d7",
     "1a2b098ef4ed7933",
-    "1a2b11507f8d2145"
+    "1a2b11507f8d2145",
+    "1a2b1151462dad64"
   ],
   "feed_order": [
     "qt5dom",
