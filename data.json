@@ -2757,6 +2757,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt 25.12 banka bildirimi: 301.922,10 TL virman girişi, 301.838,35 TL virman çıkışı, 83,75 TL EFT ücreti. Paraşüt'te 2 işlem eşleştirme bekliyor. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-26 09:41"
+        },
+        {
           "text": "Uber Eats Trendyol Go e-arşiv faturası (sipariş 11981252421, 25.12.2026): teslimat/hizmet bedeli faturası e-posta linkinde; ürün faturası ayrıca iş ortağından gelecek. Kişisel yemek siparişi ise şirket dışı gider olarak değerlendir. (kaynak: E-posta (25 Ara 21:27): Uber Eats Trendyol Go · Uber Eats Trendyol Go E-Arşiv Fa)",
           "at": "2026-12-25 21:28"
         },
@@ -2871,10 +2875,6 @@
         {
           "text": "iyzico toplu ödeme: Yeniben hesabına 16.12.2026'da 96 EUR yatırıldı (2 işlem × 48 EUR). Paraşüt'teki tahsilatlarla eşleştirilmeli. (kaynak: E-posta (16 Ara 11:25): iyzico · Toplu ödemeniz gerçekleştirildi)",
           "at": "2026-12-16 11:26"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (16 Ara): 15 Ara Garanti hesabından MK Hastane'ye ₺693,10 ödeme (Nate enjeksiyon), ₺4,19 kesinti, ₺705 giriş (AHMET FARUK FIR) ve 2 eşleşmemiş işlem var; Paraşüt'te eşleştirilmeli. (kaynak: E-posta (16 Ara 08:27): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-16 08:28"
         }
       ],
       "drawer": [
@@ -6340,7 +6340,7 @@
       ]
     }
   ],
-  "updated": "2026-12-26 08:45",
+  "updated": "2026-12-26 09:41",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6372,7 +6372,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23c0e4ccbaf8f3",
     "1a23c575dce49776",
     "1a23c58250e1d2ac",
     "1a23e4614ba4f170",
@@ -6671,7 +6670,8 @@
     "1a2ada1ad743f411",
     "1a2ada60d7d526d9",
     "1a2ae754ef2483d7",
-    "1a2b098ef4ed7933"
+    "1a2b098ef4ed7933",
+    "1a2b11507f8d2145"
   ],
   "feed_order": [
     "qt5dom",
