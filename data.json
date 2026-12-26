@@ -2748,7 +2748,10 @@
           "urgency": "gray",
           "id": "1a2ac14c4d6be5f7",
           "owner": "",
-          "source": "email"
+          "source": "email",
+          "done": true,
+          "doneAt": "2026-12-26 08:50",
+          "proof": "Paraşüt banka hareketi 25.12: hesaplar arası virman ₺301.838,35"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
