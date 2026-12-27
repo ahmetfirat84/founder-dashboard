@@ -5102,7 +5102,8 @@
           "mail_thread": "1a2a7a41d0a9e1bb",
           "urgency": "gray",
           "text": "Hülya Alkan yıllık izin talebi (28 Aralık 2026, 1 gün, dönüş 29 Aralık 09:00) Kolay İK'da onay bekliyor.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 27.12 10:09 (27 Ara 10:08 · Kolay İK · Pending Time off Requests for Review): 27.12 Kolay İK hatırlatması: izin 28.12 09:00-18:00 aralığında, hâlâ onay bekliyor."
         },
         {
           "text": "Jealana ilk toplu ödemesi (€36 çamaşır + €24 glikoz testi): çamaşır siparişinin iletildiğini, deal/invoice/Paraşüt kaydını kontrol et",
@@ -6389,7 +6390,7 @@
       ]
     }
   ],
-  "updated": "2026-12-27 07:20",
+  "updated": "2026-12-27 10:09",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6421,7 +6422,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23f820d6efbc84",
     "1a23f85189e53fb8",
     "1a23f8523601b017",
     "1a2403da25f14646",
@@ -6720,7 +6720,8 @@
     "1a2b11ced4ad440d",
     "1a2b3a2a1647ab32",
     "1a2b3a2a3fc2deab",
-    "1a2b5b9e3703dbf3"
+    "1a2b5b9e3703dbf3",
+    "1a2b6548f72429d3"
   ],
   "feed_order": [
     "qt5dom",
