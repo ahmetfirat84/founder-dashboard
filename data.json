@@ -1867,6 +1867,23 @@
       "due_date": "2027-03-28",
       "title": "Natro",
       "note": "firatlarmobilya.com alan adı yenileme (Natro, müşteri 153532); 90 gün kaldı, yenileme bedeli mail'de yok."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "X (Twitter)",
+      "amount": "₺56,25",
+      "due": "ödeme başarısız",
+      "uid": "z3iksr",
+      "source": "mail-gelen",
+      "origin": "E-posta (27 Ara 14:54): X · ₺56.25 payment to X was unsuccessful",
+      "wamid": "1a2b75a4eb576efd",
+      "mail_thread": "1a2b75a4eb576efd",
+      "imp": "low",
+      "amount_try": 56.25,
+      "urgency": "gray",
+      "title": "X (Twitter)",
+      "note": "X aboneliği ₺56,25 çekilemedi: VakıfBank ••3399 kartı. Ödeme yöntemi güncellenmezse abonelik duracak."
     }
   ],
   "departments": [
@@ -6437,7 +6454,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2403da25f14646",
     "1a240d8d1a0b042e",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA=",
     "1a240ff9d860421b",
@@ -6736,7 +6752,8 @@
     "1a2b5b9e3703dbf3",
     "1a2b6548f72429d3",
     "1a2b65aba8a95e8b",
-    "1a2b75ad9b48aa0c"
+    "1a2b75ad9b48aa0c",
+    "1a2b75a4eb576efd"
   ],
   "feed_order": [
     "qt5dom",
