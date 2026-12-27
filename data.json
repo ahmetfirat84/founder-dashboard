@@ -937,7 +937,7 @@
       "amount_try": 1750,
       "urgency": "gray",
       "title": "VakıfBank ••3399 / Kanyon",
-      "note": "VakıfBank ••3399 kartında limit yetersiz: Kanyon'daki ₺1.750 işlemi çekilemedi. Limit artırımı yapılmalı veya ödeme başka yöntemle yapılmalı."
+      "note": "VakıfBank ••3399 kartında limit yetersiz: Kanyon'daki ₺1.750 işlemi çekilemedi. Limit artırımı yapılmalı veya ödeme başka yöntemle yapılmalı. YENİ MAİL 27.12 14:55 (27 Ara 14:55 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 27 Ara: X Corp (Paid Features) ₺56,25 işlemi de ••3399 kartında limit yetersizliğinden reddedildi."
     },
     {
       "action_type": "Ödeme",
@@ -6405,7 +6405,7 @@
       ]
     }
   ],
-  "updated": "2026-12-27 10:16",
+  "updated": "2026-12-27 14:55",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6437,7 +6437,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23f8523601b017",
     "1a2403da25f14646",
     "1a240d8d1a0b042e",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA=",
@@ -6736,7 +6735,8 @@
     "1a2b3a2a3fc2deab",
     "1a2b5b9e3703dbf3",
     "1a2b6548f72429d3",
-    "1a2b65aba8a95e8b"
+    "1a2b65aba8a95e8b",
+    "1a2b75ad9b48aa0c"
   ],
   "feed_order": [
     "qt5dom",
