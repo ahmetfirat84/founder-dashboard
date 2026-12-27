@@ -1875,7 +1875,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-26 08:45",
+      "updated": "2026-12-27 10:16",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2801,6 +2801,21 @@
           "done": true,
           "doneAt": "2026-12-26 08:50",
           "proof": "Paraşüt banka hareketi 25.12: hesaplar arası virman ₺301.838,35"
+        },
+        {
+          "action_type": "Belge",
+          "category": "Sigorta",
+          "party": "Kalpol (Ferhat Ağçakaya)",
+          "amount": "",
+          "due": "",
+          "uid": "qccp9a",
+          "source": "mail-gelen",
+          "origin": "E-posta (27 Ara 10:15): ferhat@kalpol.com.tr · RE: Poliçe iptali ve prim iadesi talebi – 10246025 (Shaun Mi",
+          "wamid": "1a2b65aba8a95e8b",
+          "mail_thread": "1a2b6349033fc287",
+          "urgency": "gray",
+          "text": "Shaun Miles poliçe 10246025 iptali: ameliyat iptal yazısının boşlukları doldurulup kaşe-imzalı Kalpol'a gönderilecek; prim iadesi takibi.",
+          "owner": ""
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -6390,7 +6405,7 @@
       ]
     }
   ],
-  "updated": "2026-12-27 10:09",
+  "updated": "2026-12-27 10:16",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6422,7 +6437,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23f85189e53fb8",
     "1a23f8523601b017",
     "1a2403da25f14646",
     "1a240d8d1a0b042e",
@@ -6721,7 +6735,8 @@
     "1a2b3a2a1647ab32",
     "1a2b3a2a3fc2deab",
     "1a2b5b9e3703dbf3",
-    "1a2b6548f72429d3"
+    "1a2b6548f72429d3",
+    "1a2b65aba8a95e8b"
   ],
   "feed_order": [
     "qt5dom",
