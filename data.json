@@ -1851,6 +1851,22 @@
       "urgency": "gray",
       "title": "Turkcell İletişim Hizmetleri A.Ş.",
       "note": "Turkcell e-faturası (Paraşüt bildirimi, 26 Ara): temel ₺505,70, KDV ve vade fatura detayında."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Alan adı",
+      "party": "Natro",
+      "amount": "",
+      "due": "28.03.2027 alan adı bitiş (firatlarmobilya.com)",
+      "uid": "57suur",
+      "source": "mail-gelen",
+      "origin": "E-posta (27 Ara 07:19): Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor. Hemen Yenileyin",
+      "wamid": "1a2b5b9e3703dbf3",
+      "mail_thread": "1a2b5b9e3703dbf3",
+      "imp": "low",
+      "due_date": "2027-03-28",
+      "title": "Natro",
+      "note": "firatlarmobilya.com alan adı yenileme (Natro, müşteri 153532); 90 gün kaldı, yenileme bedeli mail'de yok."
     }
   ],
   "departments": [
@@ -6373,7 +6389,7 @@
       ]
     }
   ],
-  "updated": "2026-12-26 21:35",
+  "updated": "2026-12-27 07:20",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6405,7 +6421,6 @@
     }
   ],
   "asistan_seen": [
-    "1a23f8200860c14e",
     "1a23f820d6efbc84",
     "1a23f85189e53fb8",
     "1a23f8523601b017",
@@ -6704,7 +6719,8 @@
     "1a2b11ce0597d77c",
     "1a2b11ced4ad440d",
     "1a2b3a2a1647ab32",
-    "1a2b3a2a3fc2deab"
+    "1a2b3a2a3fc2deab",
+    "1a2b5b9e3703dbf3"
   ],
   "feed_order": [
     "qt5dom",
