@@ -2872,7 +2872,9 @@
           "due": "",
           "urgency": "gray",
           "source": "email",
-          "id": "1a2b6349033fc287"
+          "id": "1a2b6349033fc287",
+          "uid": "ibh1ba",
+          "note": "YENİ MAİL 28.12 07:30 (28 Ara 07:30 · ferhat@kalpol.com.tr · RE: Poliçe iptali ve prim iadesi talebi – 10246025 (): 28.12: Ferhat Ağçakaya (Kalpol) iptal yazısının gönderildiğini bildirdi; prim iadesi takibi sürüyor."
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -6490,7 +6492,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 07:12",
+  "updated": "2026-12-28 07:30",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6522,7 +6524,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24103c05a98e79",
     "1a24127297da6d31",
     "1a241394bfa60978",
     "1a24150c8810bf80",
@@ -6821,7 +6822,8 @@
     "1a2b75a4eb576efd",
     "1a2ba2e020263274",
     "1a2ba583a6fa4226",
-    "1a2bad9492ba2c90"
+    "1a2bad9492ba2c90",
+    "1a2bae9a6ae6eef8"
   ],
   "feed_order": [
     "qt5dom",
