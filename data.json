@@ -1694,9 +1694,10 @@
       "amount": "₺80.253,59",
       "due": "En kısa sürede (22 Ara bildirimi)",
       "urgency": "orange",
-      "note": "Kanyon Finans 15.12 bakiye bildirimi. Açık Kanyon aidat/fatura satırlarını kapsıyor olabilir; toplama iki kez ekleme, Apsiyon'dan döküm kontrol et. 22.12'de aynı tutarla tekrar bildirildi.",
+      "note": "Kanyon Finans 15.12 bakiye bildirimi. Açık Kanyon aidat/fatura satırlarını kapsıyor olabilir; toplama iki kez ekleme, Apsiyon'dan döküm kontrol et. 22.12'de aynı tutarla tekrar bildirildi. YENİ MAİL 28.12 11:12 (28 Ara 11:11 · Kanyon Finans · Kanyon Finans - Bakiye Bilgilendirmesi): 28.12 otomatik bakiye bildirimi geldi: aynı tutar ₺80.253,59, 'en kısa sürede' ödeme istendi.",
       "source": "email",
-      "id": "1a279a3be2e19ccd"
+      "id": "1a279a3be2e19ccd",
+      "uid": "q69yie"
     },
     {
       "title": "HubSpot fatura 884860229 – kart reddedildi",
@@ -6492,7 +6493,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 10:06",
+  "updated": "2026-12-28 11:12",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6524,7 +6525,6 @@
     }
   ],
   "asistan_seen": [
-    "1a241394bfa60978",
     "1a24150c8810bf80",
     "1a2417b4e8feface",
     "1a242de4bb2f9df6",
@@ -6823,7 +6823,8 @@
     "1a2ba583a6fa4226",
     "1a2bad9492ba2c90",
     "1a2bae9a6ae6eef8",
-    "1a2bb77fa5b13d0a"
+    "1a2bb77fa5b13d0a",
+    "1a2bbb4874af52d4"
   ],
   "feed_order": [
     "qt5dom",
