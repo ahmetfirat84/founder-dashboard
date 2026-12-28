@@ -797,7 +797,7 @@
       "amount_try": 2508,
       "urgency": "gray",
       "title": "Allianz Sigorta",
-      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi. YENİ MAİL 25.12 07:12 (25 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25.12 VakıfBank bildirimi: ₺4.430,97 Allianz işlemi için de ••3399 kartında limit yetersiz. 25.12: VakıfBank ••3399'da ₺4.430,97 Allianz çekimi limit yetersizliğinden reddedildi; 26.12'de 24.12 vadesi için tahsilat makbuzu geldi (tutar yok, teyit et)."
+      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi. YENİ MAİL 25.12 07:12 (25 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25.12 VakıfBank bildirimi: ₺4.430,97 Allianz işlemi için de ••3399 kartında limit yetersiz. 25.12: VakıfBank ••3399'da ₺4.430,97 Allianz çekimi limit yetersizliğinden reddedildi; 26.12'de 24.12 vadesi için tahsilat makbuzu geldi (tutar yok, teyit et). YENİ MAİL 28.12 07:12 (28 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 VakıfBank mail: ••3399 kartında Allianz için ₺4.430,97 işlem limit yetersizliğiyle reddedildi."
     },
     {
       "action_type": "Ödeme",
@@ -6490,7 +6490,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 07:10",
+  "updated": "2026-12-28 07:12",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6522,7 +6522,6 @@
     }
   ],
   "asistan_seen": [
-    "1a240ff9d860421b",
     "1a24103c05a98e79",
     "1a24127297da6d31",
     "1a241394bfa60978",
@@ -6821,7 +6820,8 @@
     "1a2b75ad9b48aa0c",
     "1a2b75a4eb576efd",
     "1a2ba2e020263274",
-    "1a2ba583a6fa4226"
+    "1a2ba583a6fa4226",
+    "1a2bad9492ba2c90"
   ],
   "feed_order": [
     "qt5dom",
