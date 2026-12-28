@@ -1932,6 +1932,56 @@
       "due_date": "2026-12-30",
       "title": "IC Hospital",
       "note": "Nurcan Sarıbal mutabakat e-postası: 1011489 Shaun Miles ₺30.450 (obezite hazırlık, 22.12); 1011490 Jealana Heather-Lotomau ₺67.217,10 (25.12, €1.200 x 54,9365 kur). Mutabakat onayı sonrası faturalar kesilecek, bakiyenin çarşambaya kadar kapatılması istendi. YENİ MAİL 28.12 18:33 (28 Ara 18:33 · Finance New Me · Re: New Me bakiye hkk.): 28.12 Finance New Me: mutabakat onaylandı, faturalar kesilebilir."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Vergi",
+      "party": "Vergi Dairesi (KDV Kasım 2026)",
+      "amount": "₺791",
+      "due": "Bugün 28 Ara",
+      "uid": "b9eeyc",
+      "source": "mail-gelen",
+      "origin": "E-posta (28 Ara 19:11): Yasemin Hizarci · 2026/KASIM DÖNEMİ VERGİ VE SGK ÖDEMELERİ",
+      "wamid": "1a2bd6c308bbb021",
+      "mail_thread": "1a2bd6c308bbb021",
+      "imp": "high",
+      "amount_try": 791,
+      "due_date": "2026-12-28",
+      "title": "Vergi Dairesi (KDV Kasım 2026)",
+      "note": "Kasım 2026 KDV tahakkuk fişi (Zincirlikuyu VD, CPA Türk/Yasemin Hızarcı): KDV tahakkuk ₺48.701,83, mahsup ₺171.456,10, ödenecek 0; 5035 kalemi ₺791 ödenecek. Vade 28.12.2026."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "SGK",
+      "party": "SGK (Kasım 2026 prim)",
+      "amount": "₺355,08",
+      "due": "Per 31 Ara",
+      "uid": "rkg7sx",
+      "source": "mail-gelen",
+      "origin": "E-posta (28 Ara 19:11): Yasemin Hizarci · 2026/KASIM DÖNEMİ VERGİ VE SGK ÖDEMELERİ",
+      "wamid": "1a2bd6c308bbb021",
+      "mail_thread": "1a2bd6c308bbb021",
+      "imp": "high",
+      "amount_try": 355.08,
+      "due_date": "2026-12-31",
+      "title": "SGK (Kasım 2026 prim)",
+      "note": "Kasım 2026 SGK tahakkuk fişi ₺355,08 (1 kişi, 1 gün, Bayram Gülcan; kısa vadeli ₺24,77 + SGDP ₺330,31). Son ödeme 31.12.2026."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Vergi",
+      "party": "Vergi Dairesi (Muhtasar Kasım 2026)",
+      "amount": "",
+      "due": "Bugün 28 Ara",
+      "uid": "3ydfva",
+      "source": "mail-gelen",
+      "origin": "E-posta (28 Ara 19:11): Yasemin Hizarci · 2026/KASIM DÖNEMİ VERGİ VE SGK ÖDEMELERİ",
+      "wamid": "1a2bd6c308bbb021",
+      "mail_thread": "1a2bd6c308bbb021",
+      "imp": "high",
+      "due_date": "2026-12-28",
+      "title": "Vergi Dairesi (Muhtasar Kasım 2026)",
+      "note": "CPA Türk maili: Kasım 2026 muhtasar son ödeme 28.12.2026; tahakkuk fişi ekte yok, tutarı Yasemin Hanım'dan iste."
     }
   ],
   "departments": [
@@ -6528,7 +6578,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 19:01",
+  "updated": "2026-12-28 19:12",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6560,7 +6610,6 @@
     }
   ],
   "asistan_seen": [
-    "1a245c909d7755a7",
     "1a246674b5f70377",
     "1a2466854e606dfb",
     "1a246730789cca75",
@@ -6859,7 +6908,8 @@
     "1a2bcbeb9e8a9340",
     "1a2bd17e77508b47",
     "1a2bd48c6dea6f07",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCRTk2QzM1OTExNzI1MThFNjgA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCRTk2QzM1OTExNzI1MThFNjgA",
+    "1a2bd6c308bbb021"
   ],
   "feed_order": [
     "qt5dom",
