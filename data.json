@@ -1922,7 +1922,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-28 07:10",
+      "updated": "2026-12-28 15:13",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2876,6 +2876,21 @@
           "id": "1a2b6349033fc287",
           "uid": "ibh1ba",
           "note": "YENİ MAİL 28.12 07:30 (28 Ara 07:30 · ferhat@kalpol.com.tr · RE: Poliçe iptali ve prim iadesi talebi – 10246025 (): 28.12: Ferhat Ağçakaya (Kalpol) iptal yazısının gönderildiğini bildirdi; prim iadesi takibi sürüyor."
+        },
+        {
+          "action_type": "Belge",
+          "category": "",
+          "party": "Cemre Y.",
+          "amount": "",
+          "due": "",
+          "uid": "1cye82",
+          "source": "mail-gelen",
+          "origin": "E-posta (28 Ara 15:13): Cemre Y. via Todoist · Cemre Y. assigned you a task in Ahmet & Cemre",
+          "wamid": "1a2bc918f8f459a4",
+          "mail_thread": "1a2bc918f8f459a4",
+          "urgency": "gray",
+          "text": "Cemre'nin Todoist görevi: bankadaki kasanın yenileme son süresine bak.",
+          "owner": ""
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -6495,7 +6510,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 13:43",
+  "updated": "2026-12-28 15:13",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6527,7 +6542,6 @@
     }
   ],
   "asistan_seen": [
-    "1a243c712c14a9cc",
     "1a244a2308392f81",
     "1a244a23e882e041",
     "1a244aac9357dbc6",
@@ -6826,7 +6840,8 @@
     "1a2bbce9d66fc667",
     "1a2bbcf08a644a93",
     "1a2bc03bda36f68c",
-    "1a2bc3f1ffc25b39"
+    "1a2bc3f1ffc25b39",
+    "1a2bc918f8f459a4"
   ],
   "feed_order": [
     "qt5dom",
