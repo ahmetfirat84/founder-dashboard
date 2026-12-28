@@ -6495,7 +6495,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 11:41",
+  "updated": "2026-12-28 12:38",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6527,7 +6527,6 @@
     }
   ],
   "asistan_seen": [
-    "1a243b8a3b95eb0c",
     "1a243b8ac8174a62",
     "1a243c712c14a9cc",
     "1a244a2308392f81",
@@ -6826,7 +6825,8 @@
     "1a2bbb4874af52d4",
     "1a2bbcdcc0dfa9dc",
     "1a2bbce9d66fc667",
-    "1a2bbcf08a644a93"
+    "1a2bbcf08a644a93",
+    "1a2bc03bda36f68c"
   ],
   "feed_order": [
     "qt5dom",
