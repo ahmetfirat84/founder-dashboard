@@ -1820,7 +1820,8 @@
       "amount": "₺173.150",
       "due": "Yıl sonu (31 Ara)",
       "due_date": "2026-12-31",
-      "note": "Ersun 24.12: genel kurul ticaret odasına verildi; bakiye ₺173.150. Borç planındaki ₺46.450 taksitleri (15 Kas, 15 Ara) bu tutarın içinde, ayrıca toplanmamalı."
+      "note": "Ersun 24.12: genel kurul ticaret odasına verildi; bakiye ₺173.150. Borç planındaki ₺46.450 taksitleri (15 Kas, 15 Ara) bu tutarın içinde, ayrıca toplanmamalı. 2026-12-28 dekont: ₺50.000 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk",
+      "uid": "li6nfh"
     },
     {
       "title": "Turkcell (Yeniben) faturaları, Ocak vadeli",
@@ -6527,7 +6528,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 18:33",
+  "updated": "2026-12-28 19:01",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6559,7 +6560,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2457ada2df1873",
     "1a245c909d7755a7",
     "1a246674b5f70377",
     "1a2466854e606dfb",
@@ -6858,7 +6858,8 @@
     "1a2bca55da2faaf0",
     "1a2bcbeb9e8a9340",
     "1a2bd17e77508b47",
-    "1a2bd48c6dea6f07"
+    "1a2bd48c6dea6f07",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCRTk2QzM1OTExNzI1MThFNjgA"
   ],
   "feed_order": [
     "qt5dom",
