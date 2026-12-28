@@ -1913,7 +1913,7 @@
       "amount_try": 499.99,
       "urgency": "gray",
       "title": "Netflix (VakıfBank ••3399)",
-      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor."
+      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor. YENİ MAİL 28.12 11:39 (28 Ara 11:39 · Netflix · Ödeme işlemi başarısız oldu): 28.12 Netflix tekrar ödeme onaylanmadı (VakıfBank ••3399), ödeme yönteminin güncellenmesi gerekiyor"
     }
   ],
   "departments": [
@@ -6493,7 +6493,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 11:12",
+  "updated": "2026-12-28 11:39",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6525,7 +6525,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24150c8810bf80",
     "1a2417b4e8feface",
     "1a242de4bb2f9df6",
     "1a243b8a3b95eb0c",
@@ -6824,7 +6823,8 @@
     "1a2bad9492ba2c90",
     "1a2bae9a6ae6eef8",
     "1a2bb77fa5b13d0a",
-    "1a2bbb4874af52d4"
+    "1a2bbb4874af52d4",
+    "1a2bbcdcc0dfa9dc"
   ],
   "feed_order": [
     "qt5dom",
