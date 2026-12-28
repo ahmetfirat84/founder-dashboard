@@ -6527,15 +6527,8 @@
       ]
     }
   ],
-  "updated": "2026-12-28 15:35",
+  "updated": "2026-12-28 16:02",
   "review": [
-    {
-      "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
-      "from": "HubSpot (Hulya Alkan)",
-      "date": "2026-12-19",
-      "thread": "1a28d65630f90f2a",
-      "note": "Sadece '@Ahmet Firat fyi' yazıyor; contact Selin'in, ne beklendiği belirsiz"
-    },
     {
       "subject": "yeniben karar",
       "from": "Ersun Oruc <ersunoruc@cpaturk.com.tr>",
@@ -6556,10 +6549,16 @@
       "date": "2026-12-24T13:30:39.000Z",
       "thread": "1a2a83f471436573",
       "note": "Bilinmeyen gönderen, onay gerekir"
+    },
+    {
+      "subject": "Genel kurul tutanak",
+      "from": "Ersun Oruc <ersunoruc@cpaturk.com.tr>",
+      "date": "2026-12-28T13:02:22.000Z",
+      "thread": "1a2bcbeb9e8a9340",
+      "note": "Bilinmeyen gönderen, onay gerekir"
     }
   ],
   "asistan_seen": [
-    "1a244a23e882e041",
     "1a244aac9357dbc6",
     "1a2457ad82e666a5",
     "1a2457ada2df1873",
@@ -6858,7 +6857,8 @@
     "1a2bc03bda36f68c",
     "1a2bc3f1ffc25b39",
     "1a2bc918f8f459a4",
-    "1a2bca55da2faaf0"
+    "1a2bca55da2faaf0",
+    "1a2bcbeb9e8a9340"
   ],
   "feed_order": [
     "qt5dom",
