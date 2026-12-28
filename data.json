@@ -1914,6 +1914,23 @@
       "urgency": "gray",
       "title": "Netflix (VakıfBank ••3399)",
       "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor. YENİ MAİL 28.12 11:39 (28 Ara 11:39 · Netflix · Ödeme işlemi başarısız oldu): 28.12 Netflix tekrar ödeme onaylanmadı (VakıfBank ••3399), ödeme yönteminin güncellenmesi gerekiyor YENİ MAİL 28.12 11:41 (28 Ara 11:40 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 08:40 VakıfBank bildirimi: ••3399 kartında limit yetersizliği yine tekrarlandı, ₺499,99"
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Hastane mutabakat",
+      "party": "IC Hospital",
+      "amount": "₺97.667,10",
+      "due": "Çarşamba 30 Aralık'a kadar",
+      "uid": "of8ves",
+      "source": "mail-gelen",
+      "origin": "E-posta (28 Ara 15:34): Nurcan Sarıbal · RE: New Me bakiye hkk.",
+      "wamid": "1a2bca55da2faaf0",
+      "mail_thread": "1a25fb078d3a3b9c",
+      "imp": "high",
+      "amount_try": 97667.1,
+      "due_date": "2026-12-30",
+      "title": "IC Hospital",
+      "note": "Nurcan Sarıbal mutabakat e-postası: 1011489 Shaun Miles ₺30.450 (obezite hazırlık, 22.12); 1011490 Jealana Heather-Lotomau ₺67.217,10 (25.12, €1.200 x 54,9365 kur). Mutabakat onayı sonrası faturalar kesilecek, bakiyenin çarşambaya kadar kapatılması istendi."
     }
   ],
   "departments": [
@@ -2896,6 +2913,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "IC Hospital ekstresinde Shaun Miles (1011489, ₺30.450) hazırlık kalemi var; Shaun'ın ameliyatı iptal edildi (Kalpol poliçe iptali), mutabakattan önce bu kalemi kontrol et. (kaynak: E-posta (28 Ara 15:34): Nurcan Sarıbal · RE: New Me bakiye hkk.)",
+          "at": "2026-12-28 15:35"
+        },
+        {
           "text": "Paraşüt haftalık özet (28 Ara): gecikmiş tahsilat 835.762,09 TL (62 fatura), gecikmiş ödeme 1.399.865,31 TL (479 gider), toplam ödenmemiş gider 2.489.896,74 TL. Aksiyon gerektiren vade bildirimi yok. (kaynak: E-posta (28 Ara 04:05): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-28 04:05"
         },
@@ -3010,10 +3031,6 @@
         {
           "text": "Paraşüt bildirimi: 18 Ara 2026'da Garanti hesabına €100 para girişi (CEP ŞUBE-HVL, Ahmet Faruk Fır) geldi, Paraşüt'te eşleşmemiş; hangi satışa/hastaya ait olduğu eşleştirilmeli. (kaynak: E-posta (19 Ara 08:29): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-19 08:29"
-        },
-        {
-          "text": "Paraşüt: 16 Aralık'ta İş Bankası'ndan 3 işlem Paraşüt'e aktarıldı (₺2.716 İşCep kredi kartı borç ödemesi, ₺0,13 virman, ₺2.716,13 döviz satış virmanı); 3 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (17 Ara 09:48): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-17 09:49"
         }
       ],
       "drawer": [
@@ -6510,7 +6527,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 15:13",
+  "updated": "2026-12-28 15:35",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6542,7 +6559,6 @@
     }
   ],
   "asistan_seen": [
-    "1a244a2308392f81",
     "1a244a23e882e041",
     "1a244aac9357dbc6",
     "1a2457ad82e666a5",
@@ -6841,7 +6857,8 @@
     "1a2bbcf08a644a93",
     "1a2bc03bda36f68c",
     "1a2bc3f1ffc25b39",
-    "1a2bc918f8f459a4"
+    "1a2bc918f8f459a4",
+    "1a2bca55da2faaf0"
   ],
   "feed_order": [
     "qt5dom",
