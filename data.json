@@ -1795,7 +1795,7 @@
       "amount_try": 10125,
       "due_date": "2026-12-30",
       "title": "PHARMAGO Sağlık Ürünleri Sanayi ve Dış Tic. A.Ş.",
-      "note": "PHARMAGO'dan gelen ticari e-Fatura (₺10.125,01): Paraşüt'te 8 gün içinde kabul veya red edilmeli."
+      "note": "PHARMAGO'dan gelen ticari e-Fatura (₺10.125,01): Paraşüt'te 8 gün içinde kabul veya red edilmeli. YENİ MAİL 28.12 17:40 (28 Ara 17:39 · Paraşüt · Yeni bir e-Faturanız var): 28.12 Paraşüt bildirimi: PHARMAGO'dan ikinci ticari e-Fatura ₺1.925,00 geldi, 8 gün içinde (yaklaşık 05.01.2027) kabul/red edilmeli."
     },
     {
       "action_type": "Ödeme",
@@ -6527,7 +6527,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 16:02",
+  "updated": "2026-12-28 17:40",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6559,7 +6559,6 @@
     }
   ],
   "asistan_seen": [
-    "1a244aac9357dbc6",
     "1a2457ad82e666a5",
     "1a2457ada2df1873",
     "1a245c909d7755a7",
@@ -6858,7 +6857,8 @@
     "1a2bc3f1ffc25b39",
     "1a2bc918f8f459a4",
     "1a2bca55da2faaf0",
-    "1a2bcbeb9e8a9340"
+    "1a2bcbeb9e8a9340",
+    "1a2bd17e77508b47"
   ],
   "feed_order": [
     "qt5dom",
