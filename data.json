@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
     "Bugün kapanış tarihli dealleri (Hamza B. €4.980, Briahn T. €2.646) ve \"ulaşılmaya çalışıldı\" leadlerini netleştir",
     "HealthTürkiye yenileme ücretini ve CPA Türk 2025 kurumlar vergisi beyannamesini kontrol et"
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "time": "12:30",
+      "title": "& New Me_Weekly",
+      "note": "Hülya, Selin, Cemre · Google Meet"
+    }
+  ],
   "cash_alerts": [
     {
       "title": "Fulya Ada Eczanesi ilaç faturaları",
@@ -728,7 +734,10 @@
       "amount_try": 99,
       "due_date": "2026-11-17",
       "title": "Apple",
-      "note": "Apple Premium (Monthly) aboneliği 17 Kasım'da sona eriyor, yenileme ödemesi (₺99)."
+      "note": "Apple Premium (Monthly) aboneliği 17 Kasım'da sona eriyor, yenileme ödemesi (₺99).",
+      "done": true,
+      "doneAt": "2026-12-28 07:10",
+      "proof": "Abonelik bitiş tarihi geçti; borç değil, süresi dolmuş hatırlatma"
     },
     {
       "action_type": "Ödeme",
@@ -1280,7 +1289,10 @@
       "amount_try": 199.99,
       "due_date": "2026-12-27",
       "title": "Apple",
-      "note": "Apple App Store aylık abonelik (buluvahide), 27 Kas faturası ₺199,99 (KDV dahil). Yenileme 27 Aralık; istemiyorsan iptal et. YENİ MAİL 12.12 06:15 (12 Ara 06:14 · Apple · Aboneliğinizin süresi doluyor): Apple bildirimi (12 Ara): abonelik 27 Aralık 2026'da sona eriyor, ₺199,99."
+      "note": "Apple App Store aylık abonelik (buluvahide), 27 Kas faturası ₺199,99 (KDV dahil). Yenileme 27 Aralık; istemiyorsan iptal et. YENİ MAİL 12.12 06:15 (12 Ara 06:14 · Apple · Aboneliğinizin süresi doluyor): Apple bildirimi (12 Ara): abonelik 27 Aralık 2026'da sona eriyor, ₺199,99.",
+      "done": true,
+      "doneAt": "2026-12-28 07:10",
+      "proof": "Abonelik bitiş tarihi geçti; borç değil, süresi dolmuş hatırlatma"
     },
     {
       "action_type": "Ödeme",
@@ -1909,7 +1921,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-27 10:16",
+      "updated": "2026-12-28 07:10",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2722,13 +2734,13 @@
           "feed": false
         },
         {
-          "text": "Yeni yapılandırma: SGK başvur",
+          "text": "Yeni yapılandırma: Bağ-Kur ve SGK başvur",
           "action_type": "Yanıt",
           "category": "Todoist",
           "urgency": "gray",
           "uid": "td_6j73w9P45F3G2Vvh",
           "source": "todoist",
-          "plan_date": "2026-12-07"
+          "plan_date": "2026-12-28"
         },
         {
           "text": "SGK tecil faizi %29'dan %18'e indi (SGK Genelge 2026/24): ödenmemiş yeni borçlarla şirket SGK ve vergi borçlarını yeniden yapılandır; şahsi vergi borcu başvurusu onay bekliyor",
@@ -2850,6 +2862,17 @@
           "urgency": "gray",
           "text": "Shaun Miles poliçe 10246025 iptali: ameliyat iptal yazısının boşlukları doldurulup kaşe-imzalı Kalpol'a gönderilecek; prim iadesi takibi.",
           "owner": ""
+        },
+        {
+          "text": "Kalpol: Shaun Miles poliçe 10246025 iptal zeyli ve prim iadesi bekleniyor (kaşeli iptal yazısı 27.12 10:23'te gönderildi)",
+          "action_type": "Belge",
+          "category": "Sigorta",
+          "party": "Kalpol",
+          "amount": "",
+          "due": "",
+          "urgency": "gray",
+          "source": "email",
+          "id": "1a2b6349033fc287"
         }
       ],
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
@@ -6070,7 +6093,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "İş Bankası kartı ve elektrik faturaları açık; Apple abonelikleri ödendi",
-      "updated": "2026-12-24 07:08",
+      "updated": "2026-12-28 07:10",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -6353,6 +6376,34 @@
           "done": true,
           "doneAt": "2026-12-24 07:08",
           "proof": "Apple makbuzları: HiNoter ₺184,99 (16.12) ve YouTube Premium ₺159,99 (17.12), Visa ••0149"
+        },
+        {
+          "text": "One Pager_Osman Hazırla",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6jF3m77Gqf97Hw89",
+          "source": "todoist",
+          "plan_date": "2026-12-28"
+        },
+        {
+          "text": "ABD vizesi: 4 Ocak'tan önceye teslim randevusu ara, yardım hattına yaz",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6jGXQ87879F6qPmX",
+          "source": "todoist",
+          "plan_date": "2026-12-28"
+        },
+        {
+          "text": "E-imzayı yenile (E-imzatr); süresi 26.12'de doldu",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6jGc7QM54HRJ2XV9",
+          "source": "todoist",
+          "plan_date": "2026-12-28",
+          "feed": false
         }
       ],
       "notes": [
@@ -6439,7 +6490,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 04:51",
+  "updated": "2026-12-28 07:10",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -11305,7 +11356,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-27",
+  "meetings_date": "2026-12-28",
   "directory": [
     {
       "id": "g5cmcp",
