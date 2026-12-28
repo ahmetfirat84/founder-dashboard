@@ -5952,7 +5952,9 @@
           "due_date": "2027-01-02",
           "id": "1a2ac5cf3be73a32",
           "owner": "",
-          "source": "email"
+          "source": "email",
+          "uid": "usa71y",
+          "note": "YENİ MAİL 28.12 11:40 (28 Ara 11:40 · Paraşüt · Yeni bir e-Faturanız var): 28.12 Paraşüt bildirimi: Orya Otelcilik'ten ek ticari e-Fatura €186,41 geldi; 8 gün içinde Paraşüt'te kabul/red edilmeli (son tarih ~05.01)."
         },
         {
           "text": "Netlify aylık kredinin %75'i kullanıldı (ahmet-zdguy2u ekibi): kalan krediyi kontrol et",
@@ -6493,7 +6495,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 11:39",
+  "updated": "2026-12-28 11:40",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6525,7 +6527,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2417b4e8feface",
     "1a242de4bb2f9df6",
     "1a243b8a3b95eb0c",
     "1a243b8ac8174a62",
@@ -6824,7 +6825,8 @@
     "1a2bae9a6ae6eef8",
     "1a2bb77fa5b13d0a",
     "1a2bbb4874af52d4",
-    "1a2bbcdcc0dfa9dc"
+    "1a2bbcdcc0dfa9dc",
+    "1a2bbce9d66fc667"
   ],
   "feed_order": [
     "qt5dom",
