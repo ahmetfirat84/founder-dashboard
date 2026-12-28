@@ -1930,7 +1930,7 @@
       "amount_try": 97667.1,
       "due_date": "2026-12-30",
       "title": "IC Hospital",
-      "note": "Nurcan Sarıbal mutabakat e-postası: 1011489 Shaun Miles ₺30.450 (obezite hazırlık, 22.12); 1011490 Jealana Heather-Lotomau ₺67.217,10 (25.12, €1.200 x 54,9365 kur). Mutabakat onayı sonrası faturalar kesilecek, bakiyenin çarşambaya kadar kapatılması istendi."
+      "note": "Nurcan Sarıbal mutabakat e-postası: 1011489 Shaun Miles ₺30.450 (obezite hazırlık, 22.12); 1011490 Jealana Heather-Lotomau ₺67.217,10 (25.12, €1.200 x 54,9365 kur). Mutabakat onayı sonrası faturalar kesilecek, bakiyenin çarşambaya kadar kapatılması istendi. YENİ MAİL 28.12 18:33 (28 Ara 18:33 · Finance New Me · Re: New Me bakiye hkk.): 28.12 Finance New Me: mutabakat onaylandı, faturalar kesilebilir."
     }
   ],
   "departments": [
@@ -6527,7 +6527,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 17:40",
+  "updated": "2026-12-28 18:33",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6559,7 +6559,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2457ad82e666a5",
     "1a2457ada2df1873",
     "1a245c909d7755a7",
     "1a246674b5f70377",
@@ -6858,7 +6857,8 @@
     "1a2bc918f8f459a4",
     "1a2bca55da2faaf0",
     "1a2bcbeb9e8a9340",
-    "1a2bd17e77508b47"
+    "1a2bd17e77508b47",
+    "1a2bd48c6dea6f07"
   ],
   "feed_order": [
     "qt5dom",
