@@ -1884,6 +1884,23 @@
       "urgency": "gray",
       "title": "X (Twitter)",
       "note": "X aboneliği ₺56,25 çekilemedi: VakıfBank ••3399 kartı. Ödeme yöntemi güncellenmezse abonelik duracak."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "",
+      "party": "Netflix (VakıfBank ••3399)",
+      "amount": "₺499,99",
+      "due": "limit yetersiz, çekilemedi",
+      "uid": "1ednf6",
+      "source": "mail-gelen",
+      "origin": "E-posta (28 Ara 04:51): VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir",
+      "wamid": "1a2ba583a6fa4226",
+      "mail_thread": "1a2ba583a6fa4226",
+      "imp": "low",
+      "amount_try": 499.99,
+      "urgency": "gray",
+      "title": "Netflix (VakıfBank ••3399)",
+      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor."
     }
   ],
   "departments": [
@@ -6422,7 +6439,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28 04:05",
+  "updated": "2026-12-28 04:51",
   "review": [
     {
       "subject": "Hulya Alkan has mentioned you on a conversation with arslemr@gmail.com",
@@ -6454,7 +6471,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgWM0VCMEE5QTc5QTMzODUyQzc0OUM4MAA=",
     "1a240ff9d860421b",
     "1a24103c05a98e79",
     "1a24127297da6d31",
@@ -6753,7 +6769,8 @@
     "1a2b65aba8a95e8b",
     "1a2b75ad9b48aa0c",
     "1a2b75a4eb576efd",
-    "1a2ba2e020263274"
+    "1a2ba2e020263274",
+    "1a2ba583a6fa4226"
   ],
   "feed_order": [
     "qt5dom",
