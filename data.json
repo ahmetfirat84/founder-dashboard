@@ -2970,6 +2970,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt e-Fatura bildirimi (29.12): MK Hastane İşletmeleri ve Ticaret A.Ş., ₺30.450 ticari e-Fatura gönderdi. 8 gün içinde (yaklaşık 6 Oca 2027) Paraşüt'te kabul veya red gerekiyor. Tutar, IC Hospital mutabakatındaki Shaun Miles ₺30.450 kalemiyle örtüşüyor olabilir, teyit edilmeli. (kaynak: E-posta (29 Ara 11:39): Paraşüt · Yeni bir e-Faturanız var)",
+          "at": "2026-12-29 11:39"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: IC Hospital (MK Hastane) 2026-12-29 no MKY2026000000934 ₺67.217 → https://drive.google.com/file/d/13i6vieteCVhoenWOBGl7TDdDpz4ZA1zB/view?usp=drivesdk",
           "at": "2026-12-29 11:36"
         },
@@ -3084,10 +3088,6 @@
         {
           "text": "Paraşüt haftalık özet (21 Ara): hesap bakiyesi -1.924.830,13 TL; gecikmiş tahsilat 834.672,10 TL (62 fatura); gecikmiş ödeme 1.399.268,49 TL (479 gider); tüm ödenmemiş gider 2.489.058,52 TL. (kaynak: E-posta (21 Ara 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-21 04:04"
-        },
-        {
-          "text": "Paraşüt 18 Ara banka bildirimi: 2 işlem eşleşmemiş (İşCep kart borç ödemesi -455,50 TL, döviz virman +5.429,91 TL). Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (19 Ara 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-19 09:47"
         }
       ],
       "drawer": [
@@ -6584,7 +6584,7 @@
       ]
     }
   ],
-  "updated": "2026-12-29 11:36",
+  "updated": "2026-12-29 11:39",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6616,7 +6616,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2482a910b58db3",
     "1a249c5c6988ccd0",
     "1a249c5d23820248",
     "1a249c5c65029709",
@@ -6915,7 +6914,8 @@
     "1a2c0017ec5a8030",
     "1a2c08dbadb18888",
     "1a2c08dc64da282a",
-    "1a2c0f15ace26cc7"
+    "1a2c0f15ace26cc7",
+    "1a2c0f440eaeead0"
   ],
   "feed_order": [
     "qt5dom",
