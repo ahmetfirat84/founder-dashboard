@@ -1707,8 +1707,10 @@
       "amount": "€320",
       "due": "28 Ara 2026 (askıya alma)",
       "due_date": "2026-12-28",
-      "note": "17 Ara: kart ödemesi başarısız; 28.12'ye kadar ödenmezse hesap askıya alınır (Hub 143451706). Retry payment / kartı güncelle. 23 Ara: ••0149 kartı yine reddedildi (3. hatırlatma), €320 hâlâ ödenmedi. 26 Ara 22:23: yeni tahsilat denemesi de reddedildi; askıya alma YARIN (28.12).",
-      "id": "1a2856799f52bd39"
+      "note": "17 Ara: kart ödemesi başarısız; 28.12'ye kadar ödenmezse hesap askıya alınır (Hub 143451706). Retry payment / kartı güncelle. 23 Ara: ••0149 kartı yine reddedildi (3. hatırlatma), €320 hâlâ ödenmedi. 26 Ara 22:23: yeni tahsilat denemesi de reddedildi; askıya alma YARIN (28.12). Kapatıldı 29.12: HubSpot makbuzu 28.12 (€320).",
+      "id": "1a2856799f52bd39",
+      "done": true,
+      "doneAt": "2026-12-29 12:00"
     },
     {
       "action_type": "Ödeme",
@@ -2543,7 +2545,10 @@
           "urgency": "gray",
           "uid": "td_6hqFCm7QX3Fwhgq9",
           "source": "todoist",
-          "plan_date": "2026-10-26"
+          "plan_date": "2026-10-26",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "HubSpot kart ödemesi reddedildi (kart *0149, fatura 842326601): 28.10'a kadar ödenmezse hesap askıya alınır; ödemeyi tekrar dene / kartı güncelle",
@@ -2618,7 +2623,9 @@
           "uid": "td_6hvcxRP7Mc4WP759",
           "source": "todoist",
           "plan_date": "2026-11-03",
-          "note": "YENİ MAİL 10.11 15:09 (10 Kas 15:09 · Ersun Oruc · TTSG İLAN ): 10 Kas: Ersun Oruç (CPA Türk) TTSG gazete ilanını ekte gönderdi; ilanı kontrol edip imzalı ilan dilekçesiyle birlikte ilet."
+          "note": "YENİ MAİL 10.11 15:09 (10 Kas 15:09 · Ersun Oruc · TTSG İLAN ): 10 Kas: Ersun Oruç (CPA Türk) TTSG gazete ilanını ekte gönderdi; ilanı kontrol edip imzalı ilan dilekçesiyle birlikte ilet. Kapatıldı 29.12: Todoist'te tamamlanmış.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "action_type": "Belge",
@@ -2796,7 +2803,10 @@
           "urgency": "gray",
           "uid": "td_6j6V92jWRppq6rh9",
           "source": "todoist",
-          "plan_date": "2026-12-02"
+          "plan_date": "2026-12-02",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Ersun Bey'den 30.09.2026 imzalı bilanço + gelir tablosu ve likidite oranı bekle (3 Ara istendi); gelince Seri:B Sıra No:21 tebliği kapsamında 48 ayı aşan tecil başvurusu",
@@ -2855,7 +2865,9 @@
           "uid": "td_6j6vGX9Mj3c2G54h",
           "source": "todoist",
           "plan_date": "2026-12-10",
-          "note": "YENİ MAİL 10.12 10:03 (10 Ara 10:03 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (10 Ara): son tarih 31.12; başvuru yapılmazsa 30.11 tecil taksiti ₺17.664,99 ödenmeli. YENİ MAİL 11.12 10:23 (11 Ara 10:22 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (11 Ara): son tarih 31.12, başvuru o güne kadar yapılmazsa 30.11 tecil taksiti ₺17.664,99 o güne kadar ödenmeli; Ersun Bey'e hatırlatma ve 30.09 bilanço/likidite maili gönderilmeli. YENİ MAİL 21.12 18:29 (21 Ara 17:26 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 ): 30.09 bilançosu 21 Ara'da CPA Türk'ten geldi (likidite oranı 0,31); B-21 başvurusu için kullanılacak."
+          "note": "YENİ MAİL 10.12 10:03 (10 Ara 10:03 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (10 Ara): son tarih 31.12; başvuru yapılmazsa 30.11 tecil taksiti ₺17.664,99 ödenmeli. YENİ MAİL 11.12 10:23 (11 Ara 10:22 · Me via Todoist · B-21 şirket başvurusu: Ersun'dan 30.09 bilançosu geldi mi?): Todoist hatırlatması (11 Ara): son tarih 31.12, başvuru o güne kadar yapılmazsa 30.11 tecil taksiti ₺17.664,99 o güne kadar ödenmeli; Ersun Bey'e hatırlatma ve 30.09 bilanço/likidite maili gönderilmeli. YENİ MAİL 21.12 18:29 (21 Ara 17:26 · Yasemin Hizarci · RE: Yeniben – 30.09.2026 bilanço ve likidite oranı (B-21 ): 30.09 bilançosu 21 Ara'da CPA Türk'ten geldi (likidite oranı 0,31); B-21 başvurusu için kullanılacak. Kapatıldı 29.12: Todoist'te tamamlanmış.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "text": "Ersun ile KDV kararları: Tetik 9.300, Hafsa/Clayton/Nate, Doğuş Spor, KDV 2, MK mükerrer fatura?",
@@ -2895,7 +2907,10 @@
           "owner": "",
           "source": "email",
           "id": "1a2856799f52bd39",
-          "feed": false
+          "feed": false,
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: HubSpot makbuzu 28.12 (€320)."
         },
         {
           "action_type": "Başvuru",
@@ -3358,7 +3373,10 @@
           "urgency": "gray",
           "uid": "td_6hQjM36cF62wQ2q9",
           "source": "todoist",
-          "plan_date": "2026-10-22"
+          "plan_date": "2026-10-22",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "IC Hospital (Barış): EK-21 imzalarını takip et",
@@ -3657,7 +3675,10 @@
           "urgency": "gray",
           "uid": "td_6hqFH6xwHg6PpXW9",
           "source": "todoist",
-          "plan_date": "2026-10-26"
+          "plan_date": "2026-10-26",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Ek21’lerin orjinallerini al",
@@ -3666,7 +3687,10 @@
           "urgency": "gray",
           "uid": "td_6hqrcc2c5fgcgFh9",
           "source": "todoist",
-          "plan_date": "2026-10-26"
+          "plan_date": "2026-10-26",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Teşvik: CPA Türk — Eylül muhtasar/SGK ödemeleri geldi, KDV için evrak bekliyor",
@@ -4135,7 +4159,10 @@
           "urgency": "gray",
           "uid": "td_6hqCGmVgVXCM8569",
           "source": "todoist",
-          "plan_date": "2026-10-26"
+          "plan_date": "2026-10-26",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "action_type": "Yanıt",
@@ -4179,7 +4206,9 @@
           "uid": "td_6hvXP2q3r2m5Whw9",
           "source": "todoist",
           "plan_date": "2026-11-04",
-          "note": "YENİ MAİL 10.11 20:36 (10 Kas 20:35 · Siddika Demir · Re: Yeniben genel kurul çağrısı öncesi adres teyidi): Pay sahibi Siddika Demir (10 Kas): GK çağrı mektubu Türkiye adresine ulaşmadı, gönderilip gönderilmediğinin kontrolünü istiyor. Mailde adres yok, teyit edilmeli."
+          "note": "YENİ MAİL 10.11 20:36 (10 Kas 20:35 · Siddika Demir · Re: Yeniben genel kurul çağrısı öncesi adres teyidi): Pay sahibi Siddika Demir (10 Kas): GK çağrı mektubu Türkiye adresine ulaşmadı, gönderilip gönderilmediğinin kontrolünü istiyor. Mailde adres yok, teyit edilmeli. Kapatıldı 29.12: Todoist'te tamamlanmış.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "action_type": "Başvuru",
@@ -4346,7 +4375,9 @@
           "due_date": "2026-12-22",
           "text": "Hekim profili (andnewme.com/doctors/semih-yildiz) ve meme büyütme cerrah listesinden kaldırma, adı üzerinden WhatsApp/teklif kanallarını durdurma (+44 7418 627284 yönlendirmesi), Google Search Console geçici kaldırma, 48 saatte yazılı yanıt.",
           "owner": "",
-          "note": "YENİ MAİL 22.12 10:27 (22 Ara 10:26 · Yeniben · Re: Hukuki Uyarı / Legal Notice – Dr. Semih Yıldız – AndNewM): 22 Ara 07:26 UTC yanıt gönderildi: profil 21 Ara 22:34'te kaldırıldı (410), WhatsApp/teklif adı kaldırıldı, Google'a geçici kaldırma başvurusu 'işleniyor', Bing engeli 22 Ara'da verildi, yönlendirme yapılmadı."
+          "note": "YENİ MAİL 22.12 10:27 (22 Ara 10:26 · Yeniben · Re: Hukuki Uyarı / Legal Notice – Dr. Semih Yıldız – AndNewM): 22 Ara 07:26 UTC yanıt gönderildi: profil 21 Ara 22:34'te kaldırıldı (410), WhatsApp/teklif adı kaldırıldı, Google'a geçici kaldırma başvurusu 'işleniyor', Bing engeli 22 Ara'da verildi, yönlendirme yapılmadı. Kapatıldı 29.12: yanıt 22.12'de gönderildi, Todoist'te tamamlandı.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -4588,7 +4619,10 @@
           "urgency": "gray",
           "uid": "td_6hqrc55Mfj7fjpxh",
           "source": "todoist",
-          "plan_date": "2026-10-26"
+          "plan_date": "2026-10-26",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Sonia McIndoe (Mind Empowerment) yanıtladı: 6 birebir seans NZ$1.150; 12 haftalık grup NZ$800 peşin veya 12×NZ$75 (NZ GST dahil), referral ücretine açık. 30 dk görüşme saati seç: TR saatiyle 3 Ara 05:00-10:00 veya 3 Ara 23:00 - 4 Ara 09:00.",
@@ -4635,7 +4669,10 @@
           "urgency": "gray",
           "uid": "td_6j587XMx52FQ5w39",
           "source": "todoist",
-          "plan_date": "2026-12-02"
+          "plan_date": "2026-12-02",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Aylin için doktorlarla görüş",
@@ -4644,7 +4681,10 @@
           "urgency": "gray",
           "uid": "td_6j6V8wJ54QxX6w99",
           "source": "todoist",
-          "plan_date": "2026-12-02"
+          "plan_date": "2026-12-02",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Vanessa TeAohuri King (NZ gastric sleeve): Hülya HubSpot'ta seni etiketledi, \"Neomi yeterince yardım etti diyor\"; konuşmaya bak, yanıtla.",
@@ -5251,7 +5291,10 @@
           "urgency": "gray",
           "uid": "td_6j7fmqVvC4X94349",
           "source": "todoist",
-          "plan_date": "2026-12-07"
+          "plan_date": "2026-12-07",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "action_type": "Toplantı",
@@ -5268,7 +5311,9 @@
           "due_date": "2026-12-17",
           "text": "Berxwedan Bayram transfer: SAW 19:05 iniş (AJet VF34) → İstanbul Cerrahi, direkt yatış; 18 Ara rinoplasti. Organizatör Hülya Alkan.",
           "owner": "",
-          "note": "YENİ MAİL 11.12 21:37 (11 Ara 21:36 · Hülya Alkan · Invitation: Berxwedan Bayram_Dr. Ayberk Akçay_Rhinoplasty_Is): Takvim daveti: rinoplasti 18 Ara 07:00–13:00 (Dr. Ayberk Akçay, İstanbul Cerrahi); 19–24 Ara Orya Hotel; 24 Ara atel çıkışı + transfer; kalan €3.045 varışta nakit. YENİ MAİL 11.12 21:44 (11 Ara 21:44 · Hülya Alkan · Canceled event: Berxwedan Bayram_Geliş_AJet VF34_Sabiha Gökç): Hülya 11 Ara'da 17 Ara 19:05 SAW → İstanbul Cerrahi transfer etkinliğini iptal etti (takvimden kaldırıldı)."
+          "note": "YENİ MAİL 11.12 21:37 (11 Ara 21:36 · Hülya Alkan · Invitation: Berxwedan Bayram_Dr. Ayberk Akçay_Rhinoplasty_Is): Takvim daveti: rinoplasti 18 Ara 07:00–13:00 (Dr. Ayberk Akçay, İstanbul Cerrahi); 19–24 Ara Orya Hotel; 24 Ara atel çıkışı + transfer; kalan €3.045 varışta nakit. YENİ MAİL 11.12 21:44 (11 Ara 21:44 · Hülya Alkan · Canceled event: Berxwedan Bayram_Geliş_AJet VF34_Sabiha Gökç): Hülya 11 Ara'da 17 Ara 19:05 SAW → İstanbul Cerrahi transfer etkinliğini iptal etti (takvimden kaldırıldı). Kapatıldı 29.12: 17.12 transferi geçti.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "action_type": "Yanıt",
@@ -5400,7 +5445,9 @@
           "amount": "",
           "urgency": "gray",
           "uid": "0skysi",
-          "note": "YENİ MAİL 29.10 09:32 (29 Eki 09:31 · Rania Said · AWS on the Future of AI in Healthcare | Slush 2026): Slush Helsinki'de 19 Kasım 11:00-13:00 AWS 'AI is Rewriting Healthcare Investment' etkinliği için başvuru daveti geldi (katılım onaylı değil, AWS değerlendirecek). YENİ MAİL 29.10 19:35 (29 Eki 19:35 · Ahmet Tosun · Fwd: You're invited: Vrushali Paunikar (CPO @ Carta) at Slus): Carta CPO Vrushali Paunikar'dan Slush 2026 toplantı daveti geldi (29 Eki). YENİ MAİL 30.10 15:05 (30 Eki 15:05 · Ahmet Tosun · Fwd: You’re invited to apply: An intimate dinner with SAP, U): Slush davet e-postası: 17 Kasım'da Helsinki'de SAP for Startups, Unicorn Bakery ve Anthropic'in davetli yemeği için başvuru açıldı; yer sınırlı, onay ev sahiplerince veriliyor. YENİ MAİL 04.11 10:21 (4 Kas 10:21 · Airbnb for Work · Accept your reservation by Nov 9, 2026): Helsinki konaklaması (17-19 Kas) Airbnb'de kabul bekliyor, son gün 9 Kas 09:20. YENİ MAİL 06.11 17:09 (6 Kas 17:08 · Nemo from Slush · Meet the Northzone team at Slush): Northzone Investor Office Hours (Slush, 19 Kas 10:45, kapalı oturum): başvuru son gün 10 Kas, Slush bilet sahipleri için açık. YENİ MAİL 10.11 11:19 (10 Kas 11:18 · Slush · [Slush 2026] You're in: Global Deep Tech Battle powered by s): Global Deep Tech Battle (swisstech HealthTech) kaydın onaylandı: 19 Kas 11:00-12:00, swisstech Stage. YENİ MAİL 10.11 12:58 (10 Kas 12:57 · Slush · [Slush 2026] You're in: Investor Happy Hour with Latvian sta): Investor Happy Hour (Latvian startup ecosystem) 19 Kas 14:00–16:00, Venue 6 kaydı onaylandı. YENİ MAİL 12.11 14:32 (12 Kas 14:31 · Slush · [Slush 2026] You're in: Jean-Charles Samuelian-Werve (Co-Fou): Slush Q&A kaydı onaylandı: 18 Kas 13:45–14:15 (Helsinki), Jean-Charles Samuelian-Werve (Alan). YENİ MAİL 17.11 19:42 (17 Kas 19:41 · Slush · [Slush 2026] You're in: Robbie Falkenthal (COO & Co-Founder ): Slush Q&A kaydı onaylandı: 18 Kas 13:26–13:56, Robbie Falkenthal (Wordsmith COO) Q&A."
+          "note": "YENİ MAİL 29.10 09:32 (29 Eki 09:31 · Rania Said · AWS on the Future of AI in Healthcare | Slush 2026): Slush Helsinki'de 19 Kasım 11:00-13:00 AWS 'AI is Rewriting Healthcare Investment' etkinliği için başvuru daveti geldi (katılım onaylı değil, AWS değerlendirecek). YENİ MAİL 29.10 19:35 (29 Eki 19:35 · Ahmet Tosun · Fwd: You're invited: Vrushali Paunikar (CPO @ Carta) at Slus): Carta CPO Vrushali Paunikar'dan Slush 2026 toplantı daveti geldi (29 Eki). YENİ MAİL 30.10 15:05 (30 Eki 15:05 · Ahmet Tosun · Fwd: You’re invited to apply: An intimate dinner with SAP, U): Slush davet e-postası: 17 Kasım'da Helsinki'de SAP for Startups, Unicorn Bakery ve Anthropic'in davetli yemeği için başvuru açıldı; yer sınırlı, onay ev sahiplerince veriliyor. YENİ MAİL 04.11 10:21 (4 Kas 10:21 · Airbnb for Work · Accept your reservation by Nov 9, 2026): Helsinki konaklaması (17-19 Kas) Airbnb'de kabul bekliyor, son gün 9 Kas 09:20. YENİ MAİL 06.11 17:09 (6 Kas 17:08 · Nemo from Slush · Meet the Northzone team at Slush): Northzone Investor Office Hours (Slush, 19 Kas 10:45, kapalı oturum): başvuru son gün 10 Kas, Slush bilet sahipleri için açık. YENİ MAİL 10.11 11:19 (10 Kas 11:18 · Slush · [Slush 2026] You're in: Global Deep Tech Battle powered by s): Global Deep Tech Battle (swisstech HealthTech) kaydın onaylandı: 19 Kas 11:00-12:00, swisstech Stage. YENİ MAİL 10.11 12:58 (10 Kas 12:57 · Slush · [Slush 2026] You're in: Investor Happy Hour with Latvian sta): Investor Happy Hour (Latvian startup ecosystem) 19 Kas 14:00–16:00, Venue 6 kaydı onaylandı. YENİ MAİL 12.11 14:32 (12 Kas 14:31 · Slush · [Slush 2026] You're in: Jean-Charles Samuelian-Werve (Co-Fou): Slush Q&A kaydı onaylandı: 18 Kas 13:45–14:15 (Helsinki), Jean-Charles Samuelian-Werve (Alan). YENİ MAİL 17.11 19:42 (17 Kas 19:41 · Slush · [Slush 2026] You're in: Robbie Falkenthal (COO & Co-Founder ): Slush Q&A kaydı onaylandı: 18 Kas 13:26–13:56, Robbie Falkenthal (Wordsmith COO) Q&A. Kapatıldı 29.12: Slush 18-19 Kasım geçti.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "text": "Booking vs New Me animasyonunu tamamla",
@@ -5449,7 +5496,10 @@
           "urgency": "gray",
           "uid": "td_6hpj89JrjWrh5JF9",
           "source": "todoist",
-          "plan_date": "2026-10-22"
+          "plan_date": "2026-10-22",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Aiven 'Meet at Slush?' toplantı talebi (15 Eki): yanıtsız, Slush katılım kararına bağlı",
@@ -5485,7 +5535,9 @@
           "uid": "td_6hhgrxCw2PRHCQhh",
           "source": "todoist",
           "plan_date": "2026-10-24",
-          "note": "YENİ MAİL 04.11 12:56 (4 Kas 12:55 · Slush · Christian Bisaillon has declined your meeting request): Christian Bisaillon (Hyberden Ventures) meeting talebini reddetti: yatırım odağına uymuyor (4 Kas). YENİ MAİL 06.11 21:56 (6 Kas 21:55 · Slush · Dominik Alvermann has declined your meeting request): Dominik Alvermann (Acton Capital) meeting talebini reddetti (6 Kas). YENİ MAİL 10.11 11:08 (10 Kas 11:07 · Slush · [Slush 2026] Application received: New Nordics Healthtech Ma): New Nordics Healthtech Matchmaking (Slush) başvurusu alındı, 10 Kas; karar bekleniyor. YENİ MAİL 11.11 17:42 (11 Kas 17:42 · Slush · Yury Shlahanau has declined your meeting request): Tetrad VC'den Yury Shlahanau (Slush) toplantı talebini reddetti, 11 Kas 2026. YENİ MAİL 12.11 00:51 (12 Kas 00:51 · Slush · Austin Hwang has declined your meeting request): Austin Hwang (ADVentures) meeting talebini reddetti (11 Kas). YENİ MAİL 12.11 12:50 (12 Kas 12:49 · Slush · Monika Mikac has declined your meeting request): N-Vision Ventures (Monika Mikac) görüşme talebini reddetti: yalnızca SEE bölgesine yatırım yapıyor, Türkiye dahil değil. YENİ MAİL 13.11 14:06 (13 Kas 14:05 · Slush Platform · Exploring synergies): Elisa Kitunen (EEX Oy) Slush'ta görüşme talep etti: 'Exploring synergies', EEX Journey advisory board programı (ücretsiz, hisse yok). Platformda kabul/red. YENİ MAİL 14.11 20:27 (14 Kas 20:26 · Slush · Milapsinh Jadeja has declined your meeting request): Milapsinh Jadeja (Metl Ventures) bu talebi reddetti, Slush sonrası görüşmek istiyor: mj@metl.vc YENİ MAİL 15.11 15:25 (15 Kas 15:24 · Slush · Koteswar Krishna has declined your meeting request): Koteswar Krishna (Krishna Capital) toplantı talebini reddetti: yatırım odağıyla uyumsuz (15 Kas). YENİ MAİL 17.11 09:04 (17 Kas 09:03 · Slush · Nikolai Legkodimov has declined your meeting request): Nikolai Legkodimov (NEFES Holding CIO) randevu talebini reddetti (17 Kas)."
+          "note": "YENİ MAİL 04.11 12:56 (4 Kas 12:55 · Slush · Christian Bisaillon has declined your meeting request): Christian Bisaillon (Hyberden Ventures) meeting talebini reddetti: yatırım odağına uymuyor (4 Kas). YENİ MAİL 06.11 21:56 (6 Kas 21:55 · Slush · Dominik Alvermann has declined your meeting request): Dominik Alvermann (Acton Capital) meeting talebini reddetti (6 Kas). YENİ MAİL 10.11 11:08 (10 Kas 11:07 · Slush · [Slush 2026] Application received: New Nordics Healthtech Ma): New Nordics Healthtech Matchmaking (Slush) başvurusu alındı, 10 Kas; karar bekleniyor. YENİ MAİL 11.11 17:42 (11 Kas 17:42 · Slush · Yury Shlahanau has declined your meeting request): Tetrad VC'den Yury Shlahanau (Slush) toplantı talebini reddetti, 11 Kas 2026. YENİ MAİL 12.11 00:51 (12 Kas 00:51 · Slush · Austin Hwang has declined your meeting request): Austin Hwang (ADVentures) meeting talebini reddetti (11 Kas). YENİ MAİL 12.11 12:50 (12 Kas 12:49 · Slush · Monika Mikac has declined your meeting request): N-Vision Ventures (Monika Mikac) görüşme talebini reddetti: yalnızca SEE bölgesine yatırım yapıyor, Türkiye dahil değil. YENİ MAİL 13.11 14:06 (13 Kas 14:05 · Slush Platform · Exploring synergies): Elisa Kitunen (EEX Oy) Slush'ta görüşme talep etti: 'Exploring synergies', EEX Journey advisory board programı (ücretsiz, hisse yok). Platformda kabul/red. YENİ MAİL 14.11 20:27 (14 Kas 20:26 · Slush · Milapsinh Jadeja has declined your meeting request): Milapsinh Jadeja (Metl Ventures) bu talebi reddetti, Slush sonrası görüşmek istiyor: mj@metl.vc YENİ MAİL 15.11 15:25 (15 Kas 15:24 · Slush · Koteswar Krishna has declined your meeting request): Koteswar Krishna (Krishna Capital) toplantı talebini reddetti: yatırım odağıyla uyumsuz (15 Kas). YENİ MAİL 17.11 09:04 (17 Kas 09:03 · Slush · Nikolai Legkodimov has declined your meeting request): Nikolai Legkodimov (NEFES Holding CIO) randevu talebini reddetti (17 Kas). Kapatıldı 29.12: Todoist'te tamamlanmış.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "action_type": "Yanıt",
@@ -5500,7 +5552,10 @@
           "mail_thread": "1a1a56f038b9d6e6",
           "due_date": "2026-11-09",
           "text": "Helsinki konaklama rezervasyonu (Apartment Top, 17-19 Kas, 2 kişi) kabul bekliyor. 9 Kas'a kadar kabul edilmezse ilan başkasına gidebilir. Slush ile bağlantılı.",
-          "owner": ""
+          "owner": "",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: 17-19 Kasım konaklaması geçti."
         },
         {
           "action_type": "Başvuru",
@@ -5629,7 +5684,10 @@
           "urgency": "gray",
           "uid": "td_6j66jGMPP6WVmPCh",
           "source": "todoist",
-          "plan_date": "2026-12-02"
+          "plan_date": "2026-12-02",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "NM Roadmap-Timeline yap",
@@ -5950,7 +6008,10 @@
           "plan_date": "2026-10-22",
           "due_date": "2026-10-22",
           "text": "Seçil havaalanı transferi: 23:00 çıkış, 23:45 havaalanında. Takvim kaydı görünmüyor.",
-          "owner": ""
+          "owner": "",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: 22.10 transferi geçti."
         },
         {
           "text": "Turkcell Yeniben faturaları ₺7.624,70, son ödeme 8 Aralık.",
@@ -5989,7 +6050,10 @@
           "urgency": "gray",
           "uid": "td_6j4RVw2phxqFPWGh",
           "source": "todoist",
-          "plan_date": "2026-12-07"
+          "plan_date": "2026-12-07",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "Toplantıya sembolik katılım evrağı: Burak Şen, Hüseyin vb. al kişiden",
@@ -5998,7 +6062,10 @@
           "urgency": "gray",
           "uid": "td_6j665Wvc58Wh3J49",
           "source": "todoist",
-          "plan_date": "2026-12-07"
+          "plan_date": "2026-12-07",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "action_type": "Başvuru",
@@ -6246,7 +6313,10 @@
           "urgency": "gray",
           "uid": "td_6hpm9JRfHvMWrmr9",
           "source": "todoist",
-          "plan_date": "2026-10-22"
+          "plan_date": "2026-10-22",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "action_type": "Ödeme",
@@ -6418,7 +6488,9 @@
           "uid": "td_6j7fmcGxR3pmF7gh",
           "source": "todoist",
           "plan_date": "2026-12-07",
-          "note": "YENİ MAİL 08.12 13:14 (8 Ara 13:13 · Google Takvim · Bildirim: Halil Bey - Emlak İstimlak toplantısı, Sal 8 Ara 2): Bugün 13:15-14:15 Halil Bey ile Emlak İstimlak toplantısı (Beşiktaş Belediyesi, Google Takvim'de kayıtlı)."
+          "note": "YENİ MAİL 08.12 13:14 (8 Ara 13:13 · Google Takvim · Bildirim: Halil Bey - Emlak İstimlak toplantısı, Sal 8 Ara 2): Bugün 13:15-14:15 Halil Bey ile Emlak İstimlak toplantısı (Beşiktaş Belediyesi, Google Takvim'de kayıtlı). Kapatıldı 29.12: Todoist'te tamamlanmış.",
+          "done": true,
+          "doneAt": "2026-12-29 12:00"
         },
         {
           "text": "Cemre'nin karta ödeme yap (~₺120 bin)",
@@ -6427,7 +6499,10 @@
           "urgency": "gray",
           "uid": "td_6j7fprv78qrm2pv9",
           "source": "todoist",
-          "plan_date": "2026-12-07"
+          "plan_date": "2026-12-07",
+          "done": true,
+          "doneAt": "2026-12-29 12:00",
+          "note": "Kapatıldı 29.12: Todoist'te tamamlanmış."
         },
         {
           "text": "F-F Sports devam et",
