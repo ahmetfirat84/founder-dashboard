@@ -6678,15 +6678,8 @@
       ]
     }
   ],
-  "updated": "2026-12-29 16:15",
+  "updated": "2026-12-29 16:20",
   "review": [
-    {
-      "subject": "yeniben karar",
-      "from": "Ersun Oruc <ersunoruc@cpaturk.com.tr>",
-      "date": "2026-12-21T14:21:58.000Z",
-      "thread": "1a29938269a9fa83",
-      "note": "Bilinmeyen gönderen, onay gerekir"
-    },
     {
       "subject": "cemre çıktı",
       "from": "Cemre Yamaner <cemreyamaner@gmail.com>",
@@ -6707,10 +6700,16 @@
       "date": "2026-12-28T13:02:22.000Z",
       "thread": "1a2bcbeb9e8a9340",
       "note": "Bilinmeyen gönderen, onay gerekir"
+    },
+    {
+      "subject": "Ödemeler ve Tescil işlemi hk",
+      "from": "Ersun Oruc <ersunoruc@cpaturk.com.tr>",
+      "date": "2026-12-29T13:19:49.000Z",
+      "thread": "1a2c1f5344179e14",
+      "note": "Bilinmeyen gönderen, onay gerekir"
     }
   ],
   "asistan_seen": [
-    "1a249c5d491e65a6",
     "1a249c89b111761d",
     "1a249c8a5d2cdbd9",
     "1a249d4e38a4ee46",
@@ -7009,7 +7008,8 @@
     "1a2c0f440eaeead0",
     "1a2c0f440fde6fd9",
     "1a2c142b2eae55e1",
-    "1a2c1f106fd20e6c"
+    "1a2c1f106fd20e6c",
+    "1a2c1f5344179e14"
   ],
   "feed_order": [
     "qt5dom",
