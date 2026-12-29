@@ -6146,6 +6146,10 @@
       ],
       "notes": [
         {
+          "text": "Cloudflare (ahmet@yeniben.com): 29 Ara 13:15 UTC yeni IP'den giriş bildirimi (İstanbul, Mac/Chrome). Tanımıyorsa şifre değiştirip 2FA açılmalı. (kaynak: E-posta (29 Ara 16:15): Cloudflare · [Alert] New login from a different IP addre)",
+          "at": "2026-12-29 16:15"
+        },
+        {
           "text": "Make senaryosu 'Gems alarm escalated mesajlar Cemre, Hülya, Selin e-posta' hata verdi: 'startsWith' fonksiyonu bulunamadı (mapping 'content' alanı). Senaryo çalışmaya devam ediyor ama Make'te düzeltilmesi gerekiyor. (kaynak: E-posta (23 Ara 11:58): Make · 🛑 Encountered error in Gems alarm   escalated me)",
           "at": "2026-12-23 11:58"
         },
@@ -6260,10 +6264,6 @@
         {
           "text": "EnskAI destek yanıtı: Claude/ChatGPT connector yalnızca Elite pakette açık, şirket Starter'da. Ek kullanım ücreti yok, veriler AB'de tutuluyor. API tabanlı kendi aracımız hakkında teknik detay istendi, paket yükseltme kararı bekliyor. (kaynak: E-posta (30 Kas 14:36): EnskAI Support · Re: Please switch on the Claude connect)",
           "at": "2026-11-30 14:36"
-        },
-        {
-          "text": "Apps Script 'asistan-mail-to-dashboard' 28-29 Kasım'da 4 kez sunucu hatasıyla çalışamadı; bu sürede gelen e-postalar işlenmemiş olabilir. (kaynak: E-posta (30 Kas 00:31): noreply-apps-scripts-notifications@googl · Summary of fa)",
-          "at": "2026-11-30 00:32"
         }
       ]
     },
@@ -6678,7 +6678,7 @@
       ]
     }
   ],
-  "updated": "2026-12-29 13:05",
+  "updated": "2026-12-29 16:15",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6710,7 +6710,6 @@
     }
   ],
   "asistan_seen": [
-    "1a249c5c65029709",
     "1a249c5d491e65a6",
     "1a249c89b111761d",
     "1a249c8a5d2cdbd9",
@@ -7009,7 +7008,8 @@
     "1a2c0f15ace26cc7",
     "1a2c0f440eaeead0",
     "1a2c0f440fde6fd9",
-    "1a2c142b2eae55e1"
+    "1a2c142b2eae55e1",
+    "1a2c1f106fd20e6c"
   ],
   "feed_order": [
     "qt5dom",
