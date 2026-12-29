@@ -1899,7 +1899,7 @@
       "amount_try": 56.25,
       "urgency": "gray",
       "title": "X (Twitter)",
-      "note": "X aboneliği ₺56,25 çekilemedi: VakıfBank ••3399 kartı. Ödeme yöntemi güncellenmezse abonelik duracak."
+      "note": "X aboneliği ₺56,25 çekilemedi: VakıfBank ••3399 kartı. Ödeme yöntemi güncellenmezse abonelik duracak. YENİ MAİL 30.12 02:55 (30 Ara 02:55 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): VakıfBank 29.12 bildirimi: ••3399 kartında limit yetersiz, işlem reddedildi."
     },
     {
       "action_type": "Ödeme",
@@ -6678,7 +6678,7 @@
       ]
     }
   ],
-  "updated": "2026-12-29 21:30",
+  "updated": "2026-12-30 02:55",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6710,7 +6710,6 @@
     }
   ],
   "asistan_seen": [
-    "1a249c8a5d2cdbd9",
     "1a249d4e38a4ee46",
     "1a24ae1a057f3698",
     "1a24b1512180ab73",
@@ -7009,7 +7008,8 @@
     "1a2c142b2eae55e1",
     "1a2c1f106fd20e6c",
     "1a2c1f5344179e14",
-    "1a2c31126c228271"
+    "1a2c31126c228271",
+    "1a2c43ad3af0ccee"
   ],
   "feed_order": [
     "qt5dom",
