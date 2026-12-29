@@ -3002,6 +3002,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: SportMonks 2026-12-29 no 273900 → https://drive.google.com/file/d/1sBYANA84yUM32Kq8H8z7mhHslAhCTOwD/view?usp=drivesdk",
+          "at": "2026-12-29 21:30"
+        },
+        {
           "text": "Paraşüt e-Fatura bildirimi (29.12): MK Hastane İşletmeleri ve Ticaret A.Ş., ₺30.450 ticari e-Fatura gönderdi. 8 gün içinde (yaklaşık 6 Oca 2027) Paraşüt'te kabul veya red gerekiyor. Tutar, IC Hospital mutabakatındaki Shaun Miles ₺30.450 kalemiyle örtüşüyor olabilir, teyit edilmeli. (kaynak: E-posta (29 Ara 11:39): Paraşüt · Yeni bir e-Faturanız var)",
           "at": "2026-12-29 11:39"
         },
@@ -3115,10 +3119,6 @@
         },
         {
           "text": "Paraşüt haftalık özet (21 Ara): 62 gecikmiş tahsilat faturası ₺834.672,10; 479 gecikmiş gider ₺1.399.268,49. Paraşüt bakiyesi -₺1.924.830,13 görünüyor, kayıtlar mutabakat gerektiriyor. (kaynak: E-posta (21 Ara 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
-          "at": "2026-12-21 04:04"
-        },
-        {
-          "text": "Paraşüt haftalık özet (21 Ara): hesap bakiyesi -1.924.830,13 TL; gecikmiş tahsilat 834.672,10 TL (62 fatura); gecikmiş ödeme 1.399.268,49 TL (479 gider); tüm ödenmemiş gider 2.489.058,52 TL. (kaynak: E-posta (21 Ara 04:04): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-21 04:04"
         }
       ],
@@ -6678,7 +6678,7 @@
       ]
     }
   ],
-  "updated": "2026-12-29 16:20",
+  "updated": "2026-12-29 21:30",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6710,7 +6710,6 @@
     }
   ],
   "asistan_seen": [
-    "1a249c89b111761d",
     "1a249c8a5d2cdbd9",
     "1a249d4e38a4ee46",
     "1a24ae1a057f3698",
@@ -7009,7 +7008,8 @@
     "1a2c0f440fde6fd9",
     "1a2c142b2eae55e1",
     "1a2c1f106fd20e6c",
-    "1a2c1f5344179e14"
+    "1a2c1f5344179e14",
+    "1a2c31126c228271"
   ],
   "feed_order": [
     "qt5dom",
