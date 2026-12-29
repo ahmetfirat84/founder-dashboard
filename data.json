@@ -2964,6 +2964,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (28 Aralık): Garanti hesabından CG Yeminli Mali Müşavirlik'e ₺50.000 ödeme + ₺8,38 kesinti çıktı; Paraşüt'te 1 işlem eşleşmemiş, banka hesabından eşleştirilmeli. (kaynak: E-posta (29 Ara 09:47): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-29 09:47"
+        },
+        {
           "text": "Paraşüt bildirimi (28 Aralık, Garanti): CG Yeminli Mali Müşavirlik'e ₺50.000 fatura bakiyesi ödemesi ve ₺8,38 kesinti yapıldı; banka işlemi Paraşüt'e aktarıldı, 1 işlem eşleşmemiş. (kaynak: E-posta (29 Ara 09:47): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-29 09:47"
         },
@@ -3078,10 +3082,6 @@
         {
           "text": "Paraşüt 18 Aralık banka bildirimi: -455,50 TL İşCep kart borç ödemesi, +5.429,91 TL döviz satış virmanı girişi; 2 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (19 Ara 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-19 09:47"
-        },
-        {
-          "text": "Paraşüt bildirimi: 18 Aralık 2026'da Garanti hesabına 100 € para girişi (CEP ŞUBE, gönderen Ahmet Faruk Fırat) Paraşüt'te eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmesi gerekiyor. (kaynak: E-posta (19 Ara 08:29): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-19 08:29"
         }
       ],
       "drawer": [
@@ -6610,7 +6610,6 @@
     }
   ],
   "asistan_seen": [
-    "1a246730789cca75",
     "1a246a036ce5ba9c",
     "1a2482a910b58db3",
     "1a249c5c6988ccd0",
@@ -6909,7 +6908,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFCRTk2QzM1OTExNzI1MThFNjgA",
     "1a2bd6c308bbb021",
     "1a2c0017ec5a8030",
-    "1a2c08dbadb18888"
+    "1a2c08dbadb18888",
+    "1a2c08dc64da282a"
   ],
   "feed_order": [
     "qt5dom",
