@@ -4720,7 +4720,9 @@
           "urgency": "gray",
           "owner": "",
           "source": "email",
-          "id": "1a24862d00b8f355"
+          "id": "1a24862d00b8f355",
+          "uid": "etn8hs",
+          "note": "YENİ MAİL 29.12 13:05 (29 Ara 13:05 · Selin Sezgin · Invitation: Eaudessey Savage GS surgery with Dr Toygar @ Mon): Ameliyat takvimi: 4 Oca 2027 06:30-11:00, İstanbul Cerrahi Hastanesi, Dr Toygar (Selin Sezgin davetiyesi)."
         },
         {
           "text": "Satışçı performans raporunu tekrar aktif et (live olsun)",
@@ -6676,7 +6678,7 @@
       ]
     }
   ],
-  "updated": "2026-12-29 11:39",
+  "updated": "2026-12-29 13:05",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6708,7 +6710,6 @@
     }
   ],
   "asistan_seen": [
-    "1a249c5d23820248",
     "1a249c5c65029709",
     "1a249c5d491e65a6",
     "1a249c89b111761d",
@@ -7007,7 +7008,8 @@
     "1a2c08dc64da282a",
     "1a2c0f15ace26cc7",
     "1a2c0f440eaeead0",
-    "1a2c0f440fde6fd9"
+    "1a2c0f440fde6fd9",
+    "1a2c142b2eae55e1"
   ],
   "feed_order": [
     "qt5dom",
