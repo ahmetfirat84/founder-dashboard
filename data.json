@@ -1931,7 +1931,13 @@
       "amount_try": 97667.1,
       "due_date": "2026-12-30",
       "title": "IC Hospital",
-      "note": "Nurcan Sarıbal mutabakat e-postası: 1011489 Shaun Miles ₺30.450 (obezite hazırlık, 22.12); 1011490 Jealana Heather-Lotomau ₺67.217,10 (25.12, €1.200 x 54,9365 kur). Mutabakat onayı sonrası faturalar kesilecek, bakiyenin çarşambaya kadar kapatılması istendi. YENİ MAİL 28.12 18:33 (28 Ara 18:33 · Finance New Me · Re: New Me bakiye hkk.): 28.12 Finance New Me: mutabakat onaylandı, faturalar kesilebilir."
+      "note": "Nurcan Sarıbal mutabakat e-postası: 1011489 Shaun Miles ₺30.450 (obezite hazırlık, 22.12); 1011490 Jealana Heather-Lotomau ₺67.217,10 (25.12, €1.200 x 54,9365 kur). Mutabakat onayı sonrası faturalar kesilecek, bakiyenin çarşambaya kadar kapatılması istendi. YENİ MAİL 28.12 18:33 (28 Ara 18:33 · Finance New Me · Re: New Me bakiye hkk.): 28.12 Finance New Me: mutabakat onaylandı, faturalar kesilebilir. FATURA FARKI: Gelen fatura ₺67.217, satır tutarı ₺97.667 (fark ₺30.450). FATURA FARKI: Gelen fatura ₺30.450, satır tutarı ₺97.667 (fark ₺67.217). YENİ MAİL 29.12 11:36 (29 Ara 11:36 · Nurcan Sarıbal · RE: New Me bakiye hkk.): 29.12 Nurcan Sarıbal 2 fatura gönderdi: MKY2026000000934 ₺67.217,10 (Jealana Heather Lotomau) + MKY2026000000933 ₺30.450 (Shaun Miles); toplam ₺97.667,10 mutabakat tutarıyla aynı.",
+      "invoice": {
+        "no": "MKY2026000000933",
+        "date": "2026-12-29",
+        "amount_try": 30450,
+        "drive_url": "https://drive.google.com/file/d/13i6vieteCVhoenWOBGl7TDdDpz4ZA1zB/view?usp=drivesdk"
+      }
     },
     {
       "action_type": "Ödeme",
@@ -2964,6 +2970,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: IC Hospital (MK Hastane) 2026-12-29 no MKY2026000000934 ₺67.217 → https://drive.google.com/file/d/13i6vieteCVhoenWOBGl7TDdDpz4ZA1zB/view?usp=drivesdk",
+          "at": "2026-12-29 11:36"
+        },
+        {
           "text": "Paraşüt bildirimi (28 Aralık): Garanti hesabından CG Yeminli Mali Müşavirlik'e ₺50.000 ödeme + ₺8,38 kesinti çıktı; Paraşüt'te 1 işlem eşleşmemiş, banka hesabından eşleştirilmeli. (kaynak: E-posta (29 Ara 09:47): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-29 09:47"
         },
@@ -3077,10 +3087,6 @@
         },
         {
           "text": "Paraşüt 18 Ara banka bildirimi: 2 işlem eşleşmemiş (İşCep kart borç ödemesi -455,50 TL, döviz virman +5.429,91 TL). Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (19 Ara 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-19 09:47"
-        },
-        {
-          "text": "Paraşüt 18 Aralık banka bildirimi: -455,50 TL İşCep kart borç ödemesi, +5.429,91 TL döviz satış virmanı girişi; 2 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (19 Ara 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-19 09:47"
         }
       ],
@@ -6578,7 +6584,7 @@
       ]
     }
   ],
-  "updated": "2026-12-29 09:47",
+  "updated": "2026-12-29 11:36",
   "review": [
     {
       "subject": "yeniben karar",
@@ -6610,7 +6616,6 @@
     }
   ],
   "asistan_seen": [
-    "1a246a036ce5ba9c",
     "1a2482a910b58db3",
     "1a249c5c6988ccd0",
     "1a249c5d23820248",
@@ -6909,7 +6914,8 @@
     "1a2bd6c308bbb021",
     "1a2c0017ec5a8030",
     "1a2c08dbadb18888",
-    "1a2c08dc64da282a"
+    "1a2c08dc64da282a",
+    "1a2c0f15ace26cc7"
   ],
   "feed_order": [
     "qt5dom",
