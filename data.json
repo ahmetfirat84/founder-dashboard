@@ -1988,6 +1988,23 @@
       "due_date": "2026-12-28",
       "title": "Vergi Dairesi (Muhtasar Kasım 2026)",
       "note": "CPA Türk maili: Kasım 2026 muhtasar son ödeme 28.12.2026; tahakkuk fişi ekte yok, tutarı Yasemin Hanım'dan iste."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Fatura",
+      "party": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
+      "amount": "₺67.217,10",
+      "due": "8 gün içinde kabul/red (Paraşüt e-Fatura)",
+      "uid": "a2jal4",
+      "source": "mail-gelen",
+      "origin": "E-posta (29 Ara 11:39): Paraşüt · Yeni bir e-Faturanız var",
+      "wamid": "1a2c0f440fde6fd9",
+      "mail_thread": "1a2c0f440eaeead0",
+      "imp": "high",
+      "amount_try": 67217.1,
+      "due_date": "2027-01-06",
+      "title": "MK Hastane İşletmeleri ve Ticaret A.Ş.",
+      "note": "MK Hastane İşletmeleri ve Ticaret A.Ş.'den ticari e-Fatura (₺67.217,10). Paraşüt'te 8 gün içinde kabul veya red edilmesi gerekiyor."
     }
   ],
   "departments": [
@@ -6616,7 +6633,6 @@
     }
   ],
   "asistan_seen": [
-    "1a249c5c6988ccd0",
     "1a249c5d23820248",
     "1a249c5c65029709",
     "1a249c5d491e65a6",
@@ -6915,7 +6931,8 @@
     "1a2c08dbadb18888",
     "1a2c08dc64da282a",
     "1a2c0f15ace26cc7",
-    "1a2c0f440eaeead0"
+    "1a2c0f440eaeead0",
+    "1a2c0f440fde6fd9"
   ],
   "feed_order": [
     "qt5dom",
