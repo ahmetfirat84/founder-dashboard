@@ -2652,7 +2652,8 @@
           "imp": "high",
           "due_date": "2026-11-15",
           "text": "Güncel imza sirkülerini Garanti şubesine ilet; yoksa 15.11.2026'dan itibaren Yetkilendirme Yöneticisi ürünü kullanılamaz.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 30.12 14:22 (30 Ara 14:21 · Aysenur Bas (Kobi Merkezi Musteri Hizmet · RE: [EXTERNAL]Güncel imza sirkül): 30 Aralık: Garanti müşteri hizmetleri imza sirkülerinin tanımlanması için işlem başlattı (Yeniben Elektronik)."
         },
         {
           "action_type": "Yanıt",
@@ -6782,7 +6783,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 13:27",
+  "updated": "2026-12-30 14:22",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6814,7 +6815,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24fe7f65c1b226",
     "1a24fe824ba13361",
     "1a24feb48732f46b",
     "1a19b9942825aa0d",
@@ -7113,7 +7113,8 @@
     "1a2c5da1d79352eb",
     "1a2c5eeea6368f02",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFDNzU3MzgwNzBGNUQwQjQ2MDYA",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzNTUxMTBEMTA3QTg4QjQ3ODgA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzNTUxMTBEMTA3QTg4QjQ3ODgA",
+    "1a2c6af5c37a8f8b"
   ],
   "feed_order": [
     "qt5dom",
