@@ -3026,6 +3026,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 29.12 banka işlemleri aktarıldı. İş Bankası: -₺16.549 İşCep kart borç ödemesi, +₺15.000 Yeniben Elektronik FAST girişi. Paraşüt'te 2 işlem eşleştirilmeyi bekliyor. (kaynak: E-posta (30 Ara 09:39): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-30 09:40"
+        },
+        {
           "text": "Paraşüt bildirimi (29 Aralık): İş Bankası hesabından ₺16.549 İşCep kredi kartı borç ödemesi çıktı, Yeniben Elektronik'ten ₺15.000 FAST girişi var; 2 işlem Paraşüt'te eşleştirilmemiş. (kaynak: E-posta (30 Ara 09:39): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-30 09:40"
         },
@@ -3140,10 +3144,6 @@
         {
           "text": "📎 belge arşivlendi: İş Bankası 2026-12-21 → https://drive.google.com/file/d/1Au8uXyK54KJaWJz4aO3HEVHD0eGbHbFC/view?usp=drivesdk",
           "at": "2026-12-21 14:14"
-        },
-        {
-          "text": "İş Bankası Sema Avcı (21.12) şube dışında; döviz satışı ve TL ödeme talimatı talepleri için yönlendirilen adresler: cannur.turkseven, ahmet.boyner, can.arslan3, fatih.ozpolat, mert.meric (@isbank.com.tr). (kaynak: E-posta (21 Ara 11:34): Sema Avcı · Otomatik yanıt: Döviz satışı ve TL ödeme tal)",
-          "at": "2026-12-21 11:35"
         }
       ],
       "drawer": [
@@ -6814,7 +6814,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24e508da7ce6cb",
     "1a24e7d963d6b25a",
     "1a24ef5e293afea8",
     "1a24f79ba7513319",
@@ -7113,7 +7112,8 @@
     "1a2c43a4558e8ef2",
     "1a2c51e415a30cba",
     "1a2c5252beaa9bb6",
-    "1a2c5ad1915ef8f2"
+    "1a2c5ad1915ef8f2",
+    "1a2c5ad2a8e19582"
   ],
   "feed_order": [
     "qt5dom",
