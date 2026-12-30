@@ -797,7 +797,7 @@
       "amount_try": 2508,
       "urgency": "gray",
       "title": "Allianz Sigorta",
-      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi. YENİ MAİL 25.12 07:12 (25 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25.12 VakıfBank bildirimi: ₺4.430,97 Allianz işlemi için de ••3399 kartında limit yetersiz. 25.12: VakıfBank ••3399'da ₺4.430,97 Allianz çekimi limit yetersizliğinden reddedildi; 26.12'de 24.12 vadesi için tahsilat makbuzu geldi (tutar yok, teyit et). YENİ MAİL 28.12 07:12 (28 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 VakıfBank mail: ••3399 kartında Allianz için ₺4.430,97 işlem limit yetersizliğiyle reddedildi. YENİ MAİL 29.12 07:14 (29 Ara 07:14 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 29 Ara VakıfBank bildirimi: Allianz için ₺4.430,97 işlemi de ••3399 kartında limit yetersizliğinden reddedildi."
+      "note": "Allianz Sigorta 2.508 TL işlemi VakıfBank şirket kartı ••3399 limit yetersizliğinden çekilemedi. Limit artırımı ya da başka ödeme yöntemi gerekli (aynı kartta Adobe ₺557,50 da takılı, r20). YENİ MAİL 08.12 07:09 (8 Ara 07:09 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 08.12 VakıfBank bildirimi: ••3399 kartında limit yetersizliği nedeniyle ₺2.508 Allianz işlemi yine çekilemedi. YENİ MAİL 09.12 07:08 (9 Ara 07:08 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 9 Ara 04:08'de VakıfBank'tan limit yetersizliği bildirimi tekrar geldi (₺2.508, ••3399). YENİ MAİL 10.12 07:03 (10 Ara 07:03 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 10 Ara'da VakıfBank ••3399 limit yetersizliği bildirimi tekrarlandı (₺2.508, Allianz). YENİ MAİL 14.12 06:58 (14 Ara 06:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 14.12 VakıfBank bildirimi: ••3399 kartında limit yetersiz, Allianz ₺2.508 işlemi tekrar reddedildi. 15.12'de ₺2.508 Allianz işlemi limit yetersizliğinden yine reddedildi. YENİ MAİL 25.12 07:12 (25 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25.12 VakıfBank bildirimi: ₺4.430,97 Allianz işlemi için de ••3399 kartında limit yetersiz. 25.12: VakıfBank ••3399'da ₺4.430,97 Allianz çekimi limit yetersizliğinden reddedildi; 26.12'de 24.12 vadesi için tahsilat makbuzu geldi (tutar yok, teyit et). YENİ MAİL 28.12 07:12 (28 Ara 07:12 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 VakıfBank mail: ••3399 kartında Allianz için ₺4.430,97 işlem limit yetersizliğiyle reddedildi. YENİ MAİL 29.12 07:14 (29 Ara 07:14 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 29 Ara VakıfBank bildirimi: Allianz için ₺4.430,97 işlemi de ••3399 kartında limit yetersizliğinden reddedildi. YENİ MAİL 30.12 07:11 (30 Ara 07:11 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): VakıfBank bildirimi (30 Aralık): kart ••3399 ile Allianz Sigorta'ya ₺4.430,97 işlem için limit yetersiz, çekim gerçekleşmedi."
     },
     {
       "action_type": "Ödeme",
@@ -6678,7 +6678,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 07:04",
+  "updated": "2026-12-30 07:11",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6710,7 +6710,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24b1512180ab73",
     "1a24e072228a1edb",
     "1a24e508da7ce6cb",
     "1a24e7d963d6b25a",
@@ -7009,7 +7008,8 @@
     "1a2c31126c228271",
     "1a2c43ad3af0ccee",
     "1a2c43a4558e8ef2",
-    "1a2c51e415a30cba"
+    "1a2c51e415a30cba",
+    "1a2c5252beaa9bb6"
   ],
   "feed_order": [
     "qt5dom",
