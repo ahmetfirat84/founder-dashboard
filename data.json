@@ -1822,7 +1822,7 @@
       "amount": "₺123.150 (kalan; ₺50.000 ödendi 28.12)",
       "due": "Yıl sonu (31 Ara)",
       "due_date": "2026-12-31",
-      "note": "Ersun 29.12: kalan ₺123.150, yıl sonuna kadar kapatılması isteniyor. KISMİ ÖDEME 2026-12-28: ₺50.000. Borç planındaki taksitler bu tutarın içinde, ayrıca toplanmamalı. Dekont: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk",
+      "note": "Ersun 29.12: kalan ₺123.150, yıl sonuna kadar kapatılması isteniyor. KISMİ ÖDEME 2026-12-28: ₺50.000. Borç planındaki taksitler bu tutarın içinde, ayrıca toplanmamalı. Dekont: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk 2026-12-30 dekont: ₺50.000 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/1YbXGtLYF6sylMxEJSUkS5MKjWC6JFzR9/view?usp=drivesdk",
       "uid": "li6nfh",
       "proof": "2026-12-28 Garanti'den ₺50.000 (+₺8,38) CG YMM'ye; Drive dekont 2026-12-28_CPA-Turk_50000TL; Ersun 29.12 bakiyeyi ₺173.150'den ₺123.150'ye indirdi"
     },
@@ -6782,7 +6782,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 10:52",
+  "updated": "2026-12-30 12:54",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6814,7 +6814,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24fce6d26311a9",
     "1a24fe7e97fbb542",
     "1a24fe7f65c1b226",
     "1a24fe824ba13361",
@@ -7113,7 +7112,8 @@
     "1a2c5b4c15bf9340",
     "1a2c5b4cd8877778",
     "1a2c5da1d79352eb",
-    "1a2c5eeea6368f02"
+    "1a2c5eeea6368f02",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFDNzU3MzgwNzBGNUQwQjQ2MDYA"
   ],
   "feed_order": [
     "qt5dom",
