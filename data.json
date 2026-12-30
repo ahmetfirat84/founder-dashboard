@@ -2018,6 +2018,21 @@
       "due": "28 Şub 2027",
       "due_date": "2027-02-28",
       "note": "En alt barem tutarı; 2026 brüt satış belgesi (YMM/SMMM onaylı) gönderilmezse ₺343.728. Mail: 29.12 HİB."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "HİB aidat",
+      "party": "HİB (Hizmet İhracatçıları Birliği)",
+      "amount": "",
+      "due": "KEP'ten tutar ve vade kontrol edilecek",
+      "uid": "yt6o9c",
+      "source": "mail-gelen",
+      "origin": "E-posta (30 Ara 15:53): kep.bilgilendirme@bilgi.ptt.gov.tr · PTTKEP adresinize yeni bir KEP iletisi gelmiştir.",
+      "wamid": "1a2c70336ac16279",
+      "mail_thread": "1a2c70336ac16279",
+      "urgency": "gray",
+      "title": "HİB (Hizmet İhracatçıları Birliği)",
+      "note": "2027 yılı üyelik aidatları hakkında HİB'den Yeniben KEP hesabına 30.12.2026 15:46'da ileti geldi; tutar KEP'te, KEP iletisi 31.12'de okunmuş sayılır."
     }
   ],
   "departments": [
@@ -6803,7 +6818,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 15:39",
+  "updated": "2026-12-30 15:53",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6835,7 +6850,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25046a718fc6a2",
     "1a25086789c24787",
     "1a2508687d54bd53",
     "1a250a83adf853fd",
@@ -7134,7 +7148,8 @@
     "1a2c6be8ec14f206",
     "1a2c6e677e2cd5f7",
     "1a2c6f184d33c790",
-    "1a2c6f5e163b2c3c"
+    "1a2c6f5e163b2c3c",
+    "1a2c70336ac16279"
   ],
   "feed_order": [
     "qt5dom",
