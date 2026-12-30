@@ -4170,7 +4170,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-30 08:31",
+      "updated": "2026-12-31 01:50",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -4544,6 +4544,22 @@
           "uid": "td_6jGxxHPH28vcM569",
           "source": "todoist",
           "plan_date": "2026-12-30"
+        },
+        {
+          "action_type": "Belge",
+          "category": "",
+          "party": "IARC / Google Play",
+          "amount": "",
+          "due": "",
+          "uid": "k02n64",
+          "source": "mail-gelen",
+          "origin": "E-posta (31 Ara 01:50): IARC Content Ratings · IARC Live Rating Notice: My NewMe",
+          "wamid": "1a2c925b5227e424",
+          "mail_thread": "1a2c925b5227e424",
+          "imp": "low",
+          "urgency": "gray",
+          "text": "My NewMe (Yeniben) IARC yaş derecelendirmesi Google Play'de yayınlandı (Global Rating ID 2db04263-c0a1-8474-8110-3fe6d1479e3d); yanlışsa rating check talebi açılabilir.",
+          "owner": ""
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -6881,7 +6897,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 01:25",
+  "updated": "2026-12-31 01:50",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6913,7 +6929,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2541ede5d30d36",
     "1a2541eed73538fa",
     "1a254268b5c4b9c1",
     "1a25452763d83b1b",
@@ -7212,7 +7227,8 @@
     "1a2c79e140e21513",
     "1a2c850d2e92e236",
     "1a2c851408626da5",
-    "1a2c90eb29b1bcaa"
+    "1a2c90eb29b1bcaa",
+    "1a2c925b5227e424"
   ],
   "feed_order": [
     "qt5dom",
