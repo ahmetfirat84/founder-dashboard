@@ -2033,6 +2033,22 @@
       "urgency": "gray",
       "title": "HİB (Hizmet İhracatçıları Birliği)",
       "note": "2027 yılı üyelik aidatları hakkında HİB'den Yeniben KEP hesabına 30.12.2026 15:46'da ileti geldi; tutar KEP'te, KEP iletisi 31.12'de okunmuş sayılır."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "HealthTürkiye",
+      "amount": "",
+      "due": "30 Oca 2027",
+      "uid": "qr9qs8",
+      "source": "mail-gelen",
+      "origin": "E-posta (30 Ara 18:42): HealthTurkiye · HealthTürkiye 2027 Yılı Üyelik Ödeme Bilgilendirmesi",
+      "wamid": "1a2c79e140e21513",
+      "mail_thread": "1a2c79e140e21513",
+      "imp": "high",
+      "due_date": "2027-01-30",
+      "title": "HealthTürkiye",
+      "note": "HealthTürkiye 2027 yılı portal üyelik ödemesi; tutar e-postada yok. Ödeme ekranına portalın kendi adresinden girerek ulaşın. Ödenmezse portal üyeliği pasife alınır."
     }
   ],
   "departments": [
@@ -6849,7 +6865,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 18:01",
+  "updated": "2026-12-30 18:43",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6881,7 +6897,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2511ceda7e526e",
     "1a251a72f66c134e",
     "1a251f788ed42436",
     "1a253d78b0c6797c",
@@ -7180,7 +7195,8 @@
     "1a2c71e704e60530",
     "1a2c7570f42c8489",
     "1a2c770c125ff3d9",
-    "1a2c777c49cacb1e"
+    "1a2c777c49cacb1e",
+    "1a2c79e140e21513"
   ],
   "feed_order": [
     "qt5dom",
