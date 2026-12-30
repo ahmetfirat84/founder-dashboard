@@ -5254,6 +5254,10 @@
       "summary": "HubSpot'ta Facebook sayfa bağlantısı koptu; Ekim'den kalan açık işler gecikmiş",
       "notes": [
         {
+          "text": "Google Search Console (30 Ara): newme.care'de bazı sayfalar 'noindex' etiketi nedeniyle indexlenmiyor. Kasıtlı değilse etiket kaldırılmalı. (kaynak: E-posta (31 Ara 01:25): Google Search Console Team · New reasons prevent pages f)",
+          "at": "2026-12-31 01:25"
+        },
+        {
           "text": "f-fsport.com: Search Console, sitemap'teki bazı sayfaların 'Page with redirect' nedeniyle indexlenmediğini bildirdi; yönlendirmeler kontrol edilmeli. (kaynak: E-posta (24 Ara 05:33): Google Search Console Team · New reasons prevent pages i)",
           "at": "2026-12-24 05:34"
         },
@@ -5368,10 +5372,6 @@
         {
           "text": "Instagram reel linki: https://www.instagram.com/reel/De4kdJeBD8E/?cplk=MWQzbHFjd3VjM2lrNw== (kaynak: WhatsApp (25 Eki 07:44, yazılı))",
           "at": "2026-10-25 07:44"
-        },
-        {
-          "text": "Instagram linki: https://www.instagram.com/p/DeE6ATnkZHh/?img_index=2&exln=Y3NzNW54dzVlNXZl (kaynak: WhatsApp (25 Eki 07:41, yazılı))",
-          "at": "2026-10-25 07:41"
         }
       ]
     },
@@ -6881,7 +6881,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 22:33",
+  "updated": "2026-12-31 01:25",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6913,7 +6913,6 @@
     }
   ],
   "asistan_seen": [
-    "1a253d78b0c6797c",
     "1a2541ede5d30d36",
     "1a2541eed73538fa",
     "1a254268b5c4b9c1",
@@ -7212,7 +7211,8 @@
     "1a2c777c49cacb1e",
     "1a2c79e140e21513",
     "1a2c850d2e92e236",
-    "1a2c851408626da5"
+    "1a2c851408626da5",
+    "1a2c90eb29b1bcaa"
   ],
   "feed_order": [
     "qt5dom",
