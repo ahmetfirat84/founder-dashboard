@@ -3042,6 +3042,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "30 Aralık 12:52 QNB bildirimi: Yeniben Elektronik Hizmetler'den Ahmet Faruk Fırat'ın hesabına FAST ile ₺14.500 gelmiş. Ödeme nedeni netleştirilip muhasebe kaydı (ortak cari/borç-alacak) yapılmalı. (kaynak: E-posta (30 Ara 15:52): QNB · QNB - Fast Para transferi bildiriminiz)",
+          "at": "2026-12-30 15:53"
+        },
+        {
           "text": "iyzico toplu ödeme: Yeniben hesabına 547,23 EUR yatırıldı (6 POS işlemi: 57,60 + 92,16 + 57,60 + 99,85 + 144,01 + 96,01 EUR), 30.12.2026. (kaynak: E-posta (30 Ara 10:28): iyzico · Toplu ödemeniz gerçekleştirildi)",
           "at": "2026-12-30 10:29"
         },
@@ -3156,10 +3160,6 @@
         {
           "text": "Paraşüt bildirimi (24 Ara): Garanti 23 Ara'da €50 döviz satışı (Mobil DÖVİZ SATIŞ) işlemi aktarıldı; Paraşüt'te 1 eşleşmemiş işlem var, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:27"
-        },
-        {
-          "text": "Yahoo DMARC aggregate raporu (andnewme.com, 23 Ara): bilgi amaçlı, aksiyon gerektirmiyor. (kaynak: E-posta (23 Ara 10:49): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Su)",
-          "at": "2026-12-23 11:24"
         }
       ],
       "drawer": [
@@ -6850,7 +6850,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25086789c24787",
     "1a2508687d54bd53",
     "1a250a83adf853fd",
     "1a250c8909c80403",
@@ -7149,7 +7148,8 @@
     "1a2c6e677e2cd5f7",
     "1a2c6f184d33c790",
     "1a2c6f5e163b2c3c",
-    "1a2c70336ac16279"
+    "1a2c70336ac16279",
+    "1a2c702bf06d0a7c"
   ],
   "feed_order": [
     "qt5dom",
