@@ -3386,7 +3386,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-30 08:31",
+      "updated": "2026-12-30 15:22",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3970,6 +3970,21 @@
           "id": "1a2c152cb84ed705",
           "due_date": "2027-02-28",
           "feed": false
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "HİB",
+          "party": "Hizmet İhracatçıları Birliği",
+          "amount": "",
+          "due": "Süre ekteki yazıda",
+          "uid": "jli84s",
+          "source": "mail-gelen",
+          "origin": "E-posta (30 Ara 15:12): Hizmet İhracatçıları Birliği Genel Sekre · TİM KOLOMBİYA (BOGOTA) TİCARET HEYETİ 13-18 NİSAN 202",
+          "wamid": "1a2c6e677e2cd5f7",
+          "mail_thread": "1a2c6e677e2cd5f7",
+          "urgency": "gray",
+          "text": "TİM Kolombiya (Bogota) Ticaret Heyeti 13-18 Nisan 2027 katılım yazısı (HİB 38498141-TİM.HİB.GSK.Kİ.2026/466-11249): ekteki yazıyı oku, katılım kararı ver.",
+          "owner": ""
         }
       ],
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
@@ -6787,7 +6802,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 14:38",
+  "updated": "2026-12-30 15:22",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6819,7 +6834,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24feb48732f46b",
     "1a19b9942825aa0d",
     "1a1a20e0c9b8f3f6",
     "1a25046a718fc6a2",
@@ -7118,7 +7132,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFDNzU3MzgwNzBGNUQwQjQ2MDYA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzNTUxMTBEMTA3QTg4QjQ3ODgA",
     "1a2c6af5c37a8f8b",
-    "1a2c6be8ec14f206"
+    "1a2c6be8ec14f206",
+    "1a2c6e677e2cd5f7"
   ],
   "feed_order": [
     "qt5dom",
