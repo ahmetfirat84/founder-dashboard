@@ -6146,6 +6146,10 @@
       ],
       "notes": [
         {
+          "text": "DMARC aggregate raporu (andnewme.com, 28 Aralık 2026 verisi, Microsoft): bilgi amaçlı, işlem gerekmiyor. (kaynak: E-posta (30 Ara 07:03): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
+          "at": "2026-12-30 07:04"
+        },
+        {
           "text": "Cloudflare (ahmet@yeniben.com): 29 Ara 13:15 UTC yeni IP'den giriş bildirimi (İstanbul, Mac/Chrome). Tanımıyorsa şifre değiştirip 2FA açılmalı. (kaynak: E-posta (29 Ara 16:15): Cloudflare · [Alert] New login from a different IP addre)",
           "at": "2026-12-29 16:15"
         },
@@ -6260,10 +6264,6 @@
         {
           "text": "Cloudflare: 1 Aralık 2026'dan itibaren Observability (log/trace) ücretlendirmesi GB bazlı oluyor. Workers Paid hesapta dahil kotanın üstü ücretli olacak; kullanımı kontrol et. (kaynak: E-posta (30 Kas 19:00): Cloudflare · [Notice] Cloudflare Observability pricing c)",
           "at": "2026-11-30 19:01"
-        },
-        {
-          "text": "EnskAI destek yanıtı: Claude/ChatGPT connector yalnızca Elite pakette açık, şirket Starter'da. Ek kullanım ücreti yok, veriler AB'de tutuluyor. API tabanlı kendi aracımız hakkında teknik detay istendi, paket yükseltme kararı bekliyor. (kaynak: E-posta (30 Kas 14:36): EnskAI Support · Re: Please switch on the Claude connect)",
-          "at": "2026-11-30 14:36"
         }
       ]
     },
@@ -6678,7 +6678,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 02:55",
+  "updated": "2026-12-30 07:04",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6710,7 +6710,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24ae1a057f3698",
     "1a24b1512180ab73",
     "1a24e072228a1edb",
     "1a24e508da7ce6cb",
@@ -7009,7 +7008,8 @@
     "1a2c1f5344179e14",
     "1a2c31126c228271",
     "1a2c43ad3af0ccee",
-    "1a2c43a4558e8ef2"
+    "1a2c43a4558e8ef2",
+    "1a2c51e415a30cba"
   ],
   "feed_order": [
     "qt5dom",
