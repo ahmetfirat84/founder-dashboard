@@ -4455,6 +4455,10 @@
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
       "notes": [
         {
+          "text": "iyzico (30.12): güncel imza sirküleri panele eklendi, teyit geldi. (kaynak: E-posta (30 Ara 14:38): basvuru · RE: Güncel imza sirküleri - Yeniben Elektronik)",
+          "at": "2026-12-30 14:38"
+        },
+        {
           "text": "Google Play bildirimi (22 Ara): 31 Aralık 2026'dan itibaren Türkiye'de hizmet ücreti %10'a düşüyor ve billing choice programı genişliyor. Zorunlu bir işlem yok, katılım isteğe bağlı. (kaynak: E-posta (23 Ara 00:33): Google Play · Upcoming service fee updates and billing c)",
           "at": "2026-12-23 00:34"
         },
@@ -6783,7 +6787,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 14:22",
+  "updated": "2026-12-30 14:38",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6815,7 +6819,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24fe824ba13361",
     "1a24feb48732f46b",
     "1a19b9942825aa0d",
     "1a1a20e0c9b8f3f6",
@@ -7114,7 +7117,8 @@
     "1a2c5eeea6368f02",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUNEFDNzU3MzgwNzBGNUQwQjQ2MDYA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EzNTUxMTBEMTA3QTg4QjQ3ODgA",
-    "1a2c6af5c37a8f8b"
+    "1a2c6af5c37a8f8b",
+    "1a2c6be8ec14f206"
   ],
   "feed_order": [
     "qt5dom",
