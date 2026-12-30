@@ -1917,7 +1917,7 @@
       "amount_try": 499.99,
       "urgency": "gray",
       "title": "Netflix (VakıfBank ••3399)",
-      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor. YENİ MAİL 28.12 11:39 (28 Ara 11:39 · Netflix · Ödeme işlemi başarısız oldu): 28.12 Netflix tekrar ödeme onaylanmadı (VakıfBank ••3399), ödeme yönteminin güncellenmesi gerekiyor YENİ MAİL 28.12 11:41 (28 Ara 11:40 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 08:40 VakıfBank bildirimi: ••3399 kartında limit yetersizliği yine tekrarlandı, ₺499,99"
+      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor. YENİ MAİL 28.12 11:39 (28 Ara 11:39 · Netflix · Ödeme işlemi başarısız oldu): 28.12 Netflix tekrar ödeme onaylanmadı (VakıfBank ••3399), ödeme yönteminin güncellenmesi gerekiyor YENİ MAİL 28.12 11:41 (28 Ara 11:40 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 08:40 VakıfBank bildirimi: ••3399 kartında limit yetersizliği yine tekrarlandı, ₺499,99 YENİ MAİL 30.12 10:52 (30 Ara 10:51 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 30.12 07:51 VakıfBank'tan yeni bildirim: ••3399 kartında limit yetersizliği, işlem tekrar reddedildi."
     },
     {
       "action_type": "Ödeme",
@@ -6782,7 +6782,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 10:29",
+  "updated": "2026-12-30 10:52",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6814,7 +6814,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24f9676f3f9dd4",
     "1a24fce6d26311a9",
     "1a24fe7e97fbb542",
     "1a24fe7f65c1b226",
@@ -7113,7 +7112,8 @@
     "1a2c5ad2a8e19582",
     "1a2c5b4c15bf9340",
     "1a2c5b4cd8877778",
-    "1a2c5da1d79352eb"
+    "1a2c5da1d79352eb",
+    "1a2c5eeea6368f02"
   ],
   "feed_order": [
     "qt5dom",
