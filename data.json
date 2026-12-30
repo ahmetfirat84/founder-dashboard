@@ -4457,7 +4457,7 @@
           "due_date": "2026-12-26",
           "text": "E-imza kullanım süresi 26.12.2026 17:04'te doluyor. Yenileme başvurusu e-Devlet'te onaylanacak; imza fiziken ofise götürülmeli.",
           "owner": "",
-          "note": "YENİ MAİL 30.12 15:34 (30 Ara 15:34 · E-İmzatr A.Ş. · Nitelikli Elektronik Sertifika Başvurusu): 30 Ara'da yenileme başvurusu alındı (BSN-D57E61ED); e-Devlet'ten başvuruya onay verilmesi gerekiyor. YENİ MAİL 30.12 15:39 (30 Ara 15:38 · E-IMZATR · E-imza Başvurunuz Onaylandı): 30.12 mail: e-imza yenileme başvurusu onaylandı; imza en yakın sürede teslimat tipine göre teslim edilecek."
+          "note": "YENİ MAİL 30.12 15:34 (30 Ara 15:34 · E-İmzatr A.Ş. · Nitelikli Elektronik Sertifika Başvurusu): 30 Ara'da yenileme başvurusu alındı (BSN-D57E61ED); e-Devlet'ten başvuruya onay verilmesi gerekiyor. YENİ MAİL 30.12 15:39 (30 Ara 15:38 · E-IMZATR · E-imza Başvurunuz Onaylandı): 30.12 mail: e-imza yenileme başvurusu onaylandı; imza en yakın sürede teslimat tipine göre teslim edilecek. YENİ MAİL 30.12 17:53 (30 Ara 17:53 · E-İmzatr A.Ş. · E-imza Başvurunuz Uzaktan Yenilemeye Hazır): 30 Ara: uzaktan yenileme hazır; yenilemede e-imza aynı gün aktif olmaz (zorunlu hal için 0(312) 242 01 11)."
         },
         {
           "action_type": "Yanıt",
@@ -6848,7 +6848,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 17:25",
+  "updated": "2026-12-30 17:53",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6880,7 +6880,6 @@
     }
   ],
   "asistan_seen": [
-    "1a250c8909c80403",
     "1a250f7754a71373",
     "1a2511ceda7e526e",
     "1a251a72f66c134e",
@@ -7179,7 +7178,8 @@
     "1a2c70336ac16279",
     "1a2c702bf06d0a7c",
     "1a2c71e704e60530",
-    "1a2c7570f42c8489"
+    "1a2c7570f42c8489",
+    "1a2c770c125ff3d9"
   ],
   "feed_order": [
     "qt5dom",
