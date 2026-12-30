@@ -3401,7 +3401,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-30 15:22",
+      "updated": "2026-12-30 16:23",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -3999,6 +3999,21 @@
           "mail_thread": "1a2c6e677e2cd5f7",
           "urgency": "gray",
           "text": "TİM Kolombiya (Bogota) Ticaret Heyeti 13-18 Nisan 2027 katılım yazısı (HİB 38498141-TİM.HİB.GSK.Kİ.2026/466-11249): ekteki yazıyı oku, katılım kararı ver.",
+          "owner": ""
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "HİB Görüş Talebi",
+          "party": "HİB Genel Sekreterliği",
+          "amount": "",
+          "due": "4 Ocak 2027 10:00",
+          "uid": "1rsz2u",
+          "source": "mail-gelen",
+          "origin": "E-posta (30 Ara 16:13): Hizmet İhracatçıları Birliği Genel Sekre · Ekonomik Reform Programı (2027-2029) Yapısal Reform T",
+          "wamid": "1a2c71e704e60530",
+          "mail_thread": "1a2c71e704e60530",
+          "due_date": "2027-01-04",
+          "text": "ERP (2027-2029) yapısal reform taslağına görüş: kurumsaliletisim@hib.org.tr adresine e-posta ile gönder. Gönderen domaini hibhaber.org; resmi hib.org.tr'den teyit et.",
           "owner": ""
         }
       ],
@@ -6818,7 +6833,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 15:53",
+  "updated": "2026-12-30 16:23",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6850,7 +6865,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2508687d54bd53",
     "1a250a83adf853fd",
     "1a250c8909c80403",
     "1a250f7754a71373",
@@ -7149,7 +7163,8 @@
     "1a2c6f184d33c790",
     "1a2c6f5e163b2c3c",
     "1a2c70336ac16279",
-    "1a2c702bf06d0a7c"
+    "1a2c702bf06d0a7c",
+    "1a2c71e704e60530"
   ],
   "feed_order": [
     "qt5dom",
