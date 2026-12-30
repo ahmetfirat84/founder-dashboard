@@ -2685,7 +2685,8 @@
           "plan_date": "2026-11-11",
           "due_date": "2026-11-11",
           "text": "Yetki düzenlemesi (Yeniben Elektronik, müşteri no 417624663): kartlarda bankamatik para çekme yetkisi verildi, dekont İşCep'e onay için gönderildi; onay verilmesi rica ediliyor.",
-          "owner": ""
+          "owner": "",
+          "note": "YENİ MAİL 30.12 18:01 (30 Ara 18:00 · Sema Avcı · Ynt: İmza sirküsü süresi ve genel kurul süreci hk. (Yeniben ): 30 Ara: Sema Avcı 'güncelleme yapılmıştır' yazdı; yetki düzenlemesi tamamlanmış olabilir, teyit et."
         },
         {
           "text": "HubSpot kart ödemesi reddedildi (kart *0149, fatura 864025700, €320, vade 17.11): ödemeyi yeniden dene/kartı güncelle; 28.11'e kadar ödenmezse hesap askıya alınır",
@@ -3042,6 +3043,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "İş Bankası Sema Avcı (30 Ara, Yeniben imza sirküsü/genel kurul süreci): 'Güncelleme yapılmıştır' bildirdi. İşCep onayı ve yetki düzenlemesini kontrol et. (kaynak: E-posta (30 Ara 18:00): Sema Avcı · Ynt: İmza sirküsü süresi ve genel kurul süre)",
+          "at": "2026-12-30 18:01"
+        },
+        {
           "text": "30 Aralık 12:52 QNB bildirimi: Yeniben Elektronik Hizmetler'den Ahmet Faruk Fırat'ın hesabına FAST ile ₺14.500 gelmiş. Ödeme nedeni netleştirilip muhasebe kaydı (ortak cari/borç-alacak) yapılmalı. (kaynak: E-posta (30 Ara 15:52): QNB · QNB - Fast Para transferi bildiriminiz)",
           "at": "2026-12-30 15:53"
         },
@@ -3155,10 +3160,6 @@
         },
         {
           "text": "Paraşüt: 23 Aralık 2026 Garanti hesabında €50 mobil döviz satışı (EUR 53,966) Paraşüt'te eşleşmemiş; banka hareketiyle eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-24 08:27"
-        },
-        {
-          "text": "Paraşüt bildirimi (24 Ara): Garanti 23 Ara'da €50 döviz satışı (Mobil DÖVİZ SATIŞ) işlemi aktarıldı; Paraşüt'te 1 eşleşmemiş işlem var, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:27"
         }
       ],
@@ -6848,7 +6849,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 17:53",
+  "updated": "2026-12-30 18:01",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6880,7 +6881,6 @@
     }
   ],
   "asistan_seen": [
-    "1a250f7754a71373",
     "1a2511ceda7e526e",
     "1a251a72f66c134e",
     "1a251f788ed42436",
@@ -7179,7 +7179,8 @@
     "1a2c702bf06d0a7c",
     "1a2c71e704e60530",
     "1a2c7570f42c8489",
-    "1a2c770c125ff3d9"
+    "1a2c770c125ff3d9",
+    "1a2c777c49cacb1e"
   ],
   "feed_order": [
     "qt5dom",
