@@ -3026,6 +3026,10 @@
       "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
       "notes": [
         {
+          "text": "Paraşüt: 29.12 Garanti hesabı işlemleri aktarıldı; 5 işlem (₺5.000 ve ₺20.000 nakit çekim, ₺15.000 FAST transfer, küçük kesintiler) banka hesabı ekranında eşleştirilmeyi bekliyor. (kaynak: E-posta (30 Ara 09:48): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-30 09:48"
+        },
+        {
           "text": "Paraşüt: 29.12 banka işlemleri aktarıldı. İş Bankası: -₺16.549 İşCep kart borç ödemesi, +₺15.000 Yeniben Elektronik FAST girişi. Paraşüt'te 2 işlem eşleştirilmeyi bekliyor. (kaynak: E-posta (30 Ara 09:39): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-30 09:40"
         },
@@ -3140,10 +3144,6 @@
         {
           "text": "21 Aralık banka hareketleri (Paraşüt bildirimi): 30.000 TL '2027 yılı defter ödemesi' çıkışı, 83,75 TL EFT ücreti, 54.454,30 TL döviz satış virmanı girişi. Paraşüt'te 2 eşleşmemiş işlem var, eşleştirilmeli. (kaynak: E-posta (22 Ara 09:47): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-22 09:47"
-        },
-        {
-          "text": "📎 belge arşivlendi: İş Bankası 2026-12-21 → https://drive.google.com/file/d/1Au8uXyK54KJaWJz4aO3HEVHD0eGbHbFC/view?usp=drivesdk",
-          "at": "2026-12-21 14:14"
         }
       ],
       "drawer": [
@@ -6782,7 +6782,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 09:40",
+  "updated": "2026-12-30 09:48",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6814,7 +6814,6 @@
     }
   ],
   "asistan_seen": [
-    "1a24e7d963d6b25a",
     "1a24ef5e293afea8",
     "1a24f79ba7513319",
     "1a24f9676f3f9dd4",
@@ -7113,7 +7112,8 @@
     "1a2c51e415a30cba",
     "1a2c5252beaa9bb6",
     "1a2c5ad1915ef8f2",
-    "1a2c5ad2a8e19582"
+    "1a2c5ad2a8e19582",
+    "1a2c5b4c15bf9340"
   ],
   "feed_order": [
     "qt5dom",
