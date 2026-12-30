@@ -3401,7 +3401,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-30 16:23",
+      "updated": "2026-12-30 17:25",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -4014,6 +4014,21 @@
           "mail_thread": "1a2c71e704e60530",
           "due_date": "2027-01-04",
           "text": "ERP (2027-2029) yapısal reform taslağına görüş: kurumsaliletisim@hib.org.tr adresine e-posta ile gönder. Gönderen domaini hibhaber.org; resmi hib.org.tr'den teyit et.",
+          "owner": ""
+        },
+        {
+          "action_type": "Başvuru",
+          "category": "HİB Fuar",
+          "party": "Hizmet İhracatçıları Birliği",
+          "amount": "",
+          "due": "Süre ekteki yazıda",
+          "uid": "8tzqyp",
+          "source": "mail-gelen",
+          "origin": "E-posta (30 Ara 17:24): Hizmet İhracatçıları Birliği Genel Sekre · Panama / Colon Serbest Bölgesi Küresel EXPO Fuarı",
+          "wamid": "1a2c7570f42c8489",
+          "mail_thread": "1a2c7570f42c8489",
+          "urgency": "gray",
+          "text": "HİB 30.12.2026 yazısı (38498141-TİM.HİB.GSK.Kİ.2026/471-11266): Panama Colon Serbest Bölgesi Küresel EXPO Fuarı, ekteki yazıyı incele ve katılım/başvuru süresini teyit et.",
           "owner": ""
         }
       ],
@@ -6833,7 +6848,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 16:23",
+  "updated": "2026-12-30 17:25",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6865,7 +6880,6 @@
     }
   ],
   "asistan_seen": [
-    "1a250a83adf853fd",
     "1a250c8909c80403",
     "1a250f7754a71373",
     "1a2511ceda7e526e",
@@ -7164,7 +7178,8 @@
     "1a2c6f5e163b2c3c",
     "1a2c70336ac16279",
     "1a2c702bf06d0a7c",
-    "1a2c71e704e60530"
+    "1a2c71e704e60530",
+    "1a2c7570f42c8489"
   ],
   "feed_order": [
     "qt5dom",
