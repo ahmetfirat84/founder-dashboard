@@ -2049,6 +2049,22 @@
       "due_date": "2027-01-30",
       "title": "HealthTürkiye",
       "note": "HealthTürkiye 2027 yılı portal üyelik ödemesi; tutar e-postada yok. Ödeme ekranına portalın kendi adresinden girerek ulaşın. Ödenmezse portal üyeliği pasife alınır."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Abonelik",
+      "party": "APPOBYTE (US)",
+      "amount": "$9,99",
+      "due": "limit yetersiz, işlem reddedildi",
+      "uid": "bzi12z",
+      "source": "mail-gelen",
+      "origin": "E-posta (30 Ara 21:58): VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir",
+      "wamid": "1a2c851408626da5",
+      "mail_thread": "1a2c43ad3af0ccee",
+      "imp": "low",
+      "urgency": "yellow",
+      "title": "APPOBYTE (US)",
+      "note": "APPOBYTE $9,99 işlemi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırın ya da ödeme yöntemini güncelleyin."
     }
   ],
   "departments": [
@@ -6865,7 +6881,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 21:58",
+  "updated": "2026-12-30 22:33",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6897,7 +6913,6 @@
     }
   ],
   "asistan_seen": [
-    "1a251f788ed42436",
     "1a253d78b0c6797c",
     "1a2541ede5d30d36",
     "1a2541eed73538fa",
@@ -7196,7 +7211,8 @@
     "1a2c770c125ff3d9",
     "1a2c777c49cacb1e",
     "1a2c79e140e21513",
-    "1a2c850d2e92e236"
+    "1a2c850d2e92e236",
+    "1a2c851408626da5"
   ],
   "feed_order": [
     "qt5dom",
