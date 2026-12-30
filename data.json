@@ -1781,7 +1781,7 @@
       "imp": "low",
       "urgency": "gray",
       "title": "ManoByte",
-      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli. YENİ MAİL 25.12 05:58 (25 Ara 05:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25 Ara VakıfBank bildirimi: APPOBYTE (US) için ••3399 kartında $9,99 işlemi limit yetersizliğinden reddedildi; olası aynı abonelik. YENİ MAİL 25.12 05:58 (25 Ara 05:57 · ManoByte · $9.99 payment to ManoByte was unsuccessful again): 25 Ara'da ödeme tekrar denendi, VakıfBank ••3399 kartından yine başarısız; ödeme yönteminin güncellenmesi gerekiyor."
+      "note": "ManoByte aboneliği $9.99 çekilemedi (VakıfBank ••3399 kartı). Ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 21.12 17:59 (21 Ara 17:59 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 21.12 VakıfBank bildirimi: APPOBYTE (ManoByte) $9,99 işlemi ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı gerekli. YENİ MAİL 25.12 05:58 (25 Ara 05:58 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 25 Ara VakıfBank bildirimi: APPOBYTE (US) için ••3399 kartında $9,99 işlemi limit yetersizliğinden reddedildi; olası aynı abonelik. YENİ MAİL 25.12 05:58 (25 Ara 05:57 · ManoByte · $9.99 payment to ManoByte was unsuccessful again): 25 Ara'da ödeme tekrar denendi, VakıfBank ••3399 kartından yine başarısız; ödeme yönteminin güncellenmesi gerekiyor. YENİ MAİL 30.12 21:58 (30 Ara 21:57 · ManoByte · $9.99 payment to ManoByte was unsuccessful again): 30 Ara 2026'da tekrar denendi, VakıfBank ••3399 kartından yine çekilemedi; ödeme yöntemi güncellenmezse abonelik kapanacak."
     },
     {
       "action_type": "Ödeme",
@@ -6865,7 +6865,7 @@
       ]
     }
   ],
-  "updated": "2026-12-30 18:43",
+  "updated": "2026-12-30 21:58",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6897,7 +6897,6 @@
     }
   ],
   "asistan_seen": [
-    "1a251a72f66c134e",
     "1a251f788ed42436",
     "1a253d78b0c6797c",
     "1a2541ede5d30d36",
@@ -7196,7 +7195,8 @@
     "1a2c7570f42c8489",
     "1a2c770c125ff3d9",
     "1a2c777c49cacb1e",
-    "1a2c79e140e21513"
+    "1a2c79e140e21513",
+    "1a2c850d2e92e236"
   ],
   "feed_order": [
     "qt5dom",
