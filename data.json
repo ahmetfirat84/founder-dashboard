@@ -3087,6 +3087,10 @@
       "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
+          "text": "Garanti 30 Aralık Paraşüt bildirimi: CG Yeminli Mali'ye ₺50.000 tedarikçi ödemesi (CPA Türk satırıyla karşılaştır), MOBIL-FAST çıkışları ₺15.807 ve ₺14.500, ₺2.000 transfer, döviz satışı girişi ₺29.503,16 (EUR 53,89). 7 işlem Paraşüt'te eşleştirilmemiş. (kaynak: E-posta (31 Ara 09:49): Paraşüt · 9 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-31 09:50"
+        },
+        {
           "text": "Paraşüt bildirimi (30 Aralık): İş Bankası'ndan İşCep kart borcuna ₺2.000 ödeme çıkmış, Yeniben Elektronik'ten ₺2.000 FAST girişi var; 2 işlem Paraşüt'te eşleştirilmemiş. (kaynak: E-posta (31 Ara 09:45): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-31 09:45"
         },
@@ -3201,10 +3205,6 @@
         {
           "text": "Paraşüt banka bildirimi (24 Ara, Garanti 73-6292565): -₺9.120 çıkış (CEP ŞUBE), +₺7.868,67 döviz satış girişi (EUR 53,895), -₺8,38 kesinti. 3 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (25 Ara 08:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:41"
-        },
-        {
-          "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satışı (mobil, 53,895 kurla) Paraşüt'e aktarıldı ancak eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-25 08:20"
         }
       ],
       "drawer": [
@@ -7043,7 +7043,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2549869444770f",
     "1a2549cf2decc12d",
     "1a254a186e10ee9f",
     "1a254c2ddafdab17",
@@ -7342,7 +7341,8 @@
     "1a2cab3d8cecc1f0",
     "1a2cad8b09004804",
     "1a2cad8be5ced439",
-    "1a2cadcd2c8af887"
+    "1a2cadcd2c8af887",
+    "1a2cadcdf9565673"
   ],
   "feed_order": [
     "qt5dom",
