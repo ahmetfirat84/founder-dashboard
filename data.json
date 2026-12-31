@@ -1572,8 +1572,9 @@
       "amount": "₺899,99 + vergi",
       "due": "5 Oca 2027 otomatik yenileme",
       "due_date": "2027-01-05",
-      "note": "nasilsoylesem.com 1 yıl otomatik yenileme; istenmiyorsa kapat.",
-      "mail_thread": "1a24e7d963d6b25a"
+      "note": "nasilsoylesem.com 1 yıl otomatik yenileme; istenmiyorsa kapat. YENİ MAİL 31.12 20:49 (31 Ara 20:48 · GoDaddy Yenilemeleri · Ahmet Firat, alan adlarınız devam edecek şekilde aya): GoDaddy 31.12: otomatik yenileme ayarlandı, işlem gerekmiyor; fatura 5 Oca 2027, ₺899,99 + vergi.",
+      "mail_thread": "1a24e7d963d6b25a",
+      "uid": "3s17b6"
     },
     {
       "action_type": "Ödeme",
@@ -7015,7 +7016,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 20:01",
+  "updated": "2026-12-31 20:49",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7061,7 +7062,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254e9379428881",
     "1a254ec5fcc0e75b",
     "1a2550fde0d6e437",
     "1a2552531061c077",
@@ -7360,7 +7360,8 @@
     "1a2cbbcc983c1368",
     "1a2cbeb4f0f39a66",
     "1a2ccc5fd733cc13",
-    "1a2cd0c90077fa90"
+    "1a2cd0c90077fa90",
+    "1a2cd37ed3b9abc8"
   ],
   "feed_order": [
     "qt5dom",
