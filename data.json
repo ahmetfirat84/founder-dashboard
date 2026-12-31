@@ -2065,6 +2065,22 @@
       "urgency": "yellow",
       "title": "APPOBYTE (US)",
       "note": "APPOBYTE $9,99 işlemi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırın ya da ödeme yöntemini güncelleyin."
+    },
+    {
+      "action_type": "Ödeme",
+      "category": "Kanyon aidat/fatura",
+      "party": "Kanyon",
+      "amount": "₺2.533,20",
+      "due": "Vade belirsiz, e-Arşiv KEV2026000000654 (31.12.2026)",
+      "uid": "dhly0b",
+      "source": "mail-gelen",
+      "origin": "E-posta (31 Ara 14:45): Kanyon · Kanyon tarafından düzenlenen KEV2026000000654 numaralı e-Arş",
+      "wamid": "1a2cbeb4f0f39a66",
+      "mail_thread": "1a2cbeb4f0f39a66",
+      "amount_try": 2533.2,
+      "urgency": "gray",
+      "title": "Kanyon",
+      "note": "Kanyon e-Arşiv KEV2026000000654 (31.12.2026), ₺2.533,20. Fatura detayı ve vade e-Arşiv portalından teyit edilecek."
     }
   ],
   "departments": [
@@ -6999,7 +7015,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 13:59",
+  "updated": "2026-12-31 14:45",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7045,7 +7061,6 @@
     }
   ],
   "asistan_seen": [
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA",
     "1a254d1dcb1ce2e3",
     "1a254ddd6cc6bacb",
     "1a254e9379428881",
@@ -7344,7 +7359,8 @@
     "1a2cadcdf9565673",
     "1a2ca4d6765c61cc",
     "1a2cb504ccf6c086",
-    "1a2cbbcc983c1368"
+    "1a2cbbcc983c1368",
+    "1a2cbeb4f0f39a66"
   ],
   "feed_order": [
     "qt5dom",
