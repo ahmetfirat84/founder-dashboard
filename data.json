@@ -4511,7 +4511,9 @@
           "due_date": "2026-12-26",
           "text": "E-imza kullanım süresi 26.12.2026 17:04'te doluyor. Yenileme başvurusu e-Devlet'te onaylanacak; imza fiziken ofise götürülmeli.",
           "owner": "",
-          "note": "YENİ MAİL 30.12 15:34 (30 Ara 15:34 · E-İmzatr A.Ş. · Nitelikli Elektronik Sertifika Başvurusu): 30 Ara'da yenileme başvurusu alındı (BSN-D57E61ED); e-Devlet'ten başvuruya onay verilmesi gerekiyor. YENİ MAİL 30.12 15:39 (30 Ara 15:38 · E-IMZATR · E-imza Başvurunuz Onaylandı): 30.12 mail: e-imza yenileme başvurusu onaylandı; imza en yakın sürede teslimat tipine göre teslim edilecek. YENİ MAİL 30.12 17:53 (30 Ara 17:53 · E-İmzatr A.Ş. · E-imza Başvurunuz Uzaktan Yenilemeye Hazır): 30 Ara: uzaktan yenileme hazır; yenilemede e-imza aynı gün aktif olmaz (zorunlu hal için 0(312) 242 01 11)."
+          "note": "YENİ MAİL 30.12 15:34 (30 Ara 15:34 · E-İmzatr A.Ş. · Nitelikli Elektronik Sertifika Başvurusu): 30 Ara'da yenileme başvurusu alındı (BSN-D57E61ED); e-Devlet'ten başvuruya onay verilmesi gerekiyor. YENİ MAİL 30.12 15:39 (30 Ara 15:38 · E-IMZATR · E-imza Başvurunuz Onaylandı): 30.12 mail: e-imza yenileme başvurusu onaylandı; imza en yakın sürede teslimat tipine göre teslim edilecek. YENİ MAİL 30.12 17:53 (30 Ara 17:53 · E-İmzatr A.Ş. · E-imza Başvurunuz Uzaktan Yenilemeye Hazır): 30 Ara: uzaktan yenileme hazır; yenilemede e-imza aynı gün aktif olmaz (zorunlu hal için 0(312) 242 01 11).",
+          "done": true,
+          "doneAt": "2026-12-31 08:36"
         },
         {
           "action_type": "Yanıt",
@@ -6981,7 +6983,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 08:31",
+  "updated": "2026-12-31 08:36",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7027,7 +7029,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254688fb1a8a4d",
     "1a2547e7a2bac880",
     "1a2548577e9ba673",
     "1a254867394bfead",
@@ -7326,7 +7327,8 @@
     "1a2c925b5227e424",
     "1a2ca89dafa05443",
     "1a2ca89e92b45ac9",
-    "1a2ca9416b14a7d2"
+    "1a2ca9416b14a7d2",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4NDFCREVGMDdEQzhEM0NFMTMA"
   ],
   "feed_order": [
     "qt5dom",
