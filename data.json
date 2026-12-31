@@ -6406,7 +6406,9 @@
           "owner": "",
           "source": "email",
           "id": "1a2c1ceb884fd4c7",
-          "urgency": "gray"
+          "urgency": "gray",
+          "uid": "axmy9v",
+          "note": "YENİ MAİL 31.12 11:56 (31 Ara 11:55 · Buse Duman · Re: & New Me ekibi için bir ofis): 31 Ara: Buse Duman talebi ilgili ekibe iletti; Levent güncel fiyat ve müsait ofisler için bugün iletişime geçecekler."
         }
       ],
       "notes": [
@@ -6997,7 +6999,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 10:52",
+  "updated": "2026-12-31 11:56",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7043,7 +7045,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254a186e10ee9f",
     "1a254c2ddafdab17",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA",
     "1a254d1dcb1ce2e3",
@@ -7342,7 +7343,8 @@
     "1a2cad8be5ced439",
     "1a2cadcd2c8af887",
     "1a2cadcdf9565673",
-    "1a2ca4d6765c61cc"
+    "1a2ca4d6765c61cc",
+    "1a2cb504ccf6c086"
   ],
   "feed_order": [
     "qt5dom",
