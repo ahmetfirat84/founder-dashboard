@@ -3087,6 +3087,10 @@
       "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
+          "text": "Paraşüt banka bildirimi (30.12, Garanti): 2 işlem aktarıldı, 1 işlem eşleşmemiş (iyzi tahsilat €547,23; döviz satış €547,47). Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (31 Ara 08:19): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-31 08:19"
+        },
+        {
           "text": "Paraşüt 30.12 banka bildirimi: €547,47 döviz satışı ve €547,23 iyzi tahsilatı aktarıldı; 1 işlem Paraşüt'te eşleştirilmemiş (Kasa ve Bankalar). (kaynak: E-posta (31 Ara 08:19): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-31 08:19"
         },
@@ -3200,10 +3204,6 @@
         },
         {
           "text": "Paraşüt bildirimi (23 Aralık, Garanti 73-6292565): 5 eşleşmemiş işlem var. Noter kesintileri 2x ₺4,19, döviz satışı EUR 53,966 karşılığı +₺2.698,30, Şenay Özentürk'e çıkışlar ₺600,02 ve ₺831,45. Paraşüt banka ekranından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:45): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-24 08:45"
-        },
-        {
-          "text": "Paraşüt bildirimi (23 Ara, Garanti 73-6292565): 5 eşleşmemiş işlem var. Döviz satış girişi +2.698,30 TL (EUR), Şenay Özentürk'e 600,02 ve 831,45 TL havaleler, 2 adet noter kesintisi (4,19 TL). Paraşüt'te banka hareketleri ekranından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:45): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:45"
         }
       ],
@@ -7027,7 +7027,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254268b5c4b9c1",
     "1a25452763d83b1b",
     "1a254688fb1a8a4d",
     "1a2547e7a2bac880",
@@ -7326,7 +7325,8 @@
     "1a2c851408626da5",
     "1a2c90eb29b1bcaa",
     "1a2c925b5227e424",
-    "1a2ca89dafa05443"
+    "1a2ca89dafa05443",
+    "1a2ca89e92b45ac9"
   ],
   "feed_order": [
     "qt5dom",
