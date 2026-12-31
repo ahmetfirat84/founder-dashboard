@@ -3087,6 +3087,10 @@
       "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
+          "text": "Paraşüt 30.12 banka bildirimi: €547,47 döviz satışı ve €547,23 iyzi tahsilatı aktarıldı; 1 işlem Paraşüt'te eşleştirilmemiş (Kasa ve Bankalar). (kaynak: E-posta (31 Ara 08:19): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-31 08:19"
+        },
+        {
           "text": "İş Bankası Sema Avcı (30 Ara, Yeniben imza sirküsü/genel kurul süreci): 'Güncelleme yapılmıştır' bildirdi. İşCep onayı ve yetki düzenlemesini kontrol et. (kaynak: E-posta (30 Ara 18:00): Sema Avcı · Ynt: İmza sirküsü süresi ve genel kurul süre)",
           "at": "2026-12-30 18:01"
         },
@@ -3201,10 +3205,6 @@
         {
           "text": "Paraşüt bildirimi (23 Ara, Garanti 73-6292565): 5 eşleşmemiş işlem var. Döviz satış girişi +2.698,30 TL (EUR), Şenay Özentürk'e 600,02 ve 831,45 TL havaleler, 2 adet noter kesintisi (4,19 TL). Paraşüt'te banka hareketleri ekranından eşleştirilmeli. (kaynak: E-posta (24 Ara 08:45): Paraşüt · 5 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-24 08:45"
-        },
-        {
-          "text": "Paraşüt: 23 Aralık 2026 Garanti hesabında €50 mobil döviz satışı (EUR 53,966) Paraşüt'te eşleşmemiş; banka hareketiyle eşleştirilmeli. (kaynak: E-posta (24 Ara 08:27): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-24 08:27"
         }
       ],
       "drawer": [
@@ -6981,7 +6981,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 07:07",
+  "updated": "2026-12-31 08:19",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7027,7 +7027,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2541eed73538fa",
     "1a254268b5c4b9c1",
     "1a25452763d83b1b",
     "1a254688fb1a8a4d",
@@ -7326,7 +7325,8 @@
     "1a2c850d2e92e236",
     "1a2c851408626da5",
     "1a2c90eb29b1bcaa",
-    "1a2c925b5227e424"
+    "1a2c925b5227e424",
+    "1a2ca89dafa05443"
   ],
   "feed_order": [
     "qt5dom",
