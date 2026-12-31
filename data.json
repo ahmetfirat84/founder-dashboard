@@ -3087,6 +3087,10 @@
       "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (30 Aralık): İş Bankası'ndan İşCep kart borcuna ₺2.000 ödeme çıkmış, Yeniben Elektronik'ten ₺2.000 FAST girişi var; 2 işlem Paraşüt'te eşleştirilmemiş. (kaynak: E-posta (31 Ara 09:45): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2026-12-31 09:45"
+        },
+        {
           "text": "Vergi taksitlendirmesi (6183 tecil) yenilendi (Ahmet bildirdi, 31.12). (kaynak: WhatsApp (31 Ara 08:36, yazılı))",
           "at": "2026-12-31 08:37"
         },
@@ -3200,10 +3204,6 @@
         },
         {
           "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satışı (mobil, 53,895 kurla) Paraşüt'e aktarıldı ancak eşleşmemiş; banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-25 08:20"
-        },
-        {
-          "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satış çıkışı (Mobil DÖVİZ SATIŞ) Paraşüt'e aktarıldı ama eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:20"
         }
       ],
@@ -6997,7 +6997,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 09:05",
+  "updated": "2026-12-31 09:45",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7043,7 +7043,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254866b4dd333e",
     "1a25485eb3e8bfd8",
     "1a25495f868a0399",
     "1a2549869444770f",
@@ -7342,7 +7341,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4NDFCREVGMDdEQzhEM0NFMTMA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E2MTJGMzdBMDhDMkQwMTMxNTgA",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FBNDJCMjhDNkNBQzRBMTAzRTMA",
-    "1a2cab3d8cecc1f0"
+    "1a2cab3d8cecc1f0",
+    "1a2cad8b09004804"
   ],
   "feed_order": [
     "qt5dom",
