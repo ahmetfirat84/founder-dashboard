@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -1787,15 +1787,15 @@
       "action_type": "Ödeme",
       "category": "e-Fatura",
       "party": "PHARMAGO Sağlık Ürünleri Sanayi ve Dış Tic. A.Ş.",
-      "amount": "₺10.125,01",
-      "due": "8 gün içinde kabul/red (Paraşüt)",
+      "amount": "₺1.925,00",
+      "due": "~5 Oca (ikinci e-Fatura kabul/red)",
       "uid": "vs24kt",
       "source": "mail-gelen",
       "origin": "E-posta (22 Ara 15:38): Paraşüt · Yeni bir e-Faturanız var",
       "wamid": "1a29dc2e3bb8b7f5",
       "mail_thread": "1a29ce9d5aa16508",
-      "amount_try": 10125,
-      "due_date": "2026-12-30",
+      "amount_try": 1925,
+      "due_date": "2027-01-05",
       "title": "PHARMAGO Sağlık Ürünleri Sanayi ve Dış Tic. A.Ş.",
       "note": "PHARMAGO'dan gelen ticari e-Fatura (₺10.125,01): Paraşüt'te 8 gün içinde kabul veya red edilmeli. YENİ MAİL 28.12 17:40 (28 Ara 17:39 · Paraşüt · Yeni bir e-Faturanız var): 28.12 Paraşüt bildirimi: PHARMAGO'dan ikinci ticari e-Fatura ₺1.925,00 geldi, 8 gün içinde (yaklaşık 05.01.2027) kabul/red edilmeli."
     },
@@ -1819,10 +1819,10 @@
       "action_type": "Ödeme",
       "category": "Muhasebe",
       "party": "CPA Türk",
-      "amount": "₺123.150 (kalan; ₺50.000 ödendi 28.12)",
+      "amount": "₺73.150 (kalan; ₺100.000 ödendi 28.12 + 30.12)",
       "due": "Yıl sonu (31 Ara)",
       "due_date": "2026-12-31",
-      "note": "Ersun 29.12: kalan ₺123.150, yıl sonuna kadar kapatılması isteniyor. KISMİ ÖDEME 2026-12-28: ₺50.000. Borç planındaki taksitler bu tutarın içinde, ayrıca toplanmamalı. Dekont: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk 2026-12-30 dekont: ₺50.000 gönderildi; alıcı/tutar eşleşmesi teyit bekliyor. Dekont Drive: https://drive.google.com/file/d/1YbXGtLYF6sylMxEJSUkS5MKjWC6JFzR9/view?usp=drivesdk",
+      "note": "Ersun 29.12: kalan ₺123.150, yıl sonuna kadar kapatılması isteniyor. KISMİ ÖDEME 2026-12-28: ₺50.000. Borç planındaki taksitler bu tutarın içinde, ayrıca toplanmamalı. Dekont: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk KISMİ ÖDEME 2026-12-30: ₺50.000 (dekont alıcısı CG YMM, teyit edildi); kalan ₺73.150. Dekont Drive: https://drive.google.com/file/d/1YbXGtLYF6sylMxEJSUkS5MKjWC6JFzR9/view?usp=drivesdk",
       "uid": "li6nfh",
       "proof": "2026-12-28 Garanti'den ₺50.000 (+₺8,38) CG YMM'ye; Drive dekont 2026-12-28_CPA-Turk_50000TL; Ersun 29.12 bakiyeyi ₺173.150'den ₺123.150'ye indirdi"
     },
@@ -2073,7 +2073,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-30 08:31",
+      "updated": "2026-12-31 07:07",
       "items": [
         {
           "uid": "s9mc5u",
@@ -2988,18 +2988,18 @@
           "owner": ""
         },
         {
-          "text": "CPA Türk kalan bakiye ₺123.150: yıl sonuna kadar kapat (Ersun 29.12; ₺50.000 ödendi 28.12)",
+          "text": "CPA Türk kalan bakiye ₺73.150: yıl sonuna kadar kapat (28.12 ve 30.12 ₺50.000 ödendi)",
           "action_type": "Ödeme",
           "category": "Muhasebe",
           "party": "CPA Türk (Ersun Oruç)",
-          "amount": "₺123.150",
+          "amount": "₺73.150",
           "due": "Yıl sonu",
           "due_date": "2026-12-31",
           "id": "1a2a83f471436573",
           "feed": false,
           "owner": "",
           "source": "email",
-          "proof": "2026-12-28 Garanti'den ₺50.000 (+₺8,38) CG YMM'ye; Drive dekont 2026-12-28_CPA-Turk_50000TL; Ersun 29.12 bakiyeyi ₺173.150'den ₺123.150'ye indirdi"
+          "proof": "2026-12-28 Garanti'den ₺50.000 (+₺8,38) CG YMM'ye; Drive dekont 2026-12-28_CPA-Turk_50000TL; Ersun 29.12 bakiyeyi ₺173.150'den ₺123.150'ye indirdi | 2026-12-30 Garanti'den ₺50.000 CG YMM'ye; Drive dekont 2026-12-30_CPA-Turk_50000TL"
         },
         {
           "text": "İş Bankası döviz satışı (€5.566) ve virman talimatı 25.12'de gönderildi; banka yanıtı mailde yok, gerçekleştiğini kontrol et",
@@ -3070,9 +3070,21 @@
           "source": "email",
           "id": "1a2bbd4568b11aae",
           "urgency": "gray"
+        },
+        {
+          "text": "İstanbul Cerrahi (MK Hastane) mutabık bakiye ₺97.667,10: kurum faturası 29.12 geldi, 30.12 istenmişti; ödeme kanıtı görülmedi.",
+          "action_type": "Ödeme",
+          "category": "Hastane faturası",
+          "party": "İstanbul Cerrahi (Nurcan Sarıbal)",
+          "amount": "₺97.667,10",
+          "due": "30 Ara (istenen)",
+          "source": "email",
+          "id": "1a25fb078d3a3b9c",
+          "due_date": "2026-12-30",
+          "feed": false
         }
       ],
-      "summary": "Ekim muhtasar ödeme teyidi açık; B-21 tecil için CPA Türk'ten bilanço bekleniyor",
+      "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
           "text": "İş Bankası Sema Avcı (30 Ara, Yeniben imza sirküsü/genel kurul süreci): 'Güncelleme yapılmıştır' bildirdi. İşCep onayı ve yetki düzenlemesini kontrol et. (kaynak: E-posta (30 Ara 18:00): Sema Avcı · Ynt: İmza sirküsü süresi ve genel kurul süre)",
@@ -3434,7 +3446,7 @@
       "name": "DAMLA",
       "area": "Teşvik",
       "status": "red",
-      "updated": "2026-12-30 17:25",
+      "updated": "2026-12-31 07:07",
       "items": [
         {
           "text": "Medcure_Claude, KDV'siz fatura vb teşvik dokümanları problemini çöz (Barış'ı ara)",
@@ -4063,6 +4075,15 @@
           "urgency": "gray",
           "text": "HİB 30.12.2026 yazısı (38498141-TİM.HİB.GSK.Kİ.2026/471-11266): Panama Colon Serbest Bölgesi Küresel EXPO Fuarı, ekteki yazıyı incele ve katılım/başvuru süresini teyit et.",
           "owner": ""
+        },
+        {
+          "text": "Teşvik: CPA Türk — 173.150 TL muhasebe + genel kurul bakiyesinin yıl sonuna kadar kapatılması isteniyor",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6jFxFHgfqqwVQ8fh",
+          "source": "todoist",
+          "plan_date": "2026-12-31"
         }
       ],
       "summary": "DYS 2 ulaşım ön onayında eksik belge (16 Ara); HİB aidatı, IC Hospital imzası açık",
@@ -4170,7 +4191,7 @@
       "name": "CANKAT",
       "area": "Hukuk",
       "status": "red",
-      "updated": "2026-12-31 01:50",
+      "updated": "2026-12-31 07:07",
       "items": [
         {
           "text": "GK sürecini başlat (imza sirküsü için)",
@@ -4560,6 +4581,18 @@
           "urgency": "gray",
           "text": "My NewMe (Yeniben) IARC yaş derecelendirmesi Google Play'de yayınlandı (Global Rating ID 2db04263-c0a1-8474-8110-3fe6d1479e3d); yanlışsa rating check talebi açılabilir.",
           "owner": ""
+        },
+        {
+          "text": "HealthTürkiye 2027 portal üyelik ödemesini yap (cms-admin > Abonelik); yapılmazsa üyelik pasife alınır.",
+          "action_type": "Ödeme",
+          "category": "Abonelik",
+          "party": "HealthTürkiye",
+          "amount": "",
+          "due": "30 Oca 2027",
+          "source": "email",
+          "id": "1a2c79e140e21513",
+          "due_date": "2027-01-30",
+          "feed": false
         }
       ],
       "summary": "Ersun Bey hazirun cetvelini gönderdi; genel kurulla ilgili açık işler sürüyor",
@@ -4691,7 +4724,7 @@
       "name": "ZEYNEP",
       "area": "Satış",
       "status": "red",
-      "updated": "2026-12-30 08:31",
+      "updated": "2026-12-31 07:07",
       "items": [
         {
           "text": "'Ulaşılmaya çalışıldı' leadleri (Israa M., Laura W., Melissa): ilk temas hızını izle",
@@ -5099,6 +5132,17 @@
           "owner": "",
           "source": "email",
           "id": "1a2c35b4fbdc1c37",
+          "urgency": "gray"
+        },
+        {
+          "text": "James (Rhinoplasty, Dr. Ayberk Akçay): public yorum bırakmadıysa WhatsApp'tan tek seferlik nazik hatırlatma gönder.",
+          "action_type": "Yanıt",
+          "category": "Satış",
+          "party": "James",
+          "amount": "",
+          "due": "",
+          "source": "email",
+          "id": "1a2c5bfc27575f5a",
           "urgency": "gray"
         }
       ],
@@ -5633,7 +5677,7 @@
       "name": "ERKİN",
       "area": "Investor Relations",
       "status": "red",
-      "updated": "2026-12-08 07:16",
+      "updated": "2026-12-31 07:07",
       "items": [
         {
           "text": "Slush Helsinki (18-19 Kas) katılım kararı bekliyor; katılım olursa yatırımcı toplantılarını planla",
@@ -5911,6 +5955,15 @@
           "id": "1a19b58c18fa8ff8",
           "uid": "b3m6nm",
           "note": "YENİ MAİL 20.12 07:36 (20 Ara 07:35 · Claus Bollrath | JACQUES D. · Re: Yeniben general assembly: address confirm): Claus 23 Aralık'ta ofisten ayrılıyor; İstanbul'a belki 2 gece gelebilir, kesin değil, netleşince yazacak."
+        },
+        {
+          "text": "Yatırımcı iç turu: taahhütleri kapat (en az $ taahhüt, kapanış 31 Aralık)",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6j9Qc995g6CJ77qG",
+          "source": "todoist",
+          "plan_date": "2026-12-31"
         }
       ],
       "summary": "10 Ara 20.30 yatırımcı toplantısı için sunum; Claus ek yatırım yapmayacağını yazdı, yanıt bekliyor",
@@ -6483,7 +6536,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "İş Bankası kartı ve elektrik faturaları açık; Apple abonelikleri ödendi",
-      "updated": "2026-12-30 08:31",
+      "updated": "2026-12-31 07:07",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -6811,6 +6864,37 @@
           "uid": "td_6jH33mqv4JrpfFg9",
           "source": "todoist",
           "plan_date": "2026-12-30"
+        },
+        {
+          "text": "E-imza başvurusu onaylandı (30.12): teslimatı takip et.",
+          "action_type": "Kargo",
+          "category": "E-imza",
+          "party": "EİMZATR",
+          "amount": "",
+          "due": "",
+          "source": "email",
+          "id": "1a2c6f5e163b2c3c",
+          "urgency": "gray"
+        },
+        {
+          "text": "Ahmet Tosun Poltio 2026 yıl sonu yatırımcı güncellemesini iletti ('bak bakalım'): oku, dön.",
+          "action_type": "Yanıt",
+          "category": "Yatırımcı",
+          "party": "Ahmet Tosun (Poltio)",
+          "amount": "",
+          "due": "",
+          "source": "email",
+          "id": "1a2c6ebbde86d312",
+          "urgency": "gray"
+        },
+        {
+          "text": "Küçükserim Sigorta'yı ara: Cemre'nin tamamlayıcısını gebelik ekleyerek yenile, benim taksiti öde",
+          "action_type": "Yanıt",
+          "category": "Todoist",
+          "urgency": "gray",
+          "uid": "td_6jGgpgq9Cq4jp98h",
+          "source": "todoist",
+          "plan_date": "2026-12-31"
         }
       ],
       "notes": [
@@ -6897,7 +6981,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 01:50",
+  "updated": "2026-12-31 07:07",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -6926,6 +7010,20 @@
       "date": "2026-12-29T13:19:49.000Z",
       "thread": "1a2c1f5344179e14",
       "note": "Bilinmeyen gönderen, onay gerekir"
+    },
+    {
+      "subject": "Fwd: Acıbadem e-Arşiv Faturanız",
+      "from": "cemreyamaner@gmail.com",
+      "date": "2026-12-30T13:15:28Z",
+      "thread": "1a2c717979298bd4",
+      "note": "Cemre şahsi hastane faturası iletti; ne istendiği yazmıyor (sigorta için olabilir)"
+    },
+    {
+      "subject": "We have your consultation request · FX-2612-664094",
+      "from": "DoNotReply (Gazi Hastanesi)",
+      "date": "2026-12-29T20:11:14Z",
+      "thread": "1a2c36db4a7b1649",
+      "note": "Sana gelen randevu talebi onayı; test formu mu belli değil"
     }
   ],
   "asistan_seen": [
@@ -11473,9 +11571,9 @@
       "id": "cpa",
       "name": "CPA Türk mali müşavirlik (geçmiş bakiye)",
       "kind": "Kapama planı",
-      "left": 89350,
+      "left": 39350,
       "left_est": false,
-      "note": "Kaynak: 4–7 Ağustos 2026 yazışması (Yasemin Hızarcı). 5 Ağu: toplam 165.600 (90.000 + 7×10.800), 23.000 ödenmiş, kalan 142.600. Ahmet'in 7 Ağu planı: Eylül–Aralık her ayın 15'i ₺46.450 (önceki ayın hizmet bedeli 10.800 + bakiye taksiti 35.650), toplam 185.800; Aralık faturası Ocak'ta olağan akışta. 5 Ağu'dan beri hiç ödeme olmadı: 15 Eylül taksiti ödenmedi. 20.10: ilk taksit en geç ay sonuna kadar ödenecek, plan bir ay kayıyor (her taksitte ücret + bakiye birlikte kaydığı için son taksit 15 Ocak 2027). Yasemin Hanım'a yeni takvimi yazılı bildir. Dikkat: kalan 185.800 = 142.600 bakiye + Ağu–Kas hizmet bedelleri (4×10.800). 29.12: Ersun'a göre güncel toplam bakiye ₺123.150 (2026'nın tüm ücretleri ve genel kurul dahil); 28.12'de ₺50.000 ödendi.",
+      "note": "Kaynak: 4–7 Ağustos 2026 yazışması (Yasemin Hızarcı). 5 Ağu: toplam 165.600 (90.000 + 7×10.800), 23.000 ödenmiş, kalan 142.600. Ahmet'in 7 Ağu planı: Eylül–Aralık her ayın 15'i ₺46.450 (önceki ayın hizmet bedeli 10.800 + bakiye taksiti 35.650), toplam 185.800; Aralık faturası Ocak'ta olağan akışta. 5 Ağu'dan beri hiç ödeme olmadı: 15 Eylül taksiti ödenmedi. 20.10: ilk taksit en geç ay sonuna kadar ödenecek, plan bir ay kayıyor (her taksitte ücret + bakiye birlikte kaydığı için son taksit 15 Ocak 2027). Yasemin Hanım'a yeni takvimi yazılı bildir. Dikkat: kalan 185.800 = 142.600 bakiye + Ağu–Kas hizmet bedelleri (4×10.800). 29.12: Ersun'a göre güncel toplam bakiye ₺123.150 (2026'nın tüm ücretleri ve genel kurul dahil); 28.12'de ₺50.000 ödendi. 30.12: ₺50.000 daha ödendi; Ersun bakiyesine göre kalan ₺73.150.",
       "rows": [
         {
           "d": "2026-10-31",
@@ -11501,11 +11599,20 @@
         {
           "d": "2026-12-15",
           "amt": 42900,
-          "label": "Taksit 3: Ekim faturası 10.800 + bakiye taksiti 35.650"
+          "label": "Taksit 3: Ekim faturası 10.800 + bakiye taksiti 35.650",
+          "paid": "2026-12-30",
+          "proof": "2026-12-30 Garanti'den ₺50.000 CG YMM'ye; Drive dekont 2026-12-30_CPA-Turk_50000TL"
         },
         {
           "d": "2027-01-15",
-          "amt": 46450,
+          "amt": 7100,
+          "label": "Taksit 4 kısmi ödeme",
+          "paid": "2026-12-30",
+          "proof": "2026-12-30 Garanti'den ₺50.000 CG YMM'ye; Drive dekont 2026-12-30_CPA-Turk_50000TL"
+        },
+        {
+          "d": "2027-01-15",
+          "amt": 39350,
           "label": "Taksit 4 (son): Kasım faturası 10.800 + bakiye taksiti 35.650"
         }
       ]
@@ -11772,7 +11879,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-30",
+  "meetings_date": "2026-12-31",
   "directory": [
     {
       "id": "g5cmcp",
