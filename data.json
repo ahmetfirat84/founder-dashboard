@@ -6538,7 +6538,7 @@
       "area": "Şahsi-Todo",
       "status": "red",
       "summary": "İş Bankası kartı ve elektrik faturaları açık; Apple abonelikleri ödendi",
-      "updated": "2026-12-31 07:07",
+      "updated": "2026-12-31 08:36",
       "items": [
         {
           "text": "OC: dünkü toplantı notlarını mail at, yapılacakları netleştir; gönderdiği bilet linkine bak, işe yararsa siteye embed et",
@@ -6897,6 +6897,20 @@
           "uid": "td_6jGgpgq9Cq4jp98h",
           "source": "todoist",
           "plan_date": "2026-12-31"
+        },
+        {
+          "action_type": "Belge",
+          "category": "",
+          "party": "EİMZATR",
+          "amount": "",
+          "due": "",
+          "uid": "nycthm",
+          "source": "whatsapp",
+          "origin": "WhatsApp (31 Ara 08:36, yazılı)",
+          "wamid": "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E2MTJGMzdBMDhDMkQwMTMxNTgA",
+          "urgency": "gray",
+          "text": "E-imza başvurusu onaylandı (30.12): teslimatı takip et. (Önceki 'tamamlandı' işareti yanlıştı, tekrar açıldı.)",
+          "owner": ""
         }
       ],
       "notes": [
@@ -7029,7 +7043,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2547e7a2bac880",
     "1a2548577e9ba673",
     "1a254867394bfead",
     "1a254866b4dd333e",
@@ -7328,7 +7341,8 @@
     "1a2ca89dafa05443",
     "1a2ca89e92b45ac9",
     "1a2ca9416b14a7d2",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4NDFCREVGMDdEQzhEM0NFMTMA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4NDFCREVGMDdEQzhEM0NFMTMA",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E2MTJGMzdBMDhDMkQwMTMxNTgA"
   ],
   "feed_order": [
     "qt5dom",
