@@ -6413,6 +6413,10 @@
       ],
       "notes": [
         {
+          "text": "Google Apps Script 'asistan-mail-to-dashboard' tetikleyicisi 30 Aralık'ta Gmail izin hatası ve 31 Aralık'ta günlük Gmail kotası (premium gmail) aşımıyla birçok kez başarısız oldu; mail akışı durmuş olabilir. Trigger sıklığını azalt ve kota/izin ayarlarını kontrol et. (kaynak: E-posta (31 Ara 13:54): noreply-apps-scripts-notifications@googl · Summary of fa)",
+          "at": "2026-12-31 13:59"
+        },
+        {
           "text": "DMARC aggregate raporu (andnewme.com, 28 Aralık 2026 verisi, Microsoft): bilgi amaçlı, işlem gerekmiyor. (kaynak: E-posta (30 Ara 07:03): DMARC Aggregate Report · Report Domain: andnewme.com Sub)",
           "at": "2026-12-30 07:04"
         },
@@ -6527,10 +6531,6 @@
         {
           "text": "asistan-mail-to-dashboard Apps Script 30 Kas'ta 4 kez sunucu hatasıyla başarısız oldu; mail akışı kontrol edilmeli. (kaynak: E-posta (1 Ara 04:37): noreply-apps-scripts-notifications@googl · Summary of fai)",
           "at": "2026-12-01 04:38"
-        },
-        {
-          "text": "Cloudflare: 1 Aralık 2026'dan itibaren Observability (log/trace) ücretlendirmesi GB bazlı oluyor. Workers Paid hesapta dahil kotanın üstü ücretli olacak; kullanımı kontrol et. (kaynak: E-posta (30 Kas 19:00): Cloudflare · [Notice] Cloudflare Observability pricing c)",
-          "at": "2026-11-30 19:01"
         }
       ]
     },
@@ -6999,7 +6999,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 11:56",
+  "updated": "2026-12-31 13:59",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7045,7 +7045,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254c2ddafdab17",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0EyOUQ5Q0IwQTEyQzFCOEQ4MzQA",
     "1a254d1dcb1ce2e3",
     "1a254ddd6cc6bacb",
@@ -7344,7 +7343,8 @@
     "1a2cadcd2c8af887",
     "1a2cadcdf9565673",
     "1a2ca4d6765c61cc",
-    "1a2cb504ccf6c086"
+    "1a2cb504ccf6c086",
+    "1a2cbbcc983c1368"
   ],
   "feed_order": [
     "qt5dom",
