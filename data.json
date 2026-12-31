@@ -1822,7 +1822,7 @@
       "amount": "₺73.150 (kalan; ₺100.000 ödendi 28.12 + 30.12)",
       "due": "Yıl sonu (31 Ara)",
       "due_date": "2026-12-31",
-      "note": "Ersun 29.12: kalan ₺123.150, yıl sonuna kadar kapatılması isteniyor. KISMİ ÖDEME 2026-12-28: ₺50.000. Borç planındaki taksitler bu tutarın içinde, ayrıca toplanmamalı. Dekont: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk KISMİ ÖDEME 2026-12-30: ₺50.000 (dekont alıcısı CG YMM, teyit edildi); kalan ₺73.150. Dekont Drive: https://drive.google.com/file/d/1YbXGtLYF6sylMxEJSUkS5MKjWC6JFzR9/view?usp=drivesdk",
+      "note": "Ersun 29.12: kalan ₺123.150, yıl sonuna kadar kapatılması isteniyor. KISMİ ÖDEME 2026-12-28: ₺50.000. Borç planındaki taksitler bu tutarın içinde, ayrıca toplanmamalı. Dekont: https://drive.google.com/file/d/1hFKj9JNg2GqmZ35kOA46W6zXgnqsvctl/view?usp=drivesdk KISMİ ÖDEME 2026-12-30: ₺50.000 (dekont alıcısı CG YMM, teyit edildi); kalan ₺73.150. Dekont Drive: https://drive.google.com/file/d/1YbXGtLYF6sylMxEJSUkS5MKjWC6JFzR9/view?usp=drivesdk YENİ MAİL 31.12 09:50 (31 Ara 09:49 · Paraşüt · 9 adet banka işlemi Paraşüt'e aktarıldı): 30.12 Garanti'den CG Yeminli Mali'ye ₺50.000 çıkış (Paraşüt banka bildirimi); bu ödeme olabilir, teyit et.",
       "uid": "li6nfh",
       "proof": "2026-12-28 Garanti'den ₺50.000 (+₺8,38) CG YMM'ye; Drive dekont 2026-12-28_CPA-Turk_50000TL; Ersun 29.12 bakiyeyi ₺173.150'den ₺123.150'ye indirdi"
     },
@@ -6997,7 +6997,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 09:46",
+  "updated": "2026-12-31 09:50",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7043,7 +7043,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25495f868a0399",
     "1a2549869444770f",
     "1a2549cf2decc12d",
     "1a254a186e10ee9f",
@@ -7342,7 +7341,8 @@
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FBNDJCMjhDNkNBQzRBMTAzRTMA",
     "1a2cab3d8cecc1f0",
     "1a2cad8b09004804",
-    "1a2cad8be5ced439"
+    "1a2cad8be5ced439",
+    "1a2cadcd2c8af887"
   ],
   "feed_order": [
     "qt5dom",
