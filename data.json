@@ -3087,6 +3087,10 @@
       "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
+          "text": "Vergi taksitlendirmesi (6183 tecil) yenilendi (Ahmet bildirdi, 31.12). (kaynak: WhatsApp (31 Ara 08:36, yazılı))",
+          "at": "2026-12-31 08:37"
+        },
+        {
           "text": "Memorae hatırlatması (31 Aralık): vergi 4. taksit ₺16.118,24, bugün 09:00. Dashboard'da ₺15.788 görünüyor, tutar farkı kontrol edilmeli. (kaynak: E-posta (31 Ara 08:30): Memorae · Yıl bitiyor, vergi taksiti ve yedi iş · 31 Ara)",
           "at": "2026-12-31 08:31"
         },
@@ -3201,10 +3205,6 @@
         {
           "text": "Paraşüt: 24 Aralık'ta Garanti hesabından €146 döviz satış çıkışı (Mobil DÖVİZ SATIŞ) Paraşüt'e aktarıldı ama eşleşmemiş; Paraşüt'te banka işlemiyle eşleştirilmeli. (kaynak: E-posta (25 Ara 08:19): Paraşüt · 1 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:20"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-24 no LT2VPE3D-0014 → https://drive.google.com/file/d/1tZjSU7h3FpHiELeqX8ob_GJJSqw0FlL1/view?usp=drivesdk",
-          "at": "2026-12-24 16:55"
         }
       ],
       "drawer": [
@@ -6997,7 +6997,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 08:36",
+  "updated": "2026-12-31 08:37",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7043,7 +7043,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2548577e9ba673",
     "1a254867394bfead",
     "1a254866b4dd333e",
     "1a25485eb3e8bfd8",
@@ -7342,7 +7341,8 @@
     "1a2ca89e92b45ac9",
     "1a2ca9416b14a7d2",
     "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E4NDFCREVGMDdEQzhEM0NFMTMA",
-    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E2MTJGMzdBMDhDMkQwMTMxNTgA"
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0E2MTJGMzdBMDhDMkQwMTMxNTgA",
+    "wamid.HBgMOTA1MzM3MjcwMDAwFQIAEhgUM0FBNDJCMjhDNkNBQzRBMTAzRTMA"
   ],
   "feed_order": [
     "qt5dom",
