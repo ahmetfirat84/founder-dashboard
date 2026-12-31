@@ -696,12 +696,12 @@
       "amount_try": 557.5,
       "urgency": "yellow",
       "title": "Adobe",
-      "note": "Adobe aboneliği ₺557,50 çekilemedi: VakıfBank şirket kartı ••3399 limiti yetersiz. Limit artırımı veya kart değişikliği gerekebilir. YENİ MAİL 01.11 17:23 (1 Kas 17:23 · Adobe · Ödemeniz yapılamadı): Adobe mail (1 Kas): son ödeme tarihi 29 Kas 2026, ₺557,50 Visa ••3399 ile tahsil edilemedi. YENİ MAİL 05.11 18:35 (5 Kas 18:34 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 05.11 VakıfBank bildirimi: Zorlu Tesis Yönetim'e 300 TL işlem de ••3399 kart limiti yetersizliğinden reddedildi.",
+      "note": "Adobe aboneliği ₺557,50 çekilemedi: VakıfBank şirket kartı ••3399 limiti yetersiz. Limit artırımı veya kart değişikliği gerekebilir. YENİ MAİL 01.11 17:23 (1 Kas 17:23 · Adobe · Ödemeniz yapılamadı): Adobe mail (1 Kas): son ödeme tarihi 29 Kas 2026, ₺557,50 Visa ••3399 ile tahsil edilemedi. YENİ MAİL 05.11 18:35 (5 Kas 18:34 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 05.11 VakıfBank bildirimi: Zorlu Tesis Yönetim'e 300 TL işlem de ••3399 kart limiti yetersizliğinden reddedildi. YENİ MAİL 31.12 18:44 (31 Ara 18:44 · Adobe · Adobe ile vergiden muaf işlem): Adobe Acrobat Pro faturası geldi (no 3687277925, 31.12.2026, ₺557,50, KDV'siz, kredi kartı); çekimin gerçekleşip gerçekleşmediği teyit edilmeli.",
       "invoice": {
-        "no": "3657596160",
-        "date": "2026-11-30",
+        "no": "3687277925",
+        "date": "2026-12-31",
         "amount_try": 557.5,
-        "drive_url": "https://drive.google.com/file/d/1ngBZYGH3ZjeoflJ6IXZjB1WuoFOFSxHg/view?usp=drivesdk"
+        "drive_url": "https://drive.google.com/file/d/1UGOkSJf0-Aw1O918A4LhrXNZtodhaznL/view?usp=drivesdk"
       }
     },
     {
@@ -3103,6 +3103,10 @@
       "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Adobe 2026-12-31 no 3687277925 ₺558 → https://drive.google.com/file/d/1UGOkSJf0-Aw1O918A4LhrXNZtodhaznL/view?usp=drivesdk",
+          "at": "2026-12-31 18:44"
+        },
+        {
           "text": "Garanti 30 Aralık Paraşüt bildirimi: CG Yeminli Mali'ye ₺50.000 tedarikçi ödemesi (CPA Türk satırıyla karşılaştır), MOBIL-FAST çıkışları ₺15.807 ve ₺14.500, ₺2.000 transfer, döviz satışı girişi ₺29.503,16 (EUR 53,89). 7 işlem Paraşüt'te eşleştirilmemiş. (kaynak: E-posta (31 Ara 09:49): Paraşüt · 9 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-31 09:50"
         },
@@ -3216,10 +3220,6 @@
         },
         {
           "text": "Paraşüt 24 Aralık banka bildirimi: 3 işlem eşleşmemiş (₺9.120 CEP ŞUBE çıkış, ₺7.868,67 döviz satışı girişi, ₺8,38 kesinti); Paraşüt'te eşleştirilmeli. (kaynak: E-posta (25 Ara 08:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-25 08:41"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (24 Ara, Garanti 73-6292565): -₺9.120 çıkış (CEP ŞUBE), +₺7.868,67 döviz satış girişi (EUR 53,895), -₺8,38 kesinti. 3 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (25 Ara 08:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 08:41"
         }
       ],
@@ -7015,7 +7015,7 @@
       ]
     }
   ],
-  "updated": "2026-12-31 14:45",
+  "updated": "2026-12-31 18:44",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7061,7 +7061,6 @@
     }
   ],
   "asistan_seen": [
-    "1a254d1dcb1ce2e3",
     "1a254ddd6cc6bacb",
     "1a254e9379428881",
     "1a254ec5fcc0e75b",
@@ -7360,7 +7359,8 @@
     "1a2ca4d6765c61cc",
     "1a2cb504ccf6c086",
     "1a2cbbcc983c1368",
-    "1a2cbeb4f0f39a66"
+    "1a2cbeb4f0f39a66",
+    "1a2ccc5fd733cc13"
   ],
   "feed_order": [
     "qt5dom",
