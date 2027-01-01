@@ -3126,6 +3126,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "Paraşüt 31.12.2026 banka özeti: KMH faiz/vergi/komisyon toplam ₺194,80 çıkış, İşCep kart borç ödemesi ₺4.805,18 çıkış, Yeniben Elektronik'ten ₺5.000 giriş; 6 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (1 Oca 09:40): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2027-01-01 09:40"
+        },
+        {
           "text": "Paraşüt: 31.12 İş Bankası'nda 6 banka işlemi aktarıldı, hepsi eşleşmemiş. Kalemler: KMH faiz/vergi/komisyon toplam ₺191, İşCep kart ödemesi ₺4.805,18 (çıkış), Yeniben Elektronik'ten ₺5.000 (giriş). Paraşüt'te banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (1 Oca 09:40): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2027-01-01 09:40"
         },
@@ -3239,10 +3243,6 @@
         },
         {
           "text": "Paraşüt bildirimi (24 Ara çıkışları): İş Bankası kart borç ödemesi ₺4.805,18 ve İstanbul Ticaret Odası ₺18.890,93 Paraşüt'e aktarıldı; 2 işlem eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 09:48): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-25 09:49"
-        },
-        {
-          "text": "Paraşüt bildirimi (24 Aralık banka çıkışları): İşCep kredi kartı borç ödemesi ₺4.805,18 ve İstanbul Ticaret Odası ₺18.890,93. İki işlem Paraşüt'te eşleştirilmemiş, kasa ve bankalar ekranından eşleştirilmeli. (kaynak: E-posta (25 Ara 09:48): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-25 09:49"
         }
       ],
@@ -7084,7 +7084,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2553356ecf6b53",
     "1a2554eac4fafca6",
     "1a255c816e5ec297",
     "1a255c8045107a7a",
@@ -7383,7 +7382,8 @@
     "1a2cd37ed3b9abc8",
     "1a2cf3dc4c43cd0e",
     "1a2cfa8ca064d521",
-    "1a2cffa40a58ef58"
+    "1a2cffa40a58ef58",
+    "1a2cffa4e7aaa024"
   ],
   "feed_order": [
     "qt5dom",
