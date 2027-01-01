@@ -2100,7 +2100,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2027-01-01 07:10",
+      "updated": "2027-01-01 13:34",
       "items": [
         {
           "uid": "s9mc5u",
@@ -3121,10 +3121,29 @@
           "source": "email",
           "id": "1a2cab3d8cecc1f0",
           "feed": false
+        },
+        {
+          "action_type": "Yanıt",
+          "category": "",
+          "party": "WorldFirst",
+          "amount": "",
+          "due": "",
+          "uid": "8atuyy",
+          "source": "mail-gelen",
+          "origin": "E-posta (1 Oca 13:33): WorldFirst · Confidential – Precautionary Note on Third-Party Data Securi",
+          "wamid": "1a2d0d001439d69a",
+          "mail_thread": "1a2d0d001439d69a",
+          "urgency": "gray",
+          "text": "WorldFirst World Account yetkili operatörlerine ve kimlik doğrulaması yapanlara e-postayı ilet; WorldFirst'e teyit yaz.",
+          "owner": ""
         }
       ],
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
+        {
+          "text": "WorldFirst e-postası (1 Oca 2027): Au10tix kimlik doğrulama sağlayıcısında veri ihlali; WorldFirst hesabı güvende. Yetkili operatörler e-postayı iletmeli, dolandırıcılığa karşı dikkatli olunmalı, WorldFirst'e iletim teyidi verilmeli. (kaynak: E-posta (1 Oca 13:33): WorldFirst · Confidential – Precautionary Note on Third-P)",
+          "at": "2027-01-01 13:34"
+        },
         {
           "text": "Paraşüt 31.12 banka bildirimi: ₺5.000 FAST transfer, ₺2.000 şube para çıkışı (Ahmet Faruk Fırat) ve ₺12,56 kesinti. 3 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (1 Oca 09:46): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2027-01-01 09:47"
@@ -3240,10 +3259,6 @@
         {
           "text": "Uber Eats Trendyol Go e-arşiv faturası (sipariş 11981252421, 25.12.2026): teslimat/hizmet bedeli faturası e-posta linkinde; ürün faturası ayrıca iş ortağından gelecek. Kişisel yemek siparişi ise şirket dışı gider olarak değerlendir. (kaynak: E-posta (25 Ara 21:27): Uber Eats Trendyol Go · Uber Eats Trendyol Go E-Arşiv Fa)",
           "at": "2026-12-25 21:28"
-        },
-        {
-          "text": "📎 belge arşivlendi: Anthropic 2026-12-25 no 2392-7781-3132 → https://drive.google.com/file/d/1UbR-4JOKYaqyv4VUHddMuWRphDc0gQ59/view?usp=drivesdk",
-          "at": "2026-12-25 17:41"
         }
       ],
       "drawer": [
@@ -7038,7 +7053,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 12:11",
+  "updated": "2027-01-01 13:34",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7084,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25673dd7aea61b",
     "1a258e149d592ab6",
     "1a258e57c0a28350",
     "1a258fcfa77ae723",
@@ -7383,7 +7397,8 @@
     "1a2d000343118cd1",
     "1a2d00040dc91c86",
     "1a2d008654f635d0",
-    "1a2d084501c8acc3"
+    "1a2d084501c8acc3",
+    "1a2d0d001439d69a"
   ],
   "feed_order": [
     "qt5dom",
