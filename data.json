@@ -3126,6 +3126,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (31 Aralık 2026, Garanti 73-6292565): -5.000 TL MOBIL-FAST transfer, -2.000 TL CEP ŞUBE (Ahmet Faruk Fırat), 2 kesinti (-8,37 ve -4,19 TL). 3 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (1 Oca 09:46): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2027-01-01 09:47"
+        },
+        {
           "text": "Paraşüt 31.12.2026 banka özeti: KMH faiz/vergi/komisyon toplam ₺194,80 çıkış, İşCep kart borç ödemesi ₺4.805,18 çıkış, Yeniben Elektronik'ten ₺5.000 giriş; 6 işlem Paraşüt'te eşleştirilmeyi bekliyor. (kaynak: E-posta (1 Oca 09:40): Paraşüt · 6 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2027-01-01 09:40"
         },
@@ -3240,10 +3244,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-25 no LT2VPE3D-0015 → https://drive.google.com/file/d/1KbdDRU8xC8Sn-C5NBHkX0fqLS_25ZJr3/view?usp=drivesdk",
           "at": "2026-12-25 17:41"
-        },
-        {
-          "text": "Paraşüt bildirimi (24 Ara çıkışları): İş Bankası kart borç ödemesi ₺4.805,18 ve İstanbul Ticaret Odası ₺18.890,93 Paraşüt'e aktarıldı; 2 işlem eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (25 Ara 09:48): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-25 09:49"
         }
       ],
       "drawer": [
@@ -7038,7 +7038,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 09:40",
+  "updated": "2027-01-01 09:47",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7084,7 +7084,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2554eac4fafca6",
     "1a255c816e5ec297",
     "1a255c8045107a7a",
     "1a255edf6e3e8a1c",
@@ -7383,7 +7382,8 @@
     "1a2cf3dc4c43cd0e",
     "1a2cfa8ca064d521",
     "1a2cffa40a58ef58",
-    "1a2cffa4e7aaa024"
+    "1a2cffa4e7aaa024",
+    "1a2d000343118cd1"
   ],
   "feed_order": [
     "qt5dom",
