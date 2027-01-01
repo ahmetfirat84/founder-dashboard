@@ -3141,6 +3141,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "Yeniben İş Bankası üye işyeri hesap özeti (31.12.2026, işyeri 685272023) e-postayla geldi; ekteki PDF'i kontrol edilecek. (kaynak: E-posta (1 Oca 23:54): Turkiye Is Bankasi A.S · 31.12.2026 Tarihli Üye İşyeri He)",
+          "at": "2027-01-01 23:55"
+        },
+        {
           "text": "İş Bankası 31.12.2026 üye işyeri hesap özeti (Yeniben Elektronik, işyeri 685272023) e-postada ekte geldi; POS tahsilat mutabakatı için kontrol edilebilir. (kaynak: E-posta (1 Oca 23:55): Turkiye Is Bankasi A.S · 31.12.2026 Tarihli Üye İşyeri He)",
           "at": "2027-01-01 23:55"
         },
@@ -3254,10 +3258,6 @@
         },
         {
           "text": "Paraşüt: 25 Aralık'ta İş Bankası işlemleri aktarıldı (döviz satış virmanı ₺301.922,10, hesaplar arası virman -₺301.838,35, EFT ücreti -₺83,75). 2 eşleşmemiş işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-26 09:41"
-        },
-        {
-          "text": "Paraşüt 25.12 banka bildirimi: 301.922,10 TL virman girişi, 301.838,35 TL virman çıkışı, 83,75 TL EFT ücreti. Paraşüt'te 2 işlem eşleştirme bekliyor. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-26 09:41"
         }
       ],
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a259ee6a4ea80a6",
     "1a259fe48bc03764",
     "1a25a1396f6cb06c",
     "1a25a5d8e9908bc8",
@@ -7398,7 +7397,8 @@
     "1a2d11a30c97ab97",
     "1a2d143c698e9601",
     "1a2d176607769075",
-    "1a2d3090a07a8653"
+    "1a2d3090a07a8653",
+    "1a2d308abcb95c4c"
   ],
   "feed_order": [
     "qt5dom",
