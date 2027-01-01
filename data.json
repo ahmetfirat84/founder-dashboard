@@ -1436,12 +1436,12 @@
       "imp": "high",
       "urgency": "orange",
       "title": "Google Workspace (andnewme.com)",
-      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: Your invoice is available for andnewme.c): Kasım 2026 Workspace faturası 5757225137 geldi, ₺1.195,60 (KDV 0%), karttan otomatik çekilecek; önceki ödeme reddedilmişti, kart bakiyesi/limiti kontrol edilmeli. YENİ MAİL 02.01 02:55 (2 Oca 02:54 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Aralık faturası 5783217966 kesildi, ₺1.195,60 (KDV %0); Google otomatik çekecek, önceki ödeme reddi sürüyorsa kart güncellenmeli",
+      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: Your invoice is available for andnewme.c): Kasım 2026 Workspace faturası 5757225137 geldi, ₺1.195,60 (KDV 0%), karttan otomatik çekilecek; önceki ödeme reddedilmişti, kart bakiyesi/limiti kontrol edilmeli. YENİ MAİL 02.01 02:55 (2 Oca 02:54 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Aralık faturası 5783217966 kesildi, ₺1.195,60 (KDV %0); Google otomatik çekecek, önceki ödeme reddi sürüyorsa kart güncellenmeli YENİ MAİL 02.01 02:55 (2 Oca 02:54 · Google Payments · Google Workspace: Your invoice is available for andnewme.c): Aralık 2026 faturası 5783217966 kesildi, ₺1.195,60 (KDV %0), otomatik çekilecek; önceki ödeme reddi sürerse kart güncellenmeli",
       "invoice": {
         "no": "5783217966",
         "date": "2026-12-31",
         "amount_try": 1195.6,
-        "drive_url": "https://drive.google.com/file/d/1tQu9EzcGFhQ1oC8qdULWNirFDSC34JLf/view?usp=drivesdk"
+        "drive_url": "https://drive.google.com/file/d/1bvBaQo6uvjN2-8Fn-Vsqg_qX7IEKurYr/view?usp=drivesdk"
       }
     },
     {
@@ -3141,6 +3141,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Google Workspace 2026-12-31 no 5783217966 ₺1.196 → https://drive.google.com/file/d/1bvBaQo6uvjN2-8Fn-Vsqg_qX7IEKurYr/view?usp=drivesdk",
+          "at": "2027-01-02 02:55"
+        },
+        {
           "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-12-31 no 5783217966 ₺1.196 → https://drive.google.com/file/d/1tQu9EzcGFhQ1oC8qdULWNirFDSC34JLf/view?usp=drivesdk",
           "at": "2027-01-02 02:55"
         },
@@ -3255,10 +3259,6 @@
         {
           "text": "Paraşüt haftalık özet (28 Ara): gecikmiş tahsilat 835.762,09 TL (62 fatura), gecikmiş ödeme 1.399.865,31 TL (479 gider), toplam ödenmemiş gider 2.489.896,74 TL. Aksiyon gerektiren vade bildirimi yok. (kaynak: E-posta (28 Ara 04:05): Paraşüt · Haftalık Finansal Durumunuz)",
           "at": "2026-12-28 04:05"
-        },
-        {
-          "text": "Paraşüt banka bildirimi (25 Ara, Garanti 73-6292565): Orya Hotel'e ₺50.000 çıkış (CEP ŞUBE, otel konaklama), Ahmet Faruk Fırat'a ₺50.000 çıkış, Nate kalan bakiye FAST ₺50.000, Yeniben Elektronik'e hesaplar arası ₺301.838,35 transfer; ayrıca 2 adet ₺8,38 ve ₺16,76 kesinti. 6 işlem Paraşüt'te eşleşmem (kaynak: E-posta (26 Ara 09:49): Paraşüt · 7 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-26 09:50"
         }
       ],
       "drawer": [
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25a1396f6cb06c",
     "1a25a5d8e9908bc8",
     "1a25a763a3c7e090",
     "1a25ad4ffb208ee0",
@@ -7398,7 +7397,8 @@
     "1a2d176607769075",
     "1a2d3090a07a8653",
     "1a2d308abcb95c4c",
-    "1a2d3ad67a50fe9f"
+    "1a2d3ad67a50fe9f",
+    "1a2d3ad58a4fd6be"
   ],
   "feed_order": [
     "qt5dom",
