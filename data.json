@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "2026-10-16_sabah-brifing (Drive: 09_Management/briefing-system/handoffs)",
   "priorities": [
     "HubSpot Maximum monthly credits = 3.000 gir (yenileme 17 Ekim, en geç 10:00)",
@@ -2082,6 +2082,16 @@
       "urgency": "gray",
       "title": "Kanyon",
       "note": "Kanyon e-Arşiv KEV2026000000654 (31.12.2026), ₺2.533,20. Fatura detayı ve vade e-Arşiv portalından teyit edilecek."
+    },
+    {
+      "title": "Garanti BBVA avans hesabı (6873266)",
+      "action_type": "Ödeme",
+      "category": "Banka",
+      "party": "Garanti BBVA",
+      "amount": "₺15.455",
+      "due": "Gecikmiş (31.12 uyarısı)",
+      "urgency": "red",
+      "note": "Minimum ödeme son ödeme tarihinde ödenmemiş. 30.12'de Yeniben'den şahsi QNB hesabına ₺14.500 gönderilmiş; bu borca ödendiğine dair kanıt yok."
     }
   ],
   "departments": [
@@ -2090,7 +2100,7 @@
       "name": "BATU",
       "area": "Muhasebe",
       "status": "red",
-      "updated": "2026-12-31 07:07",
+      "updated": "2027-01-01 07:10",
       "items": [
         {
           "uid": "s9mc5u",
@@ -3099,9 +3109,21 @@
           "id": "1a25fb078d3a3b9c",
           "due_date": "2026-12-30",
           "feed": false
+        },
+        {
+          "text": "Garanti BBVA avans hesabı 6873266: minimum ₺15.455 son ödeme tarihinde ödenmemiş (31.12 uyarısı); KKB gecikme kaydı oluşmadan öde.",
+          "action_type": "Ödeme",
+          "category": "Banka",
+          "party": "Garanti BBVA",
+          "amount": "₺15.455",
+          "due": "Gecikmiş",
+          "urgency": "red",
+          "source": "email",
+          "id": "1a2cab3d8cecc1f0",
+          "feed": false
         }
       ],
-      "summary": "CPA Türk kalan ₺73.150 (bugün vadeli); İstanbul Cerrahi ₺97.667 için ödeme kanıtı yok",
+      "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
           "text": "📎 fatura-gelen arşivlendi: Adobe 2026-12-31 no 3687277925 ₺558 → https://drive.google.com/file/d/1UGOkSJf0-Aw1O918A4LhrXNZtodhaznL/view?usp=drivesdk",
@@ -7016,7 +7038,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 06:14",
+  "updated": "2027-01-01 07:10",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -11914,7 +11936,7 @@
       ]
     }
   ],
-  "meetings_date": "2026-12-31",
+  "meetings_date": "2027-01-01",
   "directory": [
     {
       "id": "g5cmcp",
