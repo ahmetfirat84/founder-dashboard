@@ -1420,7 +1420,7 @@
       "imp": "high",
       "due_date": "2027-01-04",
       "title": "Google Workspace",
-      "note": "deparyapi.com Google Workspace Business Plus son ödeme alınamadı; Yönetici konsolu > Faturalandırma'dan ödeme yöntemini güncelle, yoksa 4 Ocak'ta tüm kullanıcı hizmetleri askıya alınır. YENİ MAİL 25.12 07:17 (25 Ara 07:17 · Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor. Hemen Yenileyin): Natro: deparyapi.com alan adı 09.02.2027'de doluyor (45 gün kaldı), süre geçerse geç yenileme bedeli uygulanır."
+      "note": "deparyapi.com Google Workspace Business Plus son ödeme alınamadı; Yönetici konsolu > Faturalandırma'dan ödeme yöntemini güncelle, yoksa 4 Ocak'ta tüm kullanıcı hizmetleri askıya alınır. YENİ MAİL 25.12 07:17 (25 Ara 07:17 · Natro Müşteri Hizmetleri · Alan Adınızın süresi doluyor. Hemen Yenileyin): Natro: deparyapi.com alan adı 09.02.2027'de doluyor (45 gün kaldı), süre geçerse geç yenileme bedeli uygulanır. YENİ MAİL 01.01 15:40 (1 Oca 15:40 · The Google Workspace Team · Ödeme sorunu: deparyapi.com için Google Workspac): 1 Oca yeni mail: askıya alma tarihi 5 Şubat 2027 (tüm kullanıcılar); Yönetici konsolu > Faturalandırma'dan ödeme yöntemi güncellenmeli."
     },
     {
       "action_type": "Ödeme",
@@ -7053,7 +7053,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 14:55",
+  "updated": "2027-01-01 15:40",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a2592ca1d6851a5",
     "1a2592cbe76066bb",
     "1a2594c7d6fdf631",
     "1a259ee6a4ea80a6",
@@ -7398,7 +7397,8 @@
     "1a2d0d001439d69a",
     "1a2d0e331c81d530",
     "1a2d11ab74f5d8f5",
-    "1a2d11a30c97ab97"
+    "1a2d11a30c97ab97",
+    "1a2d143c698e9601"
   ],
   "feed_order": [
     "qt5dom",
