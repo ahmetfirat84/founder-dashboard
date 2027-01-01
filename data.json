@@ -841,7 +841,7 @@
       "amount_try": 16343.33,
       "urgency": "red",
       "title": "Akbank",
-      "note": "Akbank Artı Para kredisi gecikmiş: ₺16.343,33 ödeme uyarısı (e-posta 05.11). Ödeme yapıldıysa dekontu işle. YENİ MAİL 11.11 10:59 (11 Kas 10:59 · AKBANK · Gecikmeli Borcunuz Hakkında): 11 Kas 07:59 Akbank'tan yeni gecikme hatırlatması geldi: ₺16.343,33 ödeme günü geçti; ödenmediyse hemen ödenmeli. YENİ MAİL 25.11 11:44 (25 Kas 11:43 · AKBANK · Artı Para Faiz Oranı Değişikliği): Akbank 25 Kas e-postası: 01.12.2026'dan itibaren Artı Para aylık faiz %4,25'ten %4,08'e, gecikme faizi %4,55'ten %4,38'e düşüyor. YENİ MAİL 01.12 10:24 (1 Ara 10:23 · AKBANK · Artı Para'nız Hakkında Bilgilendirme): Artı Para borç bilgilendirmesi artık e-posta yerine Akbank Mobil 'Mesajlarım'dan takip edilecek (1 Ara 2026 bildirimi)."
+      "note": "Akbank Artı Para kredisi gecikmiş: ₺16.343,33 ödeme uyarısı (e-posta 05.11). Ödeme yapıldıysa dekontu işle. YENİ MAİL 11.11 10:59 (11 Kas 10:59 · AKBANK · Gecikmeli Borcunuz Hakkında): 11 Kas 07:59 Akbank'tan yeni gecikme hatırlatması geldi: ₺16.343,33 ödeme günü geçti; ödenmediyse hemen ödenmeli. YENİ MAİL 25.11 11:44 (25 Kas 11:43 · AKBANK · Artı Para Faiz Oranı Değişikliği): Akbank 25 Kas e-postası: 01.12.2026'dan itibaren Artı Para aylık faiz %4,25'ten %4,08'e, gecikme faizi %4,55'ten %4,38'e düşüyor. YENİ MAİL 01.12 10:24 (1 Ara 10:23 · AKBANK · Artı Para'nız Hakkında Bilgilendirme): Artı Para borç bilgilendirmesi artık e-posta yerine Akbank Mobil 'Mesajlarım'dan takip edilecek (1 Ara 2026 bildirimi). YENİ MAİL 01.01 12:11 (1 Oca 12:11 · AKBANK · Artı Para'nız Hakkında Bilgilendirme): 01.01.2027 Akbank maili: Artı Para borç bilgilendirmesi e-postada değil, Akbank Mobil Mesajlarım'da; tutar ve son ödeme oradan kontrol edilmeli."
     },
     {
       "action_type": "Ödeme",
@@ -7038,7 +7038,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 09:56",
+  "updated": "2027-01-01 12:11",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7084,7 +7084,6 @@
     }
   ],
   "asistan_seen": [
-    "1a255edf6e3e8a1c",
     "1a25673dd7aea61b",
     "1a258e149d592ab6",
     "1a258e57c0a28350",
@@ -7383,7 +7382,8 @@
     "1a2cffa4e7aaa024",
     "1a2d000343118cd1",
     "1a2d00040dc91c86",
-    "1a2d008654f635d0"
+    "1a2d008654f635d0",
+    "1a2d084501c8acc3"
   ],
   "feed_order": [
     "qt5dom",
