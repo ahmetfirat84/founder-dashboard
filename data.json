@@ -6452,6 +6452,10 @@
       ],
       "notes": [
         {
+          "text": "Yahoo DMARC aggregate raporu (andnewme.com, gönderen sky.com): bilgi amaçlı, işlem gerekmiyor. (kaynak: E-posta (1 Oca 09:24): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Sub)",
+          "at": "2027-01-01 09:56"
+        },
+        {
           "text": "Anthropic bildirimi: Claude sohbet/proje başlıkları ve sayfa adresleri yanlışlıkla Sift (dolandırıcılık önleme sağlayıcısı) ile paylaşıldı, konum verisi sınırlı ölçüde gitti. Yönetilen cihazlarda Claude Desktop'u yeniden başlat, tarayıcıları yeniden aç, mobil uygulamayı 1.260709 veya üstüne güncelle (kaynak: E-posta (1 Oca 06:13): Claude Team · Fixing a data-sharing issue with a fraud pr)",
           "at": "2027-01-01 06:14"
         },
@@ -6566,10 +6570,6 @@
         {
           "text": "Natro: 1 Ocak 2027 yenilemelerinde PHP 8.2 ve eski sürümlü siteler için paket tutarına %7 ile %20 arasında ek ücret uygulanacak; siteleri PHP 8.3+ sürümüne geçirmek bu ücreti önler. (kaynak: E-posta (1 Ara 15:22): Natro Müşteri Hizmetleri · PHP sürüm güncellemesi ve 1 Oc)",
           "at": "2026-12-01 15:23"
-        },
-        {
-          "text": "'Print alınacak evraklar' maili turker.ahmetoglu@kanyon.com.tr adresine teslim edilemedi (alıcı adresi bulunamadı); doğru iletişim adresi teyit edilmeli. (kaynak: E-posta (1 Ara 12:08): postmaster@eczacibasi.com.tr · Undeliverable: Print alına)",
-          "at": "2026-12-01 12:09"
         }
       ]
     },
@@ -7038,7 +7038,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 09:47",
+  "updated": "2027-01-01 09:56",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7084,7 +7084,6 @@
     }
   ],
   "asistan_seen": [
-    "1a255c8045107a7a",
     "1a255edf6e3e8a1c",
     "1a25673dd7aea61b",
     "1a258e149d592ab6",
@@ -7383,7 +7382,8 @@
     "1a2cffa40a58ef58",
     "1a2cffa4e7aaa024",
     "1a2d000343118cd1",
-    "1a2d00040dc91c86"
+    "1a2d00040dc91c86",
+    "1a2d008654f635d0"
   ],
   "feed_order": [
     "qt5dom",
