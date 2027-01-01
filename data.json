@@ -3126,6 +3126,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "Paraşüt 31.12 banka bildirimi: ₺5.000 FAST transfer, ₺2.000 şube para çıkışı (Ahmet Faruk Fırat) ve ₺12,56 kesinti. 3 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (1 Oca 09:46): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2027-01-01 09:47"
+        },
+        {
           "text": "Paraşüt bildirimi (31 Aralık 2026, Garanti 73-6292565): -5.000 TL MOBIL-FAST transfer, -2.000 TL CEP ŞUBE (Ahmet Faruk Fırat), 2 kesinti (-8,37 ve -4,19 TL). 3 işlem Paraşüt'te eşleşmemiş, banka hesabı sayfasından eşleştirilmeli. (kaynak: E-posta (1 Oca 09:46): Paraşüt · 4 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2027-01-01 09:47"
         },
@@ -3239,10 +3243,6 @@
         },
         {
           "text": "📎 belge arşivlendi: Anthropic 2026-12-25 no 2392-7781-3132 → https://drive.google.com/file/d/1UbR-4JOKYaqyv4VUHddMuWRphDc0gQ59/view?usp=drivesdk",
-          "at": "2026-12-25 17:41"
-        },
-        {
-          "text": "📎 fatura-gelen arşivlendi: Anthropic 2026-12-25 no LT2VPE3D-0015 → https://drive.google.com/file/d/1KbdDRU8xC8Sn-C5NBHkX0fqLS_25ZJr3/view?usp=drivesdk",
           "at": "2026-12-25 17:41"
         }
       ],
@@ -7084,7 +7084,6 @@
     }
   ],
   "asistan_seen": [
-    "1a255c816e5ec297",
     "1a255c8045107a7a",
     "1a255edf6e3e8a1c",
     "1a25673dd7aea61b",
@@ -7383,7 +7382,8 @@
     "1a2cfa8ca064d521",
     "1a2cffa40a58ef58",
     "1a2cffa4e7aaa024",
-    "1a2d000343118cd1"
+    "1a2d000343118cd1",
+    "1a2d00040dc91c86"
   ],
   "feed_order": [
     "qt5dom",
