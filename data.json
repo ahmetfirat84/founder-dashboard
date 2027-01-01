@@ -1436,12 +1436,12 @@
       "imp": "high",
       "urgency": "orange",
       "title": "Google Workspace (andnewme.com)",
-      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: Your invoice is available for andnewme.c): Kasım 2026 Workspace faturası 5757225137 geldi, ₺1.195,60 (KDV 0%), karttan otomatik çekilecek; önceki ödeme reddedilmişti, kart bakiyesi/limiti kontrol edilmeli.",
+      "note": "andnewme.com Google Workspace ödemesi Visa *0149 kartında yetersiz bakiye nedeniyle reddedildi (1 Ara). Yönetici Konsolu > Faturalandırma'dan ödeme yöntemini güncelle ve bakiyeyi öde. YENİ MAİL 01.12 22:07 (1 Ara 22:06 · Google Payments · Google Workspace: Payment was declined for andnewme.com): 1 Ara 2026'da yine reddedildi (yetersiz bakiye); hizmet kısa süre devam edebilir, Admin Console > Billing'den ödeme yöntemi güncellenmeli. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Kasım faturası 5757225137 (₺1.195,60) kesildi, karttan otomatik tahsil edilecek; önceki ödeme reddi sürerse çekim başarısız olabilir. YENİ MAİL 02.12 06:16 (2 Ara 06:16 · Google Payments · Google Workspace: Your invoice is available for andnewme.c): Kasım 2026 Workspace faturası 5757225137 geldi, ₺1.195,60 (KDV 0%), karttan otomatik çekilecek; önceki ödeme reddedilmişti, kart bakiyesi/limiti kontrol edilmeli. YENİ MAİL 02.01 02:55 (2 Oca 02:54 · Google Payments · Google Workspace: andnewme.com için faturanız hazır): Aralık faturası 5783217966 kesildi, ₺1.195,60 (KDV %0); Google otomatik çekecek, önceki ödeme reddi sürüyorsa kart güncellenmeli",
       "invoice": {
-        "no": "5757225137",
-        "date": "2026-11-30",
+        "no": "5783217966",
+        "date": "2026-12-31",
         "amount_try": 1195.6,
-        "drive_url": "https://drive.google.com/file/d/1BK_wa_KbyTSL_fWF4QXrBR6z3zG3LxoP/view?usp=drivesdk"
+        "drive_url": "https://drive.google.com/file/d/1tQu9EzcGFhQ1oC8qdULWNirFDSC34JLf/view?usp=drivesdk"
       }
     },
     {
@@ -3141,6 +3141,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "📎 fatura-gelen arşivlendi: Google Workspace (andnewme.com) 2026-12-31 no 5783217966 ₺1.196 → https://drive.google.com/file/d/1tQu9EzcGFhQ1oC8qdULWNirFDSC34JLf/view?usp=drivesdk",
+          "at": "2027-01-02 02:55"
+        },
+        {
           "text": "Yeniben İş Bankası üye işyeri hesap özeti (31.12.2026, işyeri 685272023) e-postayla geldi; ekteki PDF'i kontrol edilecek. (kaynak: E-posta (1 Oca 23:54): Turkiye Is Bankasi A.S · 31.12.2026 Tarihli Üye İşyeri He)",
           "at": "2027-01-01 23:55"
         },
@@ -3255,10 +3259,6 @@
         {
           "text": "Paraşüt banka bildirimi (25 Ara, Garanti 73-6292565): Orya Hotel'e ₺50.000 çıkış (CEP ŞUBE, otel konaklama), Ahmet Faruk Fırat'a ₺50.000 çıkış, Nate kalan bakiye FAST ₺50.000, Yeniben Elektronik'e hesaplar arası ₺301.838,35 transfer; ayrıca 2 adet ₺8,38 ve ₺16,76 kesinti. 6 işlem Paraşüt'te eşleşmem (kaynak: E-posta (26 Ara 09:49): Paraşüt · 7 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-26 09:50"
-        },
-        {
-          "text": "Paraşüt: 25 Aralık'ta İş Bankası işlemleri aktarıldı (döviz satış virmanı ₺301.922,10, hesaplar arası virman -₺301.838,35, EFT ücreti -₺83,75). 2 eşleşmemiş işlem Paraşüt'te banka hesabından eşleştirilmeli. (kaynak: E-posta (26 Ara 09:41): Paraşüt · 3 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-26 09:41"
         }
       ],
       "drawer": [
@@ -7053,7 +7053,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 23:55",
+  "updated": "2027-01-02 02:55",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a259fe48bc03764",
     "1a25a1396f6cb06c",
     "1a25a5d8e9908bc8",
     "1a25a763a3c7e090",
@@ -7398,7 +7397,8 @@
     "1a2d143c698e9601",
     "1a2d176607769075",
     "1a2d3090a07a8653",
-    "1a2d308abcb95c4c"
+    "1a2d308abcb95c4c",
+    "1a2d3ad67a50fe9f"
   ],
   "feed_order": [
     "qt5dom",
