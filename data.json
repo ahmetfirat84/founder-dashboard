@@ -6467,6 +6467,10 @@
       ],
       "notes": [
         {
+          "text": "Google Apps Script 'asistan-mail-to-dashboard' 31 Aralık 13:54–14:18 arasında 24 kez 'premium gmail' günlük kota hatası verdi; mail aktarımı bu süre boyunca çalışmamış olabilir. Trigger sıklığını azaltmak ya da kotanın sıfırlanmasını beklemek gerekebilir. (kaynak: E-posta (1 Oca 13:54): noreply-apps-scripts-notifications@googl · Summary of fai)",
+          "at": "2027-01-01 13:55"
+        },
+        {
           "text": "Yahoo DMARC aggregate raporu (andnewme.com, gönderen sky.com): bilgi amaçlı, işlem gerekmiyor. (kaynak: E-posta (1 Oca 09:24): noreply@dmarc.yahoo.com · Report Domain: andnewme.com Sub)",
           "at": "2027-01-01 09:56"
         },
@@ -6581,10 +6585,6 @@
         {
           "text": "EnskAI (Georgi Ivanov): Elite yıllık €4.990 + KDV (ek kullanıcı €500/yıl), 1 yıl taahhüt; 30 dk demo teklifi, karar bekliyor. (kaynak: E-posta (1 Ara 18:46): Georgi Ivanov · Re: Please switch on the Claude connector)",
           "at": "2026-12-01 18:47"
-        },
-        {
-          "text": "Natro: 1 Ocak 2027 yenilemelerinde PHP 8.2 ve eski sürümlü siteler için paket tutarına %7 ile %20 arasında ek ücret uygulanacak; siteleri PHP 8.3+ sürümüne geçirmek bu ücreti önler. (kaynak: E-posta (1 Ara 15:22): Natro Müşteri Hizmetleri · PHP sürüm güncellemesi ve 1 Oc)",
-          "at": "2026-12-01 15:23"
         }
       ]
     },
@@ -7053,7 +7053,7 @@
       ]
     }
   ],
-  "updated": "2027-01-01 13:34",
+  "updated": "2027-01-01 13:55",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a258e149d592ab6",
     "1a258e57c0a28350",
     "1a258fcfa77ae723",
     "1a2592ca1d6851a5",
@@ -7398,7 +7397,8 @@
     "1a2d00040dc91c86",
     "1a2d008654f635d0",
     "1a2d084501c8acc3",
-    "1a2d0d001439d69a"
+    "1a2d0d001439d69a",
+    "1a2d0e331c81d530"
   ],
   "feed_order": [
     "qt5dom",
