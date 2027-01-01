@@ -1901,7 +1901,7 @@
       "amount_try": 56.25,
       "urgency": "gray",
       "title": "X (Twitter)",
-      "note": "X aboneliği ₺56,25 çekilemedi: VakıfBank ••3399 kartı. Ödeme yöntemi güncellenmezse abonelik duracak. YENİ MAİL 30.12 02:55 (30 Ara 02:55 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): VakıfBank 29.12 bildirimi: ••3399 kartında limit yetersiz, işlem reddedildi. YENİ MAİL 30.12 02:55 (30 Ara 02:54 · X · ₺56.25 payment to X was unsuccessful again): 29 Ara 23:54'te ikinci kez denendi, yine başarısız (VakıfBank ••3399). YENİ MAİL 01.01 14:55 (1 Oca 14:55 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 1 Oca 2027 VakıfBank bildirimi: ••3399 kartında limit yetersiz, 56,25 TL X aboneliği yine çekilemedi."
+      "note": "X aboneliği ₺56,25 çekilemedi: VakıfBank ••3399 kartı. Ödeme yöntemi güncellenmezse abonelik duracak. YENİ MAİL 30.12 02:55 (30 Ara 02:55 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): VakıfBank 29.12 bildirimi: ••3399 kartında limit yetersiz, işlem reddedildi. YENİ MAİL 30.12 02:55 (30 Ara 02:54 · X · ₺56.25 payment to X was unsuccessful again): 29 Ara 23:54'te ikinci kez denendi, yine başarısız (VakıfBank ••3399). YENİ MAİL 01.01 14:55 (1 Oca 14:55 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 1 Oca 2027 VakıfBank bildirimi: ••3399 kartında limit yetersiz, 56,25 TL X aboneliği yine çekilemedi. YENİ MAİL 01.01 14:55 (1 Oca 14:54 · X · ₺56.25 payment to X was unsuccessful again): 1 Oca 2027'de tekrar denendi, Visa ••3399 ile yine başarısız; ödeme yöntemi güncellenmezse abonelik durur."
     },
     {
       "action_type": "Ödeme",
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a258fcfa77ae723",
     "1a2592ca1d6851a5",
     "1a2592cbe76066bb",
     "1a2594c7d6fdf631",
@@ -7398,7 +7397,8 @@
     "1a2d084501c8acc3",
     "1a2d0d001439d69a",
     "1a2d0e331c81d530",
-    "1a2d11ab74f5d8f5"
+    "1a2d11ab74f5d8f5",
+    "1a2d11a30c97ab97"
   ],
   "feed_order": [
     "qt5dom",
