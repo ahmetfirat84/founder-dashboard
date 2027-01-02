@@ -3135,6 +3135,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "Paraşüt bildirimi (02.01.2027): Garanti 73-6292565 hesabından 01.01.2027'de 1.890,00 TL MOBIL-FAST çıkışı ve 10,12 TL kesinti Paraşüt'e aktarıldı; 2 işlem henüz eşleştirilmemiş (Paraşüt Kasa ve Bankalar'dan eşleştirilmeli). (kaynak: E-posta (2 Oca 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
+          "at": "2027-01-02 09:47"
+        },
+        {
           "text": "Paraşüt bildirimi (01.01.2027): Garanti 73-6292565 hesabından MOBIL-FAST-4970000211 ile ₺1.890,00 çıkış ve ₺10,12 kesinti Paraşüt'e aktarıldı; 2 eşleşmemiş işlem var, Paraşüt kasa-ve-bankalar sayfasından eşleştirilmeli. (kaynak: E-posta (2 Oca 09:46): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2027-01-02 09:47"
         },
@@ -3249,10 +3253,6 @@
         {
           "text": "📎 fatura-gelen arşivlendi: IC Hospital (MK Hastane) 2026-12-29 no MKY2026000000934 ₺67.217 → https://drive.google.com/file/d/13i6vieteCVhoenWOBGl7TDdDpz4ZA1zB/view?usp=drivesdk",
           "at": "2026-12-29 11:36"
-        },
-        {
-          "text": "Paraşüt bildirimi (28 Aralık): Garanti hesabından CG Yeminli Mali Müşavirlik'e ₺50.000 ödeme + ₺8,38 kesinti çıktı; Paraşüt'te 1 işlem eşleşmemiş, banka hesabından eşleştirilmeli. (kaynak: E-posta (29 Ara 09:47): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
-          "at": "2026-12-29 09:47"
         }
       ],
       "drawer": [
@@ -7105,7 +7105,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25c31129dd3a5f",
     "1a25c412c590ef01",
     "1a25e1e7ce2511bc",
     "1a25e2b2379fe6ff",
@@ -7404,7 +7403,8 @@
     "1a2d411ac6f22e30",
     "1a2d4ca030fde62b",
     "1a2d51690bed4f60",
-    "1a2d52657a9f52a4"
+    "1a2d52657a9f52a4",
+    "1a2d526607761d8e"
   ],
   "feed_order": [
     "qt5dom",
