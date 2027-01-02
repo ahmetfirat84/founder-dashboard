@@ -696,7 +696,7 @@
       "amount_try": 557.5,
       "urgency": "yellow",
       "title": "Adobe",
-      "note": "Adobe aboneliği ₺557,50 çekilemedi: VakıfBank şirket kartı ••3399 limiti yetersiz. Limit artırımı veya kart değişikliği gerekebilir. YENİ MAİL 01.11 17:23 (1 Kas 17:23 · Adobe · Ödemeniz yapılamadı): Adobe mail (1 Kas): son ödeme tarihi 29 Kas 2026, ₺557,50 Visa ••3399 ile tahsil edilemedi. YENİ MAİL 05.11 18:35 (5 Kas 18:34 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 05.11 VakıfBank bildirimi: Zorlu Tesis Yönetim'e 300 TL işlem de ••3399 kart limiti yetersizliğinden reddedildi. YENİ MAİL 31.12 18:44 (31 Ara 18:44 · Adobe · Adobe ile vergiden muaf işlem): Adobe Acrobat Pro faturası geldi (no 3687277925, 31.12.2026, ₺557,50, KDV'siz, kredi kartı); çekimin gerçekleşip gerçekleşmediği teyit edilmeli. YENİ MAİL 31.12 20:01 (31 Ara 20:01 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 31.12 17:01 VakıfBank tekrar bildirdi: ••3399 kartında limit yetersiz (Adobe ₺557,50). YENİ MAİL 01.01 08:11 (1 Oca 08:11 · Adobe · Ödemeniz yapılamadı): Adobe Acrobat Pro ₺557,50 ödemesi 31.12.2026'da yine reddedildi; son ödeme tarihi 29.01.2027. Kart ••3399 limitini artırın ya da kartı güncelleyin.",
+      "note": "Adobe aboneliği ₺557,50 çekilemedi: VakıfBank şirket kartı ••3399 limiti yetersiz. Limit artırımı veya kart değişikliği gerekebilir. YENİ MAİL 01.11 17:23 (1 Kas 17:23 · Adobe · Ödemeniz yapılamadı): Adobe mail (1 Kas): son ödeme tarihi 29 Kas 2026, ₺557,50 Visa ••3399 ile tahsil edilemedi. YENİ MAİL 05.11 18:35 (5 Kas 18:34 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 05.11 VakıfBank bildirimi: Zorlu Tesis Yönetim'e 300 TL işlem de ••3399 kart limiti yetersizliğinden reddedildi. YENİ MAİL 31.12 18:44 (31 Ara 18:44 · Adobe · Adobe ile vergiden muaf işlem): Adobe Acrobat Pro faturası geldi (no 3687277925, 31.12.2026, ₺557,50, KDV'siz, kredi kartı); çekimin gerçekleşip gerçekleşmediği teyit edilmeli. YENİ MAİL 31.12 20:01 (31 Ara 20:01 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 31.12 17:01 VakıfBank tekrar bildirdi: ••3399 kartında limit yetersiz (Adobe ₺557,50). YENİ MAİL 01.01 08:11 (1 Oca 08:11 · Adobe · Ödemeniz yapılamadı): Adobe Acrobat Pro ₺557,50 ödemesi 31.12.2026'da yine reddedildi; son ödeme tarihi 29.01.2027. Kart ••3399 limitini artırın ya da kartı güncelleyin. YENİ MAİL 02.01 04:44 (2 Oca 04:44 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 02.01.2027 VakıfBank bildirimi: aynı Adobe ₺557,50 işlemi limit yetersizliğiyle yine reddedildi.",
       "invoice": {
         "no": "3687277925",
         "date": "2026-12-31",
@@ -7053,7 +7053,7 @@
       ]
     }
   ],
-  "updated": "2027-01-02 02:55",
+  "updated": "2027-01-02 04:44",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7099,7 +7099,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25a5d8e9908bc8",
     "1a25a763a3c7e090",
     "1a25ad4ffb208ee0",
     "1a25b3009b1d1722",
@@ -7398,7 +7397,8 @@
     "1a2d3090a07a8653",
     "1a2d308abcb95c4c",
     "1a2d3ad67a50fe9f",
-    "1a2d3ad58a4fd6be"
+    "1a2d3ad58a4fd6be",
+    "1a2d411ac6f22e30"
   ],
   "feed_order": [
     "qt5dom",
