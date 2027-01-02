@@ -1148,7 +1148,7 @@
       "amount_try": 6770.25,
       "urgency": "orange",
       "title": "Okara",
-      "note": "Okara abonelik ödemesi (Visa *0149) reddedildi; ödeme yöntemi güncellenmezse abonelik duracak. Aynı kart HubSpot ödemelerini de reddediyor. YENİ MAİL 24.11 20:45 (24 Kas 20:45 · Okara · ₺6,791.43 payment to Okara was unsuccessful again): 24 Kas 17:45 tekrar denendi, ₺6.791,43 yine reddedildi (Visa *0149); ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 28.11 23:45 (28 Kas 23:45 · Okara · ₺6,809.74 payment to Okara was unsuccessful again): 28 Kas 20:45 e-postası: Visa *0149 ile tekrar denendi, yine reddedildi; ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 02.12 15:14 (2 Ara 15:13 · Support Staff · Re: Reactivating our AI CMO Lite plan with the Black Friday ): Okara mail (2 Ara): Black Friday fiyatı bugün 17:00 (TR)’a kadar geçerli; Lite aylık planı dashboard’dan yeniden başlat, ilk ay $65, sonra $129/ay. Kartın çalıştığından emin ol."
+      "note": "Okara abonelik ödemesi (Visa *0149) reddedildi; ödeme yöntemi güncellenmezse abonelik duracak. Aynı kart HubSpot ödemelerini de reddediyor. YENİ MAİL 24.11 20:45 (24 Kas 20:45 · Okara · ₺6,791.43 payment to Okara was unsuccessful again): 24 Kas 17:45 tekrar denendi, ₺6.791,43 yine reddedildi (Visa *0149); ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 28.11 23:45 (28 Kas 23:45 · Okara · ₺6,809.74 payment to Okara was unsuccessful again): 28 Kas 20:45 e-postası: Visa *0149 ile tekrar denendi, yine reddedildi; ödeme yöntemi güncellenmezse abonelik durur. YENİ MAİL 02.12 15:14 (2 Ara 15:13 · Support Staff · Re: Reactivating our AI CMO Lite plan with the Black Friday ): Okara mail (2 Ara): Black Friday fiyatı bugün 17:00 (TR)’a kadar geçerli; Lite aylık planı dashboard’dan yeniden başlat, ilk ay $65, sonra $129/ay. Kartın çalıştığından emin ol. YENİ MAİL 02.01 16:27 (2 Oca 16:26 · Okara · ₺6,953.10 payment to Okara was unsuccessful): 2 Oca 13:26 Stripe bildirimi: ₺6.953,10 tutarındaki Okara ödemesi Visa *0149 kartından yine reddedildi; ödeme yöntemi güncellenmezse abonelik durur."
     },
     {
       "action_type": "Ödeme",
@@ -7059,7 +7059,7 @@
       ]
     }
   ],
-  "updated": "2027-01-02 11:17",
+  "updated": "2027-01-02 16:27",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7105,7 +7105,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25e2b2379fe6ff",
     "1a25e72b18e1e06a",
     "1a25ec371230c992",
     "1a25f29b4d2a94e2",
@@ -7404,7 +7403,8 @@
     "1a2d52657a9f52a4",
     "1a2d526607761d8e",
     "1a2d52f578b1fb3b",
-    "1a2d5799579993af"
+    "1a2d5799579993af",
+    "1a2d694d7bc7e62d"
   ],
   "feed_order": [
     "qt5dom",
