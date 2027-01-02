@@ -3135,6 +3135,10 @@
       "summary": "CPA Türk ₺73.150 ve İstanbul Cerrahi ₺97.667 vadesi geçti; Garanti avans ₺15.455 gecikmede",
       "notes": [
         {
+          "text": "İş Bankası EUR Maximiles kartı (4508 **** 0149) Aralık 2026 hesap özeti geldi (31.12). Tutar ve son ödeme tarihi mail gövdesinde yok, ekteki PDF'te olmalı. (kaynak: E-posta (2 Oca 09:29): Turkiye Is Bankasi A.S · 4508 **** **** 0149 - Aralık 202)",
+          "at": "2027-01-02 09:29"
+        },
+        {
           "text": "İş Bankası USD Maximiles kartı (****0149) 31 Aralık 2026 hesap özeti geldi; tutar ekte, kontrol edilip ödeme planına işlenecek. (kaynak: E-posta (2 Oca 08:05): Turkiye Is Bankasi A.S · 4508 **** **** 0149 - Aralık 202)",
           "at": "2027-01-02 08:06"
         },
@@ -3249,10 +3253,6 @@
         {
           "text": "Paraşüt bildirimi (28 Aralık, Garanti): CG Yeminli Mali Müşavirlik'e ₺50.000 fatura bakiyesi ödemesi ve ₺8,38 kesinti yapıldı; banka işlemi Paraşüt'e aktarıldı, 1 işlem eşleşmemiş. (kaynak: E-posta (29 Ara 09:47): Paraşüt · 2 adet banka işlemi Paraşüt'e aktarıldı)",
           "at": "2026-12-29 09:47"
-        },
-        {
-          "text": "IC Hospital ekstresinde Shaun Miles (1011489, ₺30.450) hazırlık kalemi var; Shaun'ın ameliyatı iptal edildi (Kalpol poliçe iptali), mutabakattan önce bu kalemi kontrol et. (kaynak: E-posta (28 Ara 15:34): Nurcan Sarıbal · RE: New Me bakiye hkk.)",
-          "at": "2026-12-28 15:35"
         }
       ],
       "drawer": [
@@ -7059,7 +7059,7 @@
       ]
     }
   ],
-  "updated": "2027-01-02 08:06",
+  "updated": "2027-01-02 09:29",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7105,7 +7105,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25ad4ffb208ee0",
     "1a25b3009b1d1722",
     "1a25c31129dd3a5f",
     "1a25c412c590ef01",
@@ -7404,7 +7403,8 @@
     "1a2d3ad67a50fe9f",
     "1a2d3ad58a4fd6be",
     "1a2d411ac6f22e30",
-    "1a2d4ca030fde62b"
+    "1a2d4ca030fde62b",
+    "1a2d51690bed4f60"
   ],
   "feed_order": [
     "qt5dom",
