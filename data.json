@@ -1912,7 +1912,7 @@
       "amount_try": 499.99,
       "urgency": "gray",
       "title": "Netflix (VakıfBank ••3399)",
-      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor. YENİ MAİL 28.12 11:39 (28 Ara 11:39 · Netflix · Ödeme işlemi başarısız oldu): 28.12 Netflix tekrar ödeme onaylanmadı (VakıfBank ••3399), ödeme yönteminin güncellenmesi gerekiyor YENİ MAİL 28.12 11:41 (28 Ara 11:40 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 08:40 VakıfBank bildirimi: ••3399 kartında limit yetersizliği yine tekrarlandı, ₺499,99 YENİ MAİL 30.12 10:52 (30 Ara 10:51 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 30.12 07:51 VakıfBank'tan yeni bildirim: ••3399 kartında limit yetersizliği, işlem tekrar reddedildi."
+      "note": "Netflix ₺499,99 çekimi VakıfBank ••3399 kartında limit yetersizliğinden reddedildi; limit artırımı ya da kart güncellemesi gerekiyor. YENİ MAİL 28.12 11:39 (28 Ara 11:39 · Netflix · Ödeme işlemi başarısız oldu): 28.12 Netflix tekrar ödeme onaylanmadı (VakıfBank ••3399), ödeme yönteminin güncellenmesi gerekiyor YENİ MAİL 28.12 11:41 (28 Ara 11:40 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 28.12 08:40 VakıfBank bildirimi: ••3399 kartında limit yetersizliği yine tekrarlandı, ₺499,99 YENİ MAİL 30.12 10:52 (30 Ara 10:51 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 30.12 07:51 VakıfBank'tan yeni bildirim: ••3399 kartında limit yetersizliği, işlem tekrar reddedildi. YENİ MAİL 02.01 11:17 (2 Oca 11:17 · VakıfBank · Bilgilendirme: Kredi Kart Limitiniz Yetersizdir): 02.01 08:17 VakıfBank'tan yeni limit yetersizliği bildirimi geldi (Netflix ₺499,99, kart ••3399)."
     },
     {
       "action_type": "Ödeme",
@@ -7059,7 +7059,7 @@
       ]
     }
   ],
-  "updated": "2027-01-02 09:56",
+  "updated": "2027-01-02 11:17",
   "review": [
     {
       "subject": "cemre çıktı",
@@ -7105,7 +7105,6 @@
     }
   ],
   "asistan_seen": [
-    "1a25e1e7ce2511bc",
     "1a25e2b2379fe6ff",
     "1a25e72b18e1e06a",
     "1a25ec371230c992",
@@ -7404,7 +7403,8 @@
     "1a2d51690bed4f60",
     "1a2d52657a9f52a4",
     "1a2d526607761d8e",
-    "1a2d52f578b1fb3b"
+    "1a2d52f578b1fb3b",
+    "1a2d5799579993af"
   ],
   "feed_order": [
     "qt5dom",
